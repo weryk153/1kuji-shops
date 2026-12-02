@@ -1,6 +1,38 @@
 {
-  "scraped_at": "2026-12-01T08:54:31.327Z",
+  "scraped_at": "2026-12-02T15:32:06.065Z",
   "lotteries": [
+    {
+      "id": "pk30th_1-2",
+      "product_id": 10813,
+      "name_ja": "一番くじ Pokémon 30th ANNIVERSARY vol.1（再販売）",
+      "release_date": "2026-12-14",
+      "image_url": "https://assets.1kuji.com/uploads/product/image/10813/1fba524f-df93-45bb-9518-5fbb687b25b6.webp",
+      "source_url": "https://1kuji.com/products/pk30th_1-2"
+    },
+    {
+      "id": "konjiki-no-gash",
+      "product_id": 10806,
+      "name_ja": "一番くじ 金色のガッシュ！！",
+      "release_date": "2026-12-12",
+      "image_url": "https://assets.1kuji.com/uploads/product/image/10806/7021f600-fa91-493b-9de5-732082f1fd4f.webp",
+      "source_url": "https://1kuji.com/products/konjiki-no-gash"
+    },
+    {
+      "id": "gkmas07",
+      "product_id": 10800,
+      "name_ja": "一番くじ 学園アイドルマスター Part7",
+      "release_date": "2026-12-12",
+      "image_url": "https://assets.1kuji.com/uploads/product/image/10800/b8782bb7-0323-419e-93a2-8be54582a15e.webp",
+      "source_url": "https://1kuji.com/products/gkmas07"
+    },
+    {
+      "id": "aikatsu8",
+      "product_id": 10815,
+      "name_ja": "一番くじちょこっと アイカツ！アンコール～めざせ☆最高のステージ！～",
+      "release_date": "2026-12-10",
+      "image_url": "https://assets.1kuji.com/uploads/product/image/10815/24fe4ddc-c7d5-4424-9566-985696f58a8a.webp",
+      "source_url": "https://1kuji.com/products/aikatsu8"
+    },
     {
       "id": "eva20",
       "product_id": 10790,
