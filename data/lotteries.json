@@ -1,6 +1,14 @@
 {
-  "scraped_at": "2026-12-03T20:07:22.697Z",
+  "scraped_at": "2026-12-05T01:39:44.602Z",
   "lotteries": [
+    {
+      "id": "mrsgreenapple4",
+      "product_id": 10830,
+      "name_ja": "一番くじ　Mrs. GREEN APPLE ～SCENT OF WINTER～",
+      "release_date": "2026-12-19",
+      "image_url": "https://assets.1kuji.com/uploads/product/image/10830/352938d1-c9ca-4745-b649-51944137ed6e.gif",
+      "source_url": "https://1kuji.com/products/mrsgreenapple4"
+    },
     {
       "id": "pk30th_1-2",
       "product_id": 10813,
@@ -10,20 +18,20 @@
       "source_url": "https://1kuji.com/products/pk30th_1-2"
     },
     {
-      "id": "konjiki-no-gash",
-      "product_id": 10806,
-      "name_ja": "一番くじ 金色のガッシュ！！",
-      "release_date": "2026-12-12",
-      "image_url": "https://assets.1kuji.com/uploads/product/image/10806/7021f600-fa91-493b-9de5-732082f1fd4f.webp",
-      "source_url": "https://1kuji.com/products/konjiki-no-gash"
-    },
-    {
       "id": "gkmas07",
       "product_id": 10800,
       "name_ja": "一番くじ 学園アイドルマスター Part7",
       "release_date": "2026-12-12",
       "image_url": "https://assets.1kuji.com/uploads/product/image/10800/b8782bb7-0323-419e-93a2-8be54582a15e.webp",
       "source_url": "https://1kuji.com/products/gkmas07"
+    },
+    {
+      "id": "konjiki-no-gash",
+      "product_id": 10806,
+      "name_ja": "一番くじ 金色のガッシュ！！",
+      "release_date": "2026-12-12",
+      "image_url": "https://assets.1kuji.com/uploads/product/image/10806/7021f600-fa91-493b-9de5-732082f1fd4f.webp",
+      "source_url": "https://1kuji.com/products/konjiki-no-gash"
     },
     {
       "id": "aikatsu8",
@@ -192,14 +200,6 @@
       "release_date": "2026-11-06",
       "image_url": "https://assets.1kuji.com/uploads/product/image/10787/5ab904db-5e03-4a6e-8f2b-6864c504c04c.webp",
       "source_url": "https://1kuji.com/products/sakura15"
-    },
-    {
-      "id": "gundam_ucsi",
-      "product_id": 10766,
-      "name_ja": "一番くじ 機動戦士ガンダム UNIVERSAL CENTURY SAGA INTERLUDE",
-      "release_date": "2026-11-05",
-      "image_url": "https://assets.1kuji.com/uploads/product/image/10766/b6e2cff6-cda4-452e-9c24-5f0beb2dd233.webp",
-      "source_url": "https://1kuji.com/products/gundam_ucsi"
     }
   ]
 }
