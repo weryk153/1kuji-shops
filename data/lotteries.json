@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-06T00:51:09.907Z",
+  "scraped_at": "2026-12-07T01:05:40.378Z",
   "lotteries": [
     {
       "id": "mrsgreenapple4",
@@ -184,14 +184,6 @@
       "release_date": "2026-11-11",
       "image_url": "https://assets.1kuji.com/uploads/product/image/10786/94caffbd-39e0-4db9-b849-1139a8b3f546.webp",
       "source_url": "https://1kuji.com/products/streetfighter3"
-    },
-    {
-      "id": "estherbunny",
-      "product_id": 10773,
-      "name_ja": "一番くじ エスターバニー -ROMANCE ANGEL-",
-      "release_date": "2026-11-07",
-      "image_url": "https://assets.1kuji.com/uploads/product/image/10773/786ef258-3e73-4a28-a56c-e3b8b1695965.webp",
-      "source_url": "https://1kuji.com/products/estherbunny"
     }
   ]
 }
