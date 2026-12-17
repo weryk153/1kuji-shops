@@ -1,0 +1,1022 @@
+{
+  "lottery_id": "disney_toy9",
+  "product_id": 10797,
+  "source_url": "https://1kuji.com/shop_lists?product_id=disney_toy9",
+  "scope": "partial",
+  "kind": "authorized_convenience_store_listings",
+  "observed_on_jst": "2026-12-18",
+  "release_date": "2026-12-19",
+  "coverage": {
+    "nationwide_complete": false,
+    "prefectures_complete": 0,
+    "prefectures_total": 47,
+    "prefecture_codes_complete": [],
+    "municipalities": [
+      {
+        "prefecture_code": "40",
+        "city_code": "40132",
+        "city": "福岡市博多区",
+        "source_total_all_retailers": 74,
+        "convenience_store_rows": 72,
+        "verified_on_jst": "2026-12-18",
+        "coverage": "complete"
+      },
+      {
+        "prefecture_code": "40",
+        "city_code": "40133",
+        "city": "福岡市中央区",
+        "source_total_all_retailers": 51,
+        "convenience_store_rows": 51,
+        "verified_on_jst": "2026-12-18",
+        "coverage": "complete"
+      }
+    ]
+  },
+  "availability_note_zh": "已查核福岡市博多區及中央區，非全縣。此為販售名單，不代表即時庫存；未查區域不代表不販售，未標完売不代表有庫存。",
+  "shops": [
+    {
+      "shop_id": "107864",
+      "name": "セブン‐イレブン 博多冷泉町店",
+      "address": "福岡県福岡市博多区冷泉町４−１７",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/107864"
+    },
+    {
+      "shop_id": "25499",
+      "name": "セブン‐イレブン 博多中洲５丁目店",
+      "address": "福岡県福岡市博多区中洲５丁目２番３号",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/25499"
+    },
+    {
+      "shop_id": "115585",
+      "name": "セブン‐イレブン 博多綱場町店",
+      "address": "福岡県福岡市博多区綱場町１番１号",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/115585"
+    },
+    {
+      "shop_id": "108771",
+      "name": "セブン‐イレブン 博多上川端町店",
+      "address": "福岡県福岡市博多区上川端町３−６",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/108771"
+    },
+    {
+      "shop_id": "66091",
+      "name": "セブン‐イレブン 博多土居通り店",
+      "address": "福岡県福岡市博多区店屋町５番１８号",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/66091"
+    },
+    {
+      "shop_id": "90229",
+      "name": "セブン‐イレブン 博多新中洲ビル店",
+      "address": "福岡県福岡市博多区中洲２丁目２−７",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/90229"
+    },
+    {
+      "shop_id": "114032",
+      "name": "セブン‐イレブン 博多住吉３丁目店",
+      "address": "福岡県福岡市博多区住吉３丁目１２番１号",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/114032"
+    },
+    {
+      "shop_id": "70025",
+      "name": "セブン‐イレブン 博多蔵本店",
+      "address": "福岡県福岡市博多区下呉服町１−１",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/70025"
+    },
+    {
+      "shop_id": "110285",
+      "name": "セブン‐イレブン 福岡築港本町店",
+      "address": "福岡県福岡市博多区対馬小路１１−１５",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/110285"
+    },
+    {
+      "shop_id": "84196",
+      "name": "セブン‐イレブン 博多中洲大通り店",
+      "address": "福岡県福岡市博多区中洲３丁目７−１０",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/84196"
+    },
+    {
+      "shop_id": "32264",
+      "name": "セブン‐イレブン 博多祇園町店",
+      "address": "福岡県福岡市博多区祇園町４−５３",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/32264"
+    },
+    {
+      "shop_id": "60408",
+      "name": "セブン‐イレブン 博多中洲３丁目店",
+      "address": "福岡県福岡市博多区中洲３丁目７−１",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/60408"
+    },
+    {
+      "shop_id": "100985",
+      "name": "セブン‐イレブン 博多住吉橋店",
+      "address": "福岡県福岡市博多区住吉３丁目１８−１８",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/100985"
+    },
+    {
+      "shop_id": "92442",
+      "name": "セブン‐イレブン 博多東那珂１丁目店",
+      "address": "福岡県福岡市博多区東那珂１丁目６０−１",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/92442"
+    },
+    {
+      "shop_id": "1002285",
+      "name": "セブン‐イレブン 博多末広通り店",
+      "address": "福岡県福岡市博多区博多駅前３−８",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/1002285"
+    },
+    {
+      "shop_id": "93053",
+      "name": "セブン‐イレブン 博多美野島通り店",
+      "address": "福岡県福岡市博多区美野島１丁目１７−５",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/93053"
+    },
+    {
+      "shop_id": "45772",
+      "name": "セブン‐イレブン 博多美野島２丁目店",
+      "address": "福岡県福岡市博多区美野島２−３１−８",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/45772"
+    },
+    {
+      "shop_id": "1008630",
+      "name": "セブン‐イレブン 博多駅前２丁目店",
+      "address": "福岡県福岡市博多区博多駅前２丁目１７−８",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/1008630"
+    },
+    {
+      "shop_id": "99631",
+      "name": "セブン‐イレブン 博多瑞穂南店",
+      "address": "福岡県福岡市博多区博多駅南３丁目４番３号",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/99631"
+    },
+    {
+      "shop_id": "32263",
+      "name": "セブン‐イレブン 博多駅東３丁目店",
+      "address": "福岡県福岡市博多区博多駅東３丁目９−１１",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/32263"
+    },
+    {
+      "shop_id": "36793",
+      "name": "セブン‐イレブン 博多宮島店",
+      "address": "福岡県福岡市博多区博多駅南２丁目１８−４",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/36793"
+    },
+    {
+      "shop_id": "102256",
+      "name": "セブン‐イレブン 博多駅中央街店",
+      "address": "福岡県福岡市博多区博多駅中央街７番２１号",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/102256"
+    },
+    {
+      "shop_id": "39757",
+      "name": "セブン‐イレブン 博多駅南店",
+      "address": "福岡県福岡市博多区博多駅前４−３１−１",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/39757"
+    },
+    {
+      "shop_id": "99632",
+      "name": "セブン‐イレブン 博多中比恵公園前店",
+      "address": "福岡県福岡市博多区博多駅東２丁目１７２番",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/99632"
+    },
+    {
+      "shop_id": "102485",
+      "name": "セブン‐イレブン 博多住吉４丁目店",
+      "address": "福岡県福岡市博多区住吉４丁目１−２",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/102485"
+    },
+    {
+      "shop_id": "107866",
+      "name": "セブン‐イレブン 博多駅前３丁目店",
+      "address": "福岡県福岡市博多区博多駅前３丁目５番１号",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/107866"
+    },
+    {
+      "shop_id": "39755",
+      "name": "セブン‐イレブン 博多那珂６丁目店",
+      "address": "福岡県福岡市博多区那珂６丁目１−８",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/39755"
+    },
+    {
+      "shop_id": "66062",
+      "name": "セブン‐イレブン 博多住吉神社前店",
+      "address": "福岡県福岡市博多区博多駅前３丁目１１−１３",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/66062"
+    },
+    {
+      "shop_id": "72355",
+      "name": "セブン‐イレブン 博多那珂１丁目店",
+      "address": "福岡県福岡市博多区那珂１丁目２０−１７",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/72355"
+    },
+    {
+      "shop_id": "59206",
+      "name": "セブン‐イレブン 博多東比恵３丁目店",
+      "address": "福岡県福岡市博多区東比恵３−２２−２２",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/59206"
+    },
+    {
+      "shop_id": "29581",
+      "name": "セブン‐イレブン 博多豊１丁目店",
+      "address": "福岡県福岡市博多区豊１−９−４９",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/29581"
+    },
+    {
+      "shop_id": "25257",
+      "name": "セブン‐イレブン 博多駅前朝日ビル店",
+      "address": "福岡県福岡市博多区博多駅前２丁目１番１号",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/25257"
+    },
+    {
+      "shop_id": "64230",
+      "name": "セブン‐イレブン 博多美野島１丁目店",
+      "address": "福岡県福岡市博多区美野島１丁目４−２８",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/64230"
+    },
+    {
+      "shop_id": "44728",
+      "name": "セブン‐イレブン 博多比恵町店",
+      "address": "福岡県福岡市博多区比恵町３−４",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/44728"
+    },
+    {
+      "shop_id": "36792",
+      "name": "セブン‐イレブン 博多駅東２丁目店",
+      "address": "福岡県福岡市博多区博多駅東２−５−３７",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/36792"
+    },
+    {
+      "shop_id": "36821",
+      "name": "セブン‐イレブン 板付バス停前店",
+      "address": "福岡県福岡市博多区西月隈３−８−４",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/36821"
+    },
+    {
+      "shop_id": "22802",
+      "name": "セブン‐イレブン 博多東那珂３丁目店",
+      "address": "福岡県福岡市博多区東那珂３丁目６−３７",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/22802"
+    },
+    {
+      "shop_id": "99435",
+      "name": "セブン‐イレブン 博多区役所前店",
+      "address": "福岡県福岡市博多区博多駅前２丁目１１−１６",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/99435"
+    },
+    {
+      "shop_id": "90835",
+      "name": "セブン‐イレブン 博多東比恵１丁目店",
+      "address": "福岡県福岡市博多区東比恵１丁目５−１３",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/90835"
+    },
+    {
+      "shop_id": "81220",
+      "name": "セブン‐イレブン ハートインＪＲ博多駅筑紫口店",
+      "address": "福岡県福岡市博多区博多駅中央街１−１",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/81220"
+    },
+    {
+      "shop_id": "61707",
+      "name": "セブン‐イレブン 博多東光２丁目店",
+      "address": "福岡県福岡市博多区東光２丁目２番２５号",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/61707"
+    },
+    {
+      "shop_id": "33531",
+      "name": "セブン‐イレブン 博多駅前通店",
+      "address": "福岡県福岡市博多区博多駅前３丁目２６−１",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/33531"
+    },
+    {
+      "shop_id": "64231",
+      "name": "セブン‐イレブン 博多東光寺町店",
+      "address": "福岡県福岡市博多区東光寺町１丁目３−１５",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/64231"
+    },
+    {
+      "shop_id": "26585",
+      "name": "セブン‐イレブン 博多駅前管絃ビル店",
+      "address": "福岡県福岡市博多区博多駅前３丁目３０−２３",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/26585"
+    },
+    {
+      "shop_id": "81910",
+      "name": "セブン‐イレブン 博多上牟田２丁目店",
+      "address": "福岡県福岡市博多区上牟田２丁目１−２０",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/81910"
+    },
+    {
+      "shop_id": "39748",
+      "name": "セブン‐イレブン 博多堅粕３丁目店",
+      "address": "福岡県福岡市博多区堅粕３丁目１８−９",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/39748"
+    },
+    {
+      "shop_id": "96989",
+      "name": "セブン‐イレブン 博多榎田南店",
+      "address": "福岡県福岡市博多区東比恵３丁目９−２６",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/96989"
+    },
+    {
+      "shop_id": "1000841",
+      "name": "セブン‐イレブン 博多駅前４丁目店",
+      "address": "福岡県福岡市博多区博多駅前４丁目８−１０",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/1000841"
+    },
+    {
+      "shop_id": "74921",
+      "name": "セブン‐イレブン 博多筑紫通り店",
+      "address": "福岡県福岡市博多区山王１丁目１６番３５号",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/74921"
+    },
+    {
+      "shop_id": "83580",
+      "name": "セブン‐イレブン 博多人参通り店",
+      "address": "福岡県福岡市博多区博多駅前３−１７−５",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/83580"
+    },
+    {
+      "shop_id": "30041",
+      "name": "セブン‐イレブン 博多三筑２丁目店",
+      "address": "福岡県福岡市博多区三筑２丁目１５−１",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/30041"
+    },
+    {
+      "shop_id": "39747",
+      "name": "セブン‐イレブン 博多月隈店",
+      "address": "福岡県福岡市博多区月隈１丁目１７−５",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/39747"
+    },
+    {
+      "shop_id": "90992",
+      "name": "セブン‐イレブン 博多立花寺店",
+      "address": "福岡県福岡市博多区立花寺２丁目１−１",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/90992"
+    },
+    {
+      "shop_id": "82563",
+      "name": "セブン‐イレブン 福岡南バイパス店",
+      "address": "福岡県福岡市博多区金の隈１丁目２５−１９",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/82563"
+    },
+    {
+      "shop_id": "79370",
+      "name": "セブン‐イレブン 博多浦田１丁目店",
+      "address": "福岡県福岡市博多区浦田１丁目１７−２６",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/79370"
+    },
+    {
+      "shop_id": "86416",
+      "name": "セブン‐イレブン 博多弓田町店",
+      "address": "福岡県福岡市博多区那珂５丁目１６番２４号",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/86416"
+    },
+    {
+      "shop_id": "33532",
+      "name": "セブン‐イレブン 博多東雲町３丁目店",
+      "address": "福岡県福岡市博多区東雲町３丁目１−２１",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/33532"
+    },
+    {
+      "shop_id": "90012",
+      "name": "セブン‐イレブン 博多春町３丁目店",
+      "address": "福岡県福岡市博多区春町３丁目９−１８",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/90012"
+    },
+    {
+      "shop_id": "88989",
+      "name": "セブン‐イレブン 博多新和町２丁目店",
+      "address": "福岡県福岡市博多区新和町２丁目５番２３号",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/88989"
+    },
+    {
+      "shop_id": "93054",
+      "name": "セブン‐イレブン 博多板付５丁目店",
+      "address": "福岡県福岡市博多区板付５丁目１６−５",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/93054"
+    },
+    {
+      "shop_id": "72064",
+      "name": "セブン‐イレブン 博多井相田２丁目店",
+      "address": "福岡県福岡市博多区井相田２丁目６−２",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/72064"
+    },
+    {
+      "shop_id": "26460",
+      "name": "セブン‐イレブン 博多相生町２丁目店",
+      "address": "福岡県福岡市博多区相生町２丁目２番２８号",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/26460"
+    },
+    {
+      "shop_id": "90836",
+      "name": "セブン‐イレブン 博多銀天町３丁目店",
+      "address": "福岡県福岡市博多区銀天町３丁目１−１",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/90836"
+    },
+    {
+      "shop_id": "61712",
+      "name": "セブン‐イレブン 博多西春町４丁目店",
+      "address": "福岡県福岡市博多区西春町４丁目１−２４",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/61712"
+    },
+    {
+      "shop_id": "1006940",
+      "name": "セブン‐イレブン 福岡空港国内線店",
+      "address": "福岡県福岡市博多区大字下臼井７７８番地１",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/1006940"
+    },
+    {
+      "shop_id": "69266",
+      "name": "セブン‐イレブン 博多吉塚１丁目店",
+      "address": "福岡県福岡市博多区吉塚１丁目１５−９",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/69266"
+    },
+    {
+      "shop_id": "85530",
+      "name": "セブン‐イレブン 博多吉塚４丁目店",
+      "address": "福岡県福岡市博多区吉塚４丁目９−１２",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/85530"
+    },
+    {
+      "shop_id": "46646",
+      "name": "セブン‐イレブン 博多東平尾１丁目店",
+      "address": "福岡県福岡市博多区東平尾１−３−２１",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/46646"
+    },
+    {
+      "shop_id": "44729",
+      "name": "セブン‐イレブン 博多席田小学校前店",
+      "address": "福岡県福岡市博多区空港前３丁目１９番１１号",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/44729"
+    },
+    {
+      "shop_id": "88814",
+      "name": "セブン‐イレブン 博多千代５丁目店",
+      "address": "福岡県福岡市博多区千代５丁目９−１",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/88814"
+    },
+    {
+      "shop_id": "84674",
+      "name": "セブン‐イレブン 福岡高校前店",
+      "address": "福岡県福岡市博多区堅粕１丁目２６番１５号",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/84674"
+    },
+    {
+      "shop_id": "1009954",
+      "name": "セブン‐イレブン 博多駅南３丁目店",
+      "address": "福岡県福岡市博多区博多駅南３丁目１１−７",
+      "prefecture_code": "40",
+      "city": "福岡市博多区",
+      "source_url": "https://1kuji.com/shops/1009954"
+    },
+    {
+      "shop_id": "61709",
+      "name": "セブン‐イレブン 福岡薬院４丁目店",
+      "address": "福岡県福岡市中央区薬院４丁目２番７号",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/61709"
+    },
+    {
+      "shop_id": "67856",
+      "name": "セブン‐イレブン 福岡平尾山荘通り店",
+      "address": "福岡県福岡市中央区平尾２丁目２２８－１",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/67856"
+    },
+    {
+      "shop_id": "37078",
+      "name": "セブン‐イレブン 福岡平和５丁目店",
+      "address": "福岡県福岡市中央区平和５丁目８−２",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/37078"
+    },
+    {
+      "shop_id": "109346",
+      "name": "セブン‐イレブン 福岡清川１丁目店",
+      "address": "福岡県福岡市中央区清川１丁目１２−１",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/109346"
+    },
+    {
+      "shop_id": "1007089",
+      "name": "セブン‐イレブン 福岡小笹２丁目店",
+      "address": "福岡県福岡市中央区小笹２丁目１番２号",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/1007089"
+    },
+    {
+      "shop_id": "104707",
+      "name": "セブン‐イレブン 福岡高砂２丁目店",
+      "address": "福岡県福岡市中央区高砂２丁目７番１号",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/104707"
+    },
+    {
+      "shop_id": "87941",
+      "name": "セブン‐イレブン 福岡渡辺通西店",
+      "address": "福岡県福岡市中央区白金１丁目２−２１",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/87941"
+    },
+    {
+      "shop_id": "90010",
+      "name": "セブン‐イレブン 福岡白金店",
+      "address": "福岡県福岡市中央区白金２丁目１２−６",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/90010"
+    },
+    {
+      "shop_id": "46643",
+      "name": "セブン‐イレブン 福岡高砂１丁目店",
+      "address": "福岡県福岡市中央区高砂１丁目１１番３号",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/46643"
+    },
+    {
+      "shop_id": "87942",
+      "name": "セブン‐イレブン 福岡中央高校北店",
+      "address": "福岡県福岡市中央区薬院４丁目４−１",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/87942"
+    },
+    {
+      "shop_id": "46644",
+      "name": "セブン‐イレブン 福岡薬院駅前店",
+      "address": "福岡県福岡市中央区白金１丁目２０番３号",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/46644"
+    },
+    {
+      "shop_id": "96633",
+      "name": "セブン‐イレブン 福岡大宮２丁目店",
+      "address": "福岡県福岡市中央区大宮２丁目１−２９",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/96633"
+    },
+    {
+      "shop_id": "28615",
+      "name": "セブン‐イレブン 福岡平尾２丁目店",
+      "address": "福岡県福岡市中央区平尾２丁目２１−１",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/28615"
+    },
+    {
+      "shop_id": "76548",
+      "name": "セブン‐イレブン 福岡浄水通り店",
+      "address": "福岡県福岡市中央区薬院４丁目８−８",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/76548"
+    },
+    {
+      "shop_id": "90837",
+      "name": "セブン‐イレブン 福岡那の津ふ頭店",
+      "address": "福岡県福岡市中央区那の津３丁目１２−１９",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/90837"
+    },
+    {
+      "shop_id": "109264",
+      "name": "セブン‐イレブン ホテルモントレラ・スール福岡店",
+      "address": "福岡県福岡市中央区大名２丁目８−２７",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/109264"
+    },
+    {
+      "shop_id": "96635",
+      "name": "セブン‐イレブン 福岡鳥飼２丁目店",
+      "address": "福岡県福岡市中央区鳥飼２−７−８",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/96635"
+    },
+    {
+      "shop_id": "1002062",
+      "name": "セブン‐イレブン 福岡天神１丁目店",
+      "address": "福岡県福岡市中央区天神１丁目１２−５",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/1002062"
+    },
+    {
+      "shop_id": "39728",
+      "name": "セブン‐イレブン 福岡荒戸店",
+      "address": "福岡県福岡市中央区荒戸１丁目７ー１４ー１０１",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/39728"
+    },
+    {
+      "shop_id": "115588",
+      "name": "セブン‐イレブン 福岡赤坂１丁目店",
+      "address": "福岡県福岡市中央区赤坂１丁目９−２２",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/115588"
+    },
+    {
+      "shop_id": "1004900",
+      "name": "セブン‐イレブン 福岡大手門３丁目店",
+      "address": "福岡県福岡市中央区大手門３−１５−３",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/1004900"
+    },
+    {
+      "shop_id": "46506",
+      "name": "セブン‐イレブン 福岡港２丁目店",
+      "address": "福岡県福岡市中央区港２丁目１２−１",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/46506"
+    },
+    {
+      "shop_id": "56328",
+      "name": "セブン‐イレブン 福岡渡辺通５丁目店",
+      "address": "福岡県福岡市中央区渡辺通５−２０−７",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/56328"
+    },
+    {
+      "shop_id": "45779",
+      "name": "セブン‐イレブン 福岡鳥飼１丁目店",
+      "address": "福岡県福岡市中央区鳥飼１丁目８−１",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/45779"
+    },
+    {
+      "shop_id": "103695",
+      "name": "セブン‐イレブン ＤＲ福岡西中洲ダイワロイネットホテル店",
+      "address": "福岡県福岡市中央区西中洲１番９号",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/103695"
+    },
+    {
+      "shop_id": "65105",
+      "name": "セブン‐イレブン 福岡中央区役所前店",
+      "address": "福岡県福岡市中央区大名２丁目６−３６",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/65105"
+    },
+    {
+      "shop_id": "100470",
+      "name": "セブン‐イレブン 福岡舞鶴店",
+      "address": "福岡県福岡市中央区舞鶴１−１−３",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/100470"
+    },
+    {
+      "shop_id": "29543",
+      "name": "セブン‐イレブン 福岡大名１丁目店",
+      "address": "福岡県福岡市中央区大名１丁目２−２０",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/29543"
+    },
+    {
+      "shop_id": "97537",
+      "name": "セブン‐イレブン 福岡天神４丁目店",
+      "address": "福岡県福岡市中央区天神４丁目１−１８",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/97537"
+    },
+    {
+      "shop_id": "120682",
+      "name": "セブン‐イレブン 福岡長浜１丁目店",
+      "address": "福岡県福岡市中央区長浜１丁目１−１",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/120682"
+    },
+    {
+      "shop_id": "82564",
+      "name": "セブン‐イレブン 福岡長浜２丁目店",
+      "address": "福岡県福岡市中央区長浜２丁目１１番１",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/82564"
+    },
+    {
+      "shop_id": "119978",
+      "name": "セブン‐イレブン 西鉄薬院駅ビル店",
+      "address": "福岡県福岡市中央区渡辺通２丁目６−１",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/119978"
+    },
+    {
+      "shop_id": "29785",
+      "name": "セブン‐イレブン 福岡天神２丁目店",
+      "address": "福岡県福岡市中央区天神２−４−１９",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/29785"
+    },
+    {
+      "shop_id": "99634",
+      "name": "セブン‐イレブン 福岡今泉１丁目店",
+      "address": "福岡県福岡市中央区今泉１丁目１８番４１号",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/99634"
+    },
+    {
+      "shop_id": "70028",
+      "name": "セブン‐イレブン 福岡渡辺通１丁目店",
+      "address": "福岡県福岡市中央区渡辺通１−８−４０",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/70028"
+    },
+    {
+      "shop_id": "68432",
+      "name": "セブン‐イレブン 福岡春吉大通り店",
+      "address": "福岡県福岡市中央区春吉２丁目１１−１",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/68432"
+    },
+    {
+      "shop_id": "72358",
+      "name": "セブン‐イレブン 福岡唐人町駅前店",
+      "address": "福岡県福岡市中央区今川１丁目１−２７",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/72358"
+    },
+    {
+      "shop_id": "56329",
+      "name": "セブン‐イレブン 福岡大濠公園駅前店",
+      "address": "福岡県福岡市中央区荒戸１−１−６",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/56329"
+    },
+    {
+      "shop_id": "81222",
+      "name": "セブン‐イレブン 福岡那の津通り店",
+      "address": "福岡県福岡市中央区舞鶴１−５−３１",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/81222"
+    },
+    {
+      "shop_id": "1007752",
+      "name": "セブン‐イレブン 福岡天神南店",
+      "address": "福岡県福岡市中央区渡辺通５−２４−３２",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/1007752"
+    },
+    {
+      "shop_id": "46650",
+      "name": "セブン‐イレブン 福岡赤坂南店",
+      "address": "福岡県福岡市中央区警固２丁目２−９",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/46650"
+    },
+    {
+      "shop_id": "32269",
+      "name": "セブン‐イレブン 福岡地行４丁目店",
+      "address": "福岡県福岡市中央区地行４丁目１５−８",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/32269"
+    },
+    {
+      "shop_id": "103603",
+      "name": "セブン‐イレブン ＡＩＭ済生会福岡総合病院店",
+      "address": "福岡県福岡市中央区天神１−３−４６",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/103603"
+    },
+    {
+      "shop_id": "90838",
+      "name": "セブン‐イレブン 福岡谷２丁目店",
+      "address": "福岡県福岡市中央区谷２丁目１４−１９",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/90838"
+    },
+    {
+      "shop_id": "109347",
+      "name": "セブン‐イレブン 福岡天神地下街店",
+      "address": "福岡県福岡市中央区天神２丁目地下３号",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/109347"
+    },
+    {
+      "shop_id": "39734",
+      "name": "セブン‐イレブン 福岡福浜２丁目店",
+      "address": "福岡県福岡市中央区福浜２丁目１−４",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/39734"
+    },
+    {
+      "shop_id": "109737",
+      "name": "セブン‐イレブン 福岡桜坂１丁目店",
+      "address": "福岡県福岡市中央区桜坂１丁目２−２５",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/109737"
+    },
+    {
+      "shop_id": "102002",
+      "name": "セブン‐イレブン 福岡舞鶴１丁目店",
+      "address": "福岡県福岡市中央区舞鶴１丁目３−１８",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/102002"
+    },
+    {
+      "shop_id": "87663",
+      "name": "セブン‐イレブン 福岡桜坂店",
+      "address": "福岡県福岡市中央区桜坂３−８−４４",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/87663"
+    },
+    {
+      "shop_id": "30018",
+      "name": "セブン‐イレブン 福岡春吉３丁目店",
+      "address": "福岡県福岡市中央区春吉３−１５−３５",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/30018"
+    },
+    {
+      "shop_id": "32268",
+      "name": "セブン‐イレブン 福岡薬院１丁目店",
+      "address": "福岡県福岡市中央区薬院１丁目１５−１３",
+      "prefecture_code": "40",
+      "city": "福岡市中央区",
+      "source_url": "https://1kuji.com/shops/32268"
+    }
+  ]
+}
