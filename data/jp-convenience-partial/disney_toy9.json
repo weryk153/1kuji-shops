@@ -1,0 +1,713 @@
+{
+  "lottery_id": "disney_toy9",
+  "product_id": 10797,
+  "source_url": "https://1kuji.com/shop_lists?product_id=disney_toy9",
+  "scope": "partial",
+  "kind": "authorized_convenience_store_listings",
+  "observed_on_jst": "2026-12-18",
+  "release_date": "2026-12-19",
+  "coverage": {
+    "nationwide_complete": false,
+    "prefectures_complete": 0,
+    "prefectures_total": 47,
+    "municipalities": [
+      {
+        "prefecture_code": "23",
+        "city_code": "23106",
+        "city": "名古屋市中区",
+        "source_total_all_retailers": 49,
+        "convenience_store_rows": 49
+      },
+      {
+        "prefecture_code": "23",
+        "city_code": "23105",
+        "city": "名古屋市中村区",
+        "source_total_all_retailers": 37,
+        "convenience_store_rows": 36
+      }
+    ]
+  },
+  "availability_note_zh": "販售門市名單，非即時庫存；未查區域不代表沒有販售。",
+  "shops": [
+    {
+      "shop_id": "121244",
+      "name": "セブン‐イレブン 名古屋丸の内１丁目店",
+      "address": "愛知県名古屋市中区丸の内１丁目９番１６号",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/121244"
+    },
+    {
+      "shop_id": "30038",
+      "name": "セブン‐イレブン 名古屋大須観音店",
+      "address": "愛知県名古屋市中区大須２丁目２３−３２",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/30038"
+    },
+    {
+      "shop_id": "38947",
+      "name": "セブン‐イレブン 名古屋錦１丁目店",
+      "address": "愛知県名古屋市中区錦１丁目７−１５",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/38947"
+    },
+    {
+      "shop_id": "60379",
+      "name": "セブン‐イレブン 名古屋錦通中ノ町店",
+      "address": "愛知県名古屋市中区錦１−１７−１３",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/60379"
+    },
+    {
+      "shop_id": "92970",
+      "name": "セブン‐イレブン 名古屋栄１御園通店",
+      "address": "愛知県名古屋市中区栄１丁目１４−１４",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/92970"
+    },
+    {
+      "shop_id": "73854",
+      "name": "セブン‐イレブン 名古屋栄２丁目東店",
+      "address": "愛知県名古屋市中区栄２丁目７−１６",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/73854"
+    },
+    {
+      "shop_id": "26427",
+      "name": "セブン‐イレブン 名古屋丸の内２丁目店",
+      "address": "愛知県名古屋市中区丸の内２丁目１９番３号",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/26427"
+    },
+    {
+      "shop_id": "103455",
+      "name": "セブン‐イレブン 名古屋栄２丁目店",
+      "address": "愛知県名古屋市中区栄２丁目８番２５号",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/103455"
+    },
+    {
+      "shop_id": "75658",
+      "name": "セブン‐イレブン 名古屋錦２長者町通店",
+      "address": "愛知県名古屋市中区錦２丁目１２−２８",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/75658"
+    },
+    {
+      "shop_id": "118148",
+      "name": "セブン‐イレブン 名古屋栄１中ノ町通店",
+      "address": "愛知県名古屋市中区栄１丁目７番２８号",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/118148"
+    },
+    {
+      "shop_id": "69021",
+      "name": "セブン‐イレブン 名古屋桜通長者町店",
+      "address": "愛知県名古屋市中区丸の内２丁目２０番２５号",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/69021"
+    },
+    {
+      "shop_id": "77475",
+      "name": "セブン‐イレブン 名古屋伏見駅北店",
+      "address": "愛知県名古屋市中区錦１丁目１０番２０号",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/77475"
+    },
+    {
+      "shop_id": "41053",
+      "name": "セブン‐イレブン 名古屋伏見通錦店",
+      "address": "愛知県名古屋市中区錦１−５−１３",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/41053"
+    },
+    {
+      "shop_id": "92393",
+      "name": "セブン‐イレブン 名古屋大須２丁目南店",
+      "address": "愛知県名古屋市中区大須２丁目３１０４番２",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/92393"
+    },
+    {
+      "shop_id": "29106",
+      "name": "セブン‐イレブン 名古屋栄１丁目店",
+      "address": "愛知県名古屋市中区栄１丁目９−２７",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/29106"
+    },
+    {
+      "shop_id": "114918",
+      "name": "セブン‐イレブン 名古屋伏見あいワークビル店",
+      "address": "愛知県名古屋市中区錦２丁目１４−２５",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/114918"
+    },
+    {
+      "shop_id": "55782",
+      "name": "セブン‐イレブン 名古屋大須赤門店",
+      "address": "愛知県名古屋市中区大須３−３０−２０",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/55782"
+    },
+    {
+      "shop_id": "84630",
+      "name": "セブン‐イレブン 名古屋千代田１丁目店",
+      "address": "愛知県名古屋市中区千代田１丁目１１−４０",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/84630"
+    },
+    {
+      "shop_id": "74820",
+      "name": "セブン‐イレブン 名古屋瓦町久屋東店",
+      "address": "愛知県名古屋市中区栄５丁目１−３５",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/74820"
+    },
+    {
+      "shop_id": "25046",
+      "name": "セブン‐イレブン 名古屋栄３丁目店",
+      "address": "愛知県名古屋市中区栄３丁目８０８",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/25046"
+    },
+    {
+      "shop_id": "1002034",
+      "name": "セブン‐イレブン 名古屋大須３丁目店",
+      "address": "愛知県名古屋市中区大須３丁目１２番２６号",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/1002034"
+    },
+    {
+      "shop_id": "79336",
+      "name": "セブン‐イレブン 名古屋新栄１瓦町店",
+      "address": "愛知県名古屋市中区新栄１−１２−１９",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/79336"
+    },
+    {
+      "shop_id": "63576",
+      "name": "セブン‐イレブン 名古屋栄５丁目店",
+      "address": "愛知県名古屋市中区栄５丁目２０番１号",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/63576"
+    },
+    {
+      "shop_id": "37022",
+      "name": "セブン‐イレブン 名古屋新栄１丁目店",
+      "address": "愛知県名古屋市中区新栄１−５−８",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/37022"
+    },
+    {
+      "shop_id": "75659",
+      "name": "セブン‐イレブン 名古屋丸田町店",
+      "address": "愛知県名古屋市中区千代田５−１−１８",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/75659"
+    },
+    {
+      "shop_id": "38946",
+      "name": "セブン‐イレブン 名古屋中区役所前店",
+      "address": "愛知県名古屋市中区栄４−２−２９",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/38946"
+    },
+    {
+      "shop_id": "95900",
+      "name": "セブン‐イレブン 名古屋新栄２丁目南店",
+      "address": "愛知県名古屋市中区新栄２丁目１４０６番",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/95900"
+    },
+    {
+      "shop_id": "33775",
+      "name": "セブン‐イレブン 名古屋大須４丁目店",
+      "address": "愛知県名古屋市中区大須４丁目１６−２７",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/33775"
+    },
+    {
+      "shop_id": "88903",
+      "name": "セブン‐イレブン 名古屋金山駅西店",
+      "address": "愛知県名古屋市中区金山１丁目１５番６号",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/88903"
+    },
+    {
+      "shop_id": "101386",
+      "name": "セブン‐イレブン 名古屋東別院駅南店",
+      "address": "愛知県名古屋市中区平和１丁目１番２０号",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/101386"
+    },
+    {
+      "shop_id": "73857",
+      "name": "セブン‐イレブン 名古屋千代田３丁目店",
+      "address": "愛知県名古屋市中区千代田３丁目８−８",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/73857"
+    },
+    {
+      "shop_id": "79337",
+      "name": "セブン‐イレブン 名古屋松原３丁目店",
+      "address": "愛知県名古屋市中区松原３丁目２−３４",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/79337"
+    },
+    {
+      "shop_id": "58737",
+      "name": "セブン‐イレブン 名古屋千代田４丁目店",
+      "address": "愛知県名古屋市中区千代田４丁目２４番８号",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/58737"
+    },
+    {
+      "shop_id": "74821",
+      "name": "セブン‐イレブン 名古屋富士見町店",
+      "address": "愛知県名古屋市中区富士見町１１−１３",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/74821"
+    },
+    {
+      "shop_id": "28790",
+      "name": "セブン‐イレブン 名古屋上前津２丁目店",
+      "address": "愛知県名古屋市中区上前津２丁目７番２４号",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/28790"
+    },
+    {
+      "shop_id": "26759",
+      "name": "セブン‐イレブン 名古屋東別院駅北店",
+      "address": "愛知県名古屋市中区大井町３番２２号",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/26759"
+    },
+    {
+      "shop_id": "1006772",
+      "name": "セブン‐イレブン 名古屋金山１丁目店",
+      "address": "愛知県名古屋市中区金山１丁目２−１６",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/1006772"
+    },
+    {
+      "shop_id": "28326",
+      "name": "セブン‐イレブン 名古屋金山４丁目店",
+      "address": "愛知県名古屋市中区金山４丁目２−１",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/28326"
+    },
+    {
+      "shop_id": "101385",
+      "name": "セブン‐イレブン 名古屋金山５丁目店",
+      "address": "愛知県名古屋市中区金山５丁目５０１−１",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/101385"
+    },
+    {
+      "shop_id": "101830",
+      "name": "セブン‐イレブン 名古屋セントラル葵ビル店",
+      "address": "愛知県名古屋市中区葵１丁目２０−２２",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/101830"
+    },
+    {
+      "shop_id": "84633",
+      "name": "セブン‐イレブン 名古屋セントラルパーク店",
+      "address": "愛知県名古屋市中区錦３丁目１５番１３号先",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/84633"
+    },
+    {
+      "shop_id": "71058",
+      "name": "セブン‐イレブン 名古屋桜通大津店",
+      "address": "愛知県名古屋市中区錦３丁目４−６",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/71058"
+    },
+    {
+      "shop_id": "70363",
+      "name": "セブン‐イレブン 名古屋丸の内３大津通店",
+      "address": "愛知県名古屋市中区丸の内３丁目１９−１",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/70363"
+    },
+    {
+      "shop_id": "106321",
+      "name": "セブン‐イレブン 名古屋錦３丁目店",
+      "address": "愛知県名古屋市中区錦３丁目１４－１３",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/106321"
+    },
+    {
+      "shop_id": "107090",
+      "name": "セブン‐イレブン 名古屋栄森の地下街店",
+      "address": "愛知県名古屋市中区錦３丁目１６番１０号",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/107090"
+    },
+    {
+      "shop_id": "78722",
+      "name": "セブン‐イレブン 名古屋桜通呉服店",
+      "address": "愛知県名古屋市中区錦３丁目２番１０号",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/78722"
+    },
+    {
+      "shop_id": "1011716",
+      "name": "セブン‐イレブン 名古屋大須新天地通店",
+      "address": "愛知県名古屋市中区大須３丁目１９番１９号",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/1011716"
+    },
+    {
+      "shop_id": "1012611",
+      "name": "セブン‐イレブン 名古屋上前津１丁目店",
+      "address": "愛知県名古屋市中区上前津１丁目３番１号",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/1012611"
+    },
+    {
+      "shop_id": "1012407",
+      "name": "セブン‐イレブン 名古屋錦フロントタワー店",
+      "address": "愛知県名古屋市中区錦二丁目３−４",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/1012407"
+    },
+    {
+      "shop_id": "26721",
+      "name": "セブン‐イレブン 名古屋剣町店",
+      "address": "愛知県名古屋市中村区小鴨町１３５",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/26721"
+    },
+    {
+      "shop_id": "119716",
+      "name": "セブン‐イレブン 名古屋中村公園駅前店",
+      "address": "愛知県名古屋市中村区豊国通１丁目２１番",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/119716"
+    },
+    {
+      "shop_id": "90253",
+      "name": "セブン‐イレブン 名古屋宿跡町１丁目店",
+      "address": "愛知県名古屋市中村区宿跡町１丁目１２２番２",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/90253"
+    },
+    {
+      "shop_id": "122246",
+      "name": "セブン‐イレブン 名古屋鳥居西通１丁目店",
+      "address": "愛知県名古屋市中村区鳥居西通１丁目２７番",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/122246"
+    },
+    {
+      "shop_id": "36882",
+      "name": "セブン‐イレブン 名古屋岩塚町店",
+      "address": "愛知県名古屋市中村区岩塚町２−７−２",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/36882"
+    },
+    {
+      "shop_id": "83902",
+      "name": "セブン‐イレブン 名古屋井深町店",
+      "address": "愛知県名古屋市中村区井深町１７番３２号",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/83902"
+    },
+    {
+      "shop_id": "97482",
+      "name": "セブン‐イレブン 名古屋太閤１丁目店",
+      "address": "愛知県名古屋市中村区太閤１丁目２３０５番１",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/97482"
+    },
+    {
+      "shop_id": "76513",
+      "name": "セブン‐イレブン 名古屋則武２丁目店",
+      "address": "愛知県名古屋市中村区則武２丁目３５番１４号",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/76513"
+    },
+    {
+      "shop_id": "93190",
+      "name": "セブン‐イレブン 名古屋椿町南店",
+      "address": "愛知県名古屋市中村区椿町１８０５",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/93190"
+    },
+    {
+      "shop_id": "25184",
+      "name": "セブン‐イレブン 名古屋権現通店",
+      "address": "愛知県名古屋市中村区権現通２丁目１９",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/25184"
+    },
+    {
+      "shop_id": "28812",
+      "name": "セブン‐イレブン 名古屋亀島２丁目店",
+      "address": "愛知県名古屋市中村区亀島２丁目３１−２４",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/28812"
+    },
+    {
+      "shop_id": "28597",
+      "name": "セブン‐イレブン 名古屋椿町店",
+      "address": "愛知県名古屋市中村区椿町１４番２３号",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/28597"
+    },
+    {
+      "shop_id": "26689",
+      "name": "セブン‐イレブン 名古屋千成通店",
+      "address": "愛知県名古屋市中村区千成通６丁目１番",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/26689"
+    },
+    {
+      "shop_id": "64631",
+      "name": "セブン‐イレブン 名古屋畑江通８丁目店",
+      "address": "愛知県名古屋市中村区畑江通８丁目２８番１",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/64631"
+    },
+    {
+      "shop_id": "85027",
+      "name": "セブン‐イレブン 名古屋太閤通駅前店",
+      "address": "愛知県名古屋市中村区太閤通４丁目６３番",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/85027"
+    },
+    {
+      "shop_id": "44905",
+      "name": "セブン‐イレブン 名古屋大秋町２丁目店",
+      "address": "愛知県名古屋市中村区大秋町２丁目３２",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/44905"
+    },
+    {
+      "shop_id": "79111",
+      "name": "セブン‐イレブン 名古屋名西通１丁目店",
+      "address": "愛知県名古屋市中村区名西通１丁目２８",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/79111"
+    },
+    {
+      "shop_id": "121246",
+      "name": "セブン‐イレブン 名古屋十王町店",
+      "address": "愛知県名古屋市中村区十王町３０１−１",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/121246"
+    },
+    {
+      "shop_id": "26339",
+      "name": "セブン‐イレブン 名古屋烏森町８丁目店",
+      "address": "愛知県名古屋市中村区烏森町８丁目１３１８",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/26339"
+    },
+    {
+      "shop_id": "118467",
+      "name": "セブン‐イレブン 名古屋畑江通７丁目店",
+      "address": "愛知県名古屋市中村区畑江通７丁目１６番１",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/118467"
+    },
+    {
+      "shop_id": "79459",
+      "name": "セブン‐イレブン 名古屋太閤通６丁目店",
+      "address": "愛知県名古屋市中村区太閤通６丁目８７番地",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/79459"
+    },
+    {
+      "shop_id": "25301",
+      "name": "セブン‐イレブン 名古屋牛田通店",
+      "address": "愛知県名古屋市中村区牛田通２−１２",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/25301"
+    },
+    {
+      "shop_id": "58738",
+      "name": "セブン‐イレブン 名古屋太閤通４丁目店",
+      "address": "愛知県名古屋市中村区太閤通４丁目２５",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/58738"
+    },
+    {
+      "shop_id": "60380",
+      "name": "セブン‐イレブン 名古屋豊国通烏森店",
+      "address": "愛知県名古屋市中村区烏森町６−１８４",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/60380"
+    },
+    {
+      "shop_id": "25226",
+      "name": "セブン‐イレブン 名古屋中村町７丁目店",
+      "address": "愛知県名古屋市中村区中村町７−３７−１",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/25226"
+    },
+    {
+      "shop_id": "28392",
+      "name": "セブン‐イレブン 名古屋名駅４丁目店",
+      "address": "愛知県名古屋市中村区名駅４丁目２４番８号",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/28392"
+    },
+    {
+      "shop_id": "118468",
+      "name": "セブン‐イレブン 名古屋名駅３江川線店",
+      "address": "愛知県名古屋市中村区名駅３丁目２０番１号",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/118468"
+    },
+    {
+      "shop_id": "72121",
+      "name": "セブン‐イレブン 名古屋名駅南２丁目店",
+      "address": "愛知県名古屋市中村区名駅南２丁目１３番２３号",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/72121"
+    },
+    {
+      "shop_id": "109315",
+      "name": "セブン‐イレブン 名古屋国際センター駅東店",
+      "address": "愛知県名古屋市中村区名駅５丁目７番３０号",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/109315"
+    },
+    {
+      "shop_id": "44904",
+      "name": "セブン‐イレブン 名古屋錦通名駅４丁目店",
+      "address": "愛知県名古屋市中村区名駅４−２６−２５",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/44904"
+    },
+    {
+      "shop_id": "63578",
+      "name": "セブン‐イレブン 名古屋名駅２丁目店",
+      "address": "愛知県名古屋市中村区名駅２丁目４１−５",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/63578"
+    },
+    {
+      "shop_id": "67842",
+      "name": "セブン‐イレブン 名古屋クロスコートタワー店",
+      "address": "愛知県名古屋市中村区名駅４丁目４番１０号",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/67842"
+    },
+    {
+      "shop_id": "106480",
+      "name": "セブン‐イレブン 名古屋地下鉄名古屋駅店",
+      "address": "愛知県名古屋市中村区名駅１丁目１０８３番地",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/106480"
+    },
+    {
+      "shop_id": "99462",
+      "name": "セブン‐イレブン 名古屋名駅４西柳公園東店",
+      "address": "愛知県名古屋市中村区名駅４丁目１４−８",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/99462"
+    },
+    {
+      "shop_id": "1011361",
+      "name": "セブン‐イレブン 名古屋名駅南２丁目東店",
+      "address": "愛知県名古屋市中村区名駅南２丁目８ー１",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/1011361"
+    },
+    {
+      "shop_id": "24789",
+      "name": "セブン‐イレブン 名古屋稲葉地町店",
+      "address": "愛知県名古屋市中村区稲葉地町１−１６−３",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/24789"
+    }
+  ]
+}
