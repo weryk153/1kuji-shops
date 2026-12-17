@@ -2,72 +2,90 @@ name: scrape
 
 on:
   schedule:
-    - cron: '0 19 * * *'  # 每日 UTC 19:00 (= 台灣時間 03:00 隔日)
+    - cron: '0 19 * * *'  # 每日台灣時間 03:00
   workflow_dispatch:
-  # PR 只在改到爬蟲核心邏輯時跑（避免 Cloudflare autoconfig 之類 PR 觸發長時間爬蟲）
   pull_request:
     branches: [main]
     paths:
-      - 'scraper/**'
-      - 'data/prefectures.json'
-      # 台灣全家爬蟲有自己的 scrape-tw workflow
-      - '!scraper/familymart.ts'
-      - '!scraper/fetch-familymart.ts'
-      - '!scraper/tw-postcodes.json'
-      - '!scraper/fetch-tw-lineup.ts'
-      - '!scraper/tw-jp-map.json'
-      - '!scraper/seven.ts'
-      - '!scraper/convert-seven.ts'
-      - '!scraper/tw-seven-map.json'
+      - '.github/workflows/scrape.yml'
+      - 'scraper/bandai-calendar.mjs'
+      - 'scraper/fetch-bandai-calendar.mjs'
+      - 'scraper/fetch-market.ts'
+      - 'scraper/market.ts'
+      - 'tests/bandai-calendar.test.mjs'
 
-# 防止多個 scrape 同時打 1kuji（會 rate limit）。同 group 後到的會等前一個完成。
+permissions:
+  contents: read
+
 concurrency:
-  group: scrape
+  group: scrape-jp-${{ github.event_name }}-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
-  scrape:
+  test:
     runs-on: ubuntu-latest
-    timeout-minutes: 360  # 視窗內預估 30-40 個 lottery × 3-8 分鐘 = 2-5 小時，留 buffer
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm test
+
+  japan-calendar:
+    needs: test
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-node@v4
         with:
-          node-version: '20'
-          cache: npm
-
-      - run: npm ci
-
-      - name: Run scraper
-        run: npm run scrape
-
-      # Mercari 成交行情（無頭瀏覽器）。失敗不擋店舖資料 commit，前端沿用上次的 market.json
-      - name: Install Chromium for market scrape
-        run: npx playwright install --with-deps chromium
-        continue-on-error: true
-
-      - name: Scrape Mercari market prices
-        run: npm run scrape:market
-        timeout-minutes: 60
-        continue-on-error: true
-
-      - name: Commit if data changed (skip on PR)
-        if: github.event_name != 'pull_request'
+          node-version: '22'
+      - run: node scraper/fetch-bandai-calendar.mjs
+      - name: Publish only data/schedule.json
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/
-          if git diff --staged --quiet; then
-            echo "No data changes, skipping commit."
-          else
-            git commit -m "data: scrape $(date -u +%Y-%m-%d)"
-            # 爬好幾個小時，期間 scrape-tw 可能已經 push 過；先 rebase 再推（改的是不同檔案）
-            for i in 1 2 3; do
-              git pull --rebase origin main && git push && exit 0
-              sleep 5
-            done
-            exit 1
-          fi
+          git add -- data/schedule.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "data: Bandai Japan calendar $(date -u +%Y-%m-%d)"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main || exit 1
+            git push && exit 0
+            sleep 5
+          done
+          exit 1
+
+  market:
+    needs: test
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Scrape Mercari market prices
+        run: npm run scrape:market
+        timeout-minutes: 60
+      - name: Publish only data/market.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -- data/market.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "data: Mercari market $(date -u +%Y-%m-%d)"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main || exit 1
+            git push && exit 0
+            sleep 5
+          done
+          exit 1

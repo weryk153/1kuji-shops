@@ -49,10 +49,10 @@ npm test                         # 跑單元測試
 
 ### GitHub Actions（一次性）
 
-`.github/workflows/scrape.yml` 會：
-- 每日 UTC 03:00（JST 12:00）自動跑爬蟲
-- 若 `data/` 有變更 → 自動 commit + push（觸發 Cloudflare Pages 重新部署）
-- 失敗時 GitHub 寄 email 給 repo owner
+`.github/workflows/scrape.yml` 每日台灣時間 03:00 分開更新：
+- 日本日曆：從 BANDAI SPIRITS 公開月曆補入本月及下月店頭資訊，保留原有賞品、線上時段及未列出的資料；`bandai_calendar_checked_at` 是月曆核對時間，不等於庫存或詳細資料更新時間。
+- Mercari：獨立執行，只寫 `data/market.json`；沒有可用成交資料時保留上次快照。
+- 日本店舖庫存沒有等效的公開替代來源，舊庫存仍保留原時間，不再由此排程發布。
 
 `.github/workflows/scrape-tw.yml` 每 6 小時抓一次台灣全家庫存（全家官方地圖 `stamp.family.com.tw/api/maps`，免登入，逐一查 368 個郵遞區號）。
 

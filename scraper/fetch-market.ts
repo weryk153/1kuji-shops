@@ -36,10 +36,15 @@ async function forceJpy(page: Page) {
   ]);
 }
 
+class SourceUnavailable extends Error {}
+
 async function searchSold(page: Page, query: string) {
   await forceJpy(page);
   const url = `https://jp.mercari.com/search?keyword=${encodeURIComponent(query)}&status=sold_out&sort=created_time&order=desc`;
-  await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 30000 });
+  const response = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 30000 });
+  if (response && (response.status() === 403 || response.status() === 429)) {
+    throw new SourceUnavailable(`Mercari returned HTTP ${response.status()}`);
+  }
   // 沒結果時不會出現 item-cell，等不到就當 0 筆
   await page.waitForSelector('[data-testid="item-cell"] [data-testid="item-tile-price"]', { timeout: 12000 }).catch(() => null);
   return page.$$eval('[data-testid="item-cell"]', (cells) => cells.map((c) => ({
@@ -81,6 +86,7 @@ async function main() {
   const ctx = await browser.newContext({ userAgent: UA, locale: 'ja-JP', viewport: { width: 1280, height: 2000 } });
   const page = await ctx.newPage();
   let failed = 0;
+  let observed = 0;
   try {
     for (const k of targets) {
       out.items[k.id] ??= {};
@@ -91,14 +97,16 @@ async function main() {
           const listings = await searchSold(page, query);
           const s = summarize(listings, p.rank);
           // 一筆都沒載到多半是頁面沒長出來，不是真的沒成交：保留上次的值
-          if (listings.length === 0 && out.items[k.id][p.rank]) {
+          if (listings.length === 0) {
             console.log(`  ${k.id} ${p.rank}: no listings, keep previous`);
             await sleep(GAP_MS);
             continue;
           }
+          observed++;
           out.items[k.id][p.rank] = { median: s.median, n: s.n, at: now.toISOString(), query };
           console.log(`  ${k.id} ${p.rank}: ${s.median ?? '-'} (n=${s.n}/${listings.length})`);
         } catch (err) {
+          if (err instanceof SourceUnavailable) throw err;
           failed++;
           console.warn(`  ! ${k.id} ${p.rank}: ${(err as Error).message.split('\n')[0]}`);
         }
@@ -108,6 +116,7 @@ async function main() {
   } finally {
     await browser.close();
   }
+  if (!observed) throw new Error('Mercari returned no usable listings; preserving the previous snapshot');
   await writeFile(`${DATA}/market.json`, JSON.stringify(out) + '\n');
   console.log(`done. ${failed} failed`);
   // 大量失敗（被擋）才算整體失敗，讓 workflow 標紅
