@@ -1,0 +1,54 @@
+name: scrape-jp-official-stock
+on:
+  schedule:
+    - cron: '27 1 * * *' # 每天台灣 09:27、日本 10:27
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/scrape-jp-official-stock.yml'
+      - 'scraper/*bandai-shop-stock.mjs'
+      - 'tests/bandai-shop-stock.test.mjs'
+      - 'web/official-stock.js'
+      - 'web/shops.html'
+concurrency:
+  group: jp-official-stock-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/bandai-shop-stock.test.mjs
+      - run: node --check web/official-stock.js
+  collect:
+    needs: test
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scraper/fetch-bandai-shop-stock.mjs
+      - name: Publish official inventory only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -- data/jp-official-stock.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "data: Japan official shop stock"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main || exit 1
+            git push && exit 0
+            sleep 5
+          done
+          exit 1
