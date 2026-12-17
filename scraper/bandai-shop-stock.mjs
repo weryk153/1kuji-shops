@@ -32,6 +32,29 @@ export function parseShopStock(html) {
       } else if (!stock.has(key)) stock.set(key, { id, title, price, status });
     }
   }
+  // Some branches publish a manual table instead of the product-card listing.
+  if (!stock.size) {
+    for (const [table] of html.matchAll(/<table\b[^>]*>[\s\S]*?<\/table>/gi)) {
+      const head = table.match(/<thead\b[^>]*>([\s\S]*?)<\/thead>/i)?.[1] ?? '';
+      const names = [...head.matchAll(/<th\b[^>]*>([\s\S]*?)<\/th>/gi)].map((m) => clean(m[1]));
+      const product = names.indexOf('商品名');
+      const availability = names.indexOf('在庫状況');
+      if (product < 0 || availability < 0) continue;
+      for (const [, row] of table.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)) {
+        const cells = [...row.matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/gi)].map((m) => m[1]);
+        const nameCell = cells[product] ?? '';
+        const title = clean(nameCell);
+        const symbol = clean(cells[availability] ?? '');
+        const status = /^[〇○◯]$/.test(symbol) ? '在庫あり'
+          : /^[×✕✖]$/.test(symbol) ? '売り切れ'
+          : /^[△▲]$/.test(symbol) && /[△▲]\s*→\s*残りわずか/.test(clean(html)) ? '残りわずか' : null;
+        if (!/^一番くじ/.test(title) || !status) continue;
+        const id = nameCell.match(/href="https:\/\/1kuji\.com\/products\/([a-z0-9_-]+)(?:[?#/"])/i)?.[1] ?? null;
+        const old = stock.get(title);
+        stock.set(title, { id, title, price: null, status: old && old.status !== status ? '要確認' : status });
+      }
+    }
+  }
   if (!stock.size) throw new Error('No explicit stock rows; preserve previous data');
   return [...stock.values()];
 }
