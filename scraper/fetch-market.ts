@@ -87,8 +87,9 @@ async function main() {
   const page = await ctx.newPage();
   let failed = 0;
   let observed = 0;
+  let blocked = false;
   try {
-    for (const k of targets) {
+    crawl: for (const k of targets) {
       out.items[k.id] ??= {};
       for (const p of k.prizes!) {
         if (!p.rank) continue;
@@ -106,7 +107,12 @@ async function main() {
           out.items[k.id][p.rank] = { median: s.median, n: s.n, at: now.toISOString(), query };
           console.log(`  ${k.id} ${p.rank}: ${s.median ?? '-'} (n=${s.n}/${listings.length})`);
         } catch (err) {
-          if (err instanceof SourceUnavailable) throw err;
+          if (err instanceof SourceUnavailable) {
+            // 被擋就停手，但已經抓到的要留下來
+            console.warn(`  ! ${err.message}, stop here`);
+            blocked = true;
+            break crawl;
+          }
           failed++;
           console.warn(`  ! ${k.id} ${p.rank}: ${(err as Error).message.split('\n')[0]}`);
         }
@@ -120,7 +126,7 @@ async function main() {
   await writeFile(`${DATA}/market.json`, JSON.stringify(out) + '\n');
   console.log(`done. ${failed} failed`);
   // 大量失敗（被擋）才算整體失敗，讓 workflow 標紅
-  if (failed > 0 && failed >= targets.length) process.exitCode = 1;
+  if (blocked || (failed > 0 && failed >= targets.length)) process.exitCode = 1;
 }
 
 main().catch((err) => {

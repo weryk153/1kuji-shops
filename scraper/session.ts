@@ -1,3 +1,5 @@
+import { readPage } from './product-page.ts';
+
 // 站方 WAF 會 403 掉非瀏覽器 UA，故偽裝成一般瀏覽器 (repo: github.com/weryk153/1kuji-shops)
 const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36';
 
@@ -10,8 +12,7 @@ export async function establishSession(): Promise<Session> {
   const res = await fetch('https://1kuji.com/shop_lists', {
     headers: { 'User-Agent': UA },
   });
-  if (!res.ok) throw new Error(`Session bootstrap failed: ${res.status}`);
-  const html = await res.text();
+  const html = await readPage(res, 'shop_lists');
   const csrf = html.match(/<meta name="csrf-token" content="([^"]+)"/)?.[1];
   if (!csrf) throw new Error('Could not find csrf-token meta tag');
   const setCookies = res.headers.getSetCookie();

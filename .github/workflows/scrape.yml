@@ -2,27 +2,28 @@ name: scrape
 
 on:
   schedule:
-    - cron: '0 19 * * *'  # 每日台灣時間 03:00
+    - cron: '0 19 * * *'  # 每日 UTC 19:00 (= 台灣時間 03:00 隔日)
   workflow_dispatch:
+  # PR 只跑測試，不爬資料
   pull_request:
     branches: [main]
     paths:
       - '.github/workflows/scrape.yml'
-      - 'scraper/bandai-calendar.mjs'
-      - 'scraper/fetch-bandai-calendar.mjs'
-      - 'scraper/fetch-market.ts'
-      - 'scraper/market.ts'
-      - 'tests/bandai-calendar.test.mjs'
+      - 'scraper/**'
+      - 'tests/**'
+      - 'package*.json'
 
 permissions:
   contents: read
 
+# 同時間只跑一個爬蟲；PR 的測試各自獨立，不用排隊
 concurrency:
-  group: scrape-jp-${{ github.event_name }}-${{ github.ref }}
+  group: scrape${{ github.event_name == 'pull_request' && format('-pr-{0}', github.ref) || '' }}
   cancel-in-progress: false
 
 jobs:
   test:
+    if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -33,36 +34,11 @@ jobs:
       - run: npm ci
       - run: npm test
 
-  japan-calendar:
-    needs: test
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+  # 日本發售日曆（1kuji.com/products）
+  schedule:
+    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - run: node scraper/fetch-bandai-calendar.mjs
-      - name: Publish only data/schedule.json
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -- data/schedule.json
-          if git diff --cached --quiet; then exit 0; fi
-          git commit -m "data: Bandai Japan calendar $(date -u +%Y-%m-%d)"
-          for attempt in 1 2 3; do
-            git pull --rebase origin main || exit 1
-            git push && exit 0
-            sleep 5
-          done
-          exit 1
-
-  market:
-    needs: test
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
+    timeout-minutes: 20
     permissions:
       contents: write
     steps:
@@ -72,20 +48,51 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci
+      - run: npm run scrape:schedule
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/schedule.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "data: 日本發售日曆 $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push && exit 0
+            sleep 5
+          done
+          exit 1
+
+  # Mercari 成交行情。排在日曆後面才讀得到新開賣的商品；日曆失敗就用舊日曆照跑
+  market:
+    needs: schedule
+    if: ${{ !cancelled() && github.event_name != 'pull_request' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main  # 預設是觸發當下的 commit，拿不到 schedule job 剛推的日曆
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
       - run: npx playwright install --with-deps chromium
       - name: Scrape Mercari market prices
         run: npm run scrape:market
         timeout-minutes: 60
-      - name: Publish only data/market.json
+      - name: Commit if changed
+        if: ${{ !cancelled() }}  # 中途被擋會標紅，但已抓到的部分仍要發布
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -- data/market.json
+          git add data/market.json
           if git diff --cached --quiet; then exit 0; fi
-          git commit -m "data: Mercari market $(date -u +%Y-%m-%d)"
-          for attempt in 1 2 3; do
-            git pull --rebase origin main || exit 1
-            git push && exit 0
+          git commit -m "data: Mercari 行情 $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push && exit 0
             sleep 5
           done
           exit 1

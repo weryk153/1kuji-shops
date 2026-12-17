@@ -14,6 +14,7 @@
 | 一番賞清單 | **API**：`GET /shop_lists/products.json` |
 | 店舖清單 | **API**：`GET /shop_lists/cities.json` + `GET /shop_lists/search.json`（兩階段） |
 | 抓取技術 | **`fetch`／`undici`／`got` 即可，不需要 Playwright** |
+| ⚠️ 2026-12 現況 | `/shop_lists` 已加 AWS WAF 驗證（HTTP 202 + `x-amzn-waf-action: challenge`），robots.txt 也對所有爬蟲禁止 `/shop_lists/{products,search,cities,gps}.json`；以下店舖 API 的內容僅供歷史參考。`/products` 仍可抓 |
 | robots.txt | 通用爬蟲允許 `/products`、`/shop_lists`、`/shops`；ClaudeBot/GPTBot/Perplexity 等被擋 |
 | 認證 | 需先 GET `/shop_lists`（取 cookie + 解析 `<meta name="csrf-token">`），後續 JSON 請求帶 `Cookie` + `X-CSRF-Token` |
 

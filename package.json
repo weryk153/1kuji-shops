@@ -8,6 +8,7 @@
   },
   "scripts": {
     "scrape": "tsx scraper/scrape.ts",
+    "scrape:schedule": "tsx scraper/update-schedule.ts",
     "fetch-geo": "tsx scripts/fetch-geo.ts",
     "test": "tsx --test tests/*.test.{ts,mjs}",
     "build": "bash scripts/build.sh",

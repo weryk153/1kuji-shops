@@ -27,7 +27,8 @@
 
 ```bash
 npm install
-npm run scrape                   # 抓資料 → data/（一番賞、店舖、發售日曆）
+npm run scrape:schedule          # 日本發售日曆 → data/schedule.json（約 2 分鐘）
+npm run scrape                   # 日本店舖庫存（2026-12 起官方擋下，目前必定失敗，見下方）
 npm run scrape:market            # Mercari 成交行情 → data/market.json（需 npx playwright install chromium）
 npm run scrape:tw                # 台灣全家一番賞庫存 → data/tw-familymart.json（約 2 分鐘）
 npm run scrape:tw-lineup         # 官方台灣清單（即將開賣／販售中）→ data/tw-lineup.json
@@ -49,10 +50,10 @@ npm test                         # 跑單元測試
 
 ### GitHub Actions（一次性）
 
-`.github/workflows/scrape.yml` 每日台灣時間 03:00 分開更新：
-- 日本日曆：從 BANDAI SPIRITS 公開月曆補入本月及下月店頭資訊，保留原有賞品、線上時段及未列出的資料；`bandai_calendar_checked_at` 是月曆核對時間，不等於庫存或詳細資料更新時間。
-- Mercari：獨立執行，只寫 `data/market.json`；沒有可用成交資料時保留上次快照。
-- 日本店舖庫存沒有等效的公開替代來源，舊庫存仍保留原時間，不再由此排程發布。
+`.github/workflows/scrape.yml` 每日台灣時間 03:00：
+- `schedule`：抓 1kuji.com 的 `/products` 清單與商品頁 → `data/schedule.json`（日期、線上時段、價格、取扱店、各賞）。
+- `market`：接著抓 Mercari 行情 → `data/market.json`。兩個 job 各自 commit，日曆失敗時行情照跑。
+- 日本店舖庫存（`data/lotteries.json`、`data/shops/`）停在 2026-12-07：官方在 `/shop_lists` 加了 AWS WAF 驗證，robots.txt 也禁止 `/shop_lists/*.json`，所以不再自動抓。
 
 `.github/workflows/scrape-tw.yml` 每 6 小時抓一次台灣全家庫存（全家官方地圖 `stamp.family.com.tw/api/maps`，免登入，逐一查 368 個郵遞區號）。
 

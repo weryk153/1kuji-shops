@@ -80,7 +80,15 @@ function render(it, hasShops) {
   official.target = '_blank';
   official.rel = 'noopener';
   actions.append(official);
-  if (!hasShops) actions.append(el('p', 'kuji-note', '店舖清單通常在開賣前兩週公布，公布後這裡會出現「找販售店舖」。'));
+  if (!hasShops) {
+    const note = el('p', 'kuji-note', '這款沒有店舖資料，請到');
+    const link = el('a', null, '官方店舖查詢');
+    link.href = 'https://1kuji.com/shop_lists';
+    link.target = '_blank';
+    link.rel = 'noopener';
+    note.append(link, '找販售店（通常在開賣前兩週公布）。');
+    actions.append(note);
+  }
   head.append(actions);
   root.append(head);
 
