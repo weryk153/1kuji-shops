@@ -8,7 +8,7 @@
   "release_date": "2026-12-19",
   "coverage": {
     "nationwide_complete": false,
-    "prefectures_complete": 2,
+    "prefectures_complete": 3,
     "prefectures_total": 47,
     "municipalities": [
       {
@@ -256,6 +256,198 @@
         "source_total_all_retailers": 1,
         "convenience_store_rows": 1,
         "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "47",
+        "city_code": "47201",
+        "city": "那覇市",
+        "source_total_all_retailers": 67,
+        "convenience_store_rows": 66,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "47",
+        "city_code": "47205",
+        "city": "宜野湾市",
+        "source_total_all_retailers": 11,
+        "convenience_store_rows": 11,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "47",
+        "city_code": "47208",
+        "city": "浦添市",
+        "source_total_all_retailers": 19,
+        "convenience_store_rows": 19,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "47",
+        "city_code": "47209",
+        "city": "名護市",
+        "source_total_all_retailers": 17,
+        "convenience_store_rows": 17,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "47",
+        "city_code": "47210",
+        "city": "糸満市",
+        "source_total_all_retailers": 5,
+        "convenience_store_rows": 5,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "47",
+        "city_code": "47211",
+        "city": "沖縄市",
+        "source_total_all_retailers": 20,
+        "convenience_store_rows": 20,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "47",
+        "city_code": "47212",
+        "city": "豊見城市",
+        "source_total_all_retailers": 12,
+        "convenience_store_rows": 12,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "47",
+        "city_code": "47213",
+        "city": "うるま市",
+        "source_total_all_retailers": 15,
+        "convenience_store_rows": 15,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "47",
+        "city_code": "47215",
+        "city": "南城市",
+        "source_total_all_retailers": 5,
+        "convenience_store_rows": 5,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "47",
+        "city_code": "47301",
+        "city": "国頭村",
+        "source_total_all_retailers": 1,
+        "convenience_store_rows": 1,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "47",
+        "city_code": "47306",
+        "city": "今帰仁村",
+        "source_total_all_retailers": 1,
+        "convenience_store_rows": 1,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "47",
+        "city_code": "47308",
+        "city": "本部町",
+        "source_total_all_retailers": 1,
+        "convenience_store_rows": 1,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "47",
+        "city_code": "47311",
+        "city": "恩納村",
+        "source_total_all_retailers": 3,
+        "convenience_store_rows": 3,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "47",
+        "city_code": "47313",
+        "city": "宜野座村",
+        "source_total_all_retailers": 2,
+        "convenience_store_rows": 2,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "47",
+        "city_code": "47314",
+        "city": "金武町",
+        "source_total_all_retailers": 1,
+        "convenience_store_rows": 1,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "47",
+        "city_code": "47324",
+        "city": "読谷村",
+        "source_total_all_retailers": 5,
+        "convenience_store_rows": 5,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "47",
+        "city_code": "47325",
+        "city": "嘉手納町",
+        "source_total_all_retailers": 1,
+        "convenience_store_rows": 1,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "47",
+        "city_code": "47326",
+        "city": "北谷町",
+        "source_total_all_retailers": 7,
+        "convenience_store_rows": 7,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "47",
+        "city_code": "47327",
+        "city": "北中城村",
+        "source_total_all_retailers": 2,
+        "convenience_store_rows": 2,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "47",
+        "city_code": "47328",
+        "city": "中城村",
+        "source_total_all_retailers": 3,
+        "convenience_store_rows": 3,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "47",
+        "city_code": "47329",
+        "city": "西原町",
+        "source_total_all_retailers": 3,
+        "convenience_store_rows": 3,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "47",
+        "city_code": "47348",
+        "city": "与那原町",
+        "source_total_all_retailers": 1,
+        "convenience_store_rows": 1,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "47",
+        "city_code": "47350",
+        "city": "南風原町",
+        "source_total_all_retailers": 3,
+        "convenience_store_rows": 3,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "47",
+        "city_code": "47362",
+        "city": "八重瀬町",
+        "source_total_all_retailers": 4,
+        "convenience_store_rows": 4,
+        "observed_on_jst": "2026-12-18"
       }
     ],
     "complete_prefectures": [
@@ -275,6 +467,15 @@
         "verified_municipalities": 11,
         "source_total_all_retailers": 58,
         "convenience_store_rows": 57,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "47",
+        "prefecture_name": "沖縄県",
+        "listed_municipalities": 24,
+        "verified_municipalities": 24,
+        "source_total_all_retailers": 209,
+        "convenience_store_rows": 208,
         "observed_on_jst": "2026-12-18"
       }
     ]
@@ -2232,6 +2433,1670 @@
       "prefecture_code": "31",
       "city": "大山町",
       "source_url": "https://1kuji.com/shops/123725"
+    },
+    {
+      "shop_id": "121287",
+      "name": "セブン‐イレブン 那覇楚辺１丁目店",
+      "address": "沖縄県那覇市楚辺１－３－６０",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/121287"
+    },
+    {
+      "shop_id": "115410",
+      "name": "セブン‐イレブン 那覇与儀東店",
+      "address": "沖縄県那覇市字与儀３６８番地１７",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/115410"
+    },
+    {
+      "shop_id": "111086",
+      "name": "セブン‐イレブン 壺川駅前店",
+      "address": "沖縄県那覇市壺川３丁目２−６",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/111086"
+    },
+    {
+      "shop_id": "118482",
+      "name": "セブン‐イレブン 那覇寄宮２丁目店",
+      "address": "沖縄県那覇市寄宮２丁目１７９−１",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/118482"
+    },
+    {
+      "shop_id": "118483",
+      "name": "セブン‐イレブン 那覇仲井真店",
+      "address": "沖縄県那覇市字仲井真３０６−１",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/118483"
+    },
+    {
+      "shop_id": "122198",
+      "name": "セブン‐イレブン 那覇一日橋店",
+      "address": "沖縄県那覇市字上間２８６−１",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/122198"
+    },
+    {
+      "shop_id": "114730",
+      "name": "セブン‐イレブン 那覇古波蔵２丁目店",
+      "address": "沖縄県那覇市古波蔵２丁目２５番３０号",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/114730"
+    },
+    {
+      "shop_id": "1003169",
+      "name": "セブン‐イレブン 那覇壺屋２丁目店",
+      "address": "沖縄県那覇市壺屋２丁目１４−９",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/1003169"
+    },
+    {
+      "shop_id": "123671",
+      "name": "セブン‐イレブン 那覇開南店",
+      "address": "沖縄県那覇市樋川２丁目１−３５",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/123671"
+    },
+    {
+      "shop_id": "112155",
+      "name": "セブン‐イレブン 那覇上間店",
+      "address": "沖縄県那覇市長田２丁目２６番５号",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/112155"
+    },
+    {
+      "shop_id": "1002383",
+      "name": "セブン‐イレブン 沖縄ハーバービューホテル店",
+      "address": "沖縄県那覇市泉崎２丁目４６番",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/1002383"
+    },
+    {
+      "shop_id": "114038",
+      "name": "セブン‐イレブン 那覇楚辺店",
+      "address": "沖縄県那覇市樋川１丁目３６−１",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/114038"
+    },
+    {
+      "shop_id": "1007092",
+      "name": "セブン‐イレブン 那覇宇栄原店",
+      "address": "沖縄県那覇市字宇栄原９２５−６",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/1007092"
+    },
+    {
+      "shop_id": "124220",
+      "name": "セブン‐イレブン 沖縄産業支援センター店",
+      "address": "沖縄県那覇市字小禄１８３１番１の１",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/124220"
+    },
+    {
+      "shop_id": "117990",
+      "name": "セブン‐イレブン 那覇小禄駅前店",
+      "address": "沖縄県那覇市金城５丁目２番６",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/117990"
+    },
+    {
+      "shop_id": "109506",
+      "name": "セブン‐イレブン 那覇小禄１丁目店",
+      "address": "沖縄県那覇市小禄１丁目１９−２４",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/109506"
+    },
+    {
+      "shop_id": "120686",
+      "name": "セブン‐イレブン 奥武山公園前店",
+      "address": "沖縄県那覇市鏡原町１番５号",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/120686"
+    },
+    {
+      "shop_id": "109502",
+      "name": "セブン‐イレブン 那覇金城２丁目店",
+      "address": "沖縄県那覇市金城２丁目２−１",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/109502"
+    },
+    {
+      "shop_id": "115232",
+      "name": "セブン‐イレブン 那覇旭町金秀ビル前店",
+      "address": "沖縄県那覇市旭町１１６−３７",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/115232"
+    },
+    {
+      "shop_id": "109509",
+      "name": "セブン‐イレブン 国際通ＯＴＳビル店",
+      "address": "沖縄県那覇市松尾１丁目２６１番３",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/109509"
+    },
+    {
+      "shop_id": "111087",
+      "name": "セブン‐イレブン 那覇久茂地３丁目店",
+      "address": "沖縄県那覇市久茂地３丁目１３−１",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/111087"
+    },
+    {
+      "shop_id": "110636",
+      "name": "セブン‐イレブン 那覇松山２丁目店",
+      "address": "沖縄県那覇市松山２丁目８番１２",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/110636"
+    },
+    {
+      "shop_id": "109511",
+      "name": "セブン‐イレブン 新天地浮島店",
+      "address": "沖縄県那覇市松尾２−２０−６",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/109511"
+    },
+    {
+      "shop_id": "121288",
+      "name": "セブン‐イレブン 那覇牧志店",
+      "address": "沖縄県那覇市牧志２丁目６７０−１",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/121288"
+    },
+    {
+      "shop_id": "115597",
+      "name": "セブン‐イレブン 那覇銘苅３丁目店",
+      "address": "沖縄県那覇市銘苅３－１０－１７",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/115597"
+    },
+    {
+      "shop_id": "109501",
+      "name": "セブン‐イレブン 那覇松山１丁目店",
+      "address": "沖縄県那覇市松山１丁目３−９",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/109501"
+    },
+    {
+      "shop_id": "121289",
+      "name": "セブン‐イレブン 那覇崇元寺通り店",
+      "address": "沖縄県那覇市泊１丁目７−１",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/121289"
+    },
+    {
+      "shop_id": "111408",
+      "name": "セブン‐イレブン 那覇西２丁目店",
+      "address": "沖縄県那覇市西２丁目３番１号",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/111408"
+    },
+    {
+      "shop_id": "1002525",
+      "name": "セブン‐イレブン 沖縄県庁店",
+      "address": "沖縄県那覇市泉崎１丁目２番２号",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/1002525"
+    },
+    {
+      "shop_id": "111409",
+      "name": "セブン‐イレブン ロワジールホテル那覇店",
+      "address": "沖縄県那覇市西３丁目２番１号",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/111409"
+    },
+    {
+      "shop_id": "110637",
+      "name": "セブン‐イレブン 国際通牧志２丁目店",
+      "address": "沖縄県那覇市牧志２丁目４−１４",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/110637"
+    },
+    {
+      "shop_id": "118222",
+      "name": "セブン‐イレブン 那覇リッチモンドホテル店",
+      "address": "沖縄県那覇市久茂地２丁目２３－１２",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/118222"
+    },
+    {
+      "shop_id": "1002073",
+      "name": "セブン‐イレブン 那覇久美橋店",
+      "address": "沖縄県那覇市久茂地３－２３－１",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/1002073"
+    },
+    {
+      "shop_id": "1002074",
+      "name": "セブン‐イレブン 那覇サンシャイン通り店",
+      "address": "沖縄県那覇市西１丁目１９−１",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/1002074"
+    },
+    {
+      "shop_id": "1006783",
+      "name": "セブン‐イレブン 那覇上之屋１丁目店",
+      "address": "沖縄県那覇市上之屋１丁目１８番３７号",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/1006783"
+    },
+    {
+      "shop_id": "118223",
+      "name": "セブン‐イレブン 那覇泊２丁目店",
+      "address": "沖縄県那覇市泊２丁目６番７号",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/118223"
+    },
+    {
+      "shop_id": "1003539",
+      "name": "セブン‐イレブン 国際通牧志１丁目店",
+      "address": "沖縄県那覇市牧志１−３−７０",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/1003539"
+    },
+    {
+      "shop_id": "1004564",
+      "name": "セブン‐イレブン 明治安田生命沖縄ビル店",
+      "address": "沖縄県那覇市久米２丁目４−１３",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/1004564"
+    },
+    {
+      "shop_id": "1005928",
+      "name": "セブン‐イレブン 那覇曙２丁目店",
+      "address": "沖縄県那覇市曙２丁目２４番１９号",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/1005928"
+    },
+    {
+      "shop_id": "109507",
+      "name": "セブン‐イレブン 那覇新都心公園前店",
+      "address": "沖縄県那覇市おもろまち４丁目１７−１",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/109507"
+    },
+    {
+      "shop_id": "113742",
+      "name": "セブン‐イレブン 那覇曙３丁目店",
+      "address": "沖縄県那覇市曙３丁目１１番１３",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/113742"
+    },
+    {
+      "shop_id": "1006784",
+      "name": "セブン‐イレブン 那覇若狭１丁目店",
+      "address": "沖縄県那覇市若狭１丁目１−１０",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/1006784"
+    },
+    {
+      "shop_id": "118484",
+      "name": "セブン‐イレブン 琉球新報天久ビル店",
+      "address": "沖縄県那覇市天久９０５",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/118484"
+    },
+    {
+      "shop_id": "119288",
+      "name": "セブン‐イレブン 那覇新都心銘苅店",
+      "address": "沖縄県那覇市銘苅２丁目４−３０",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/119288"
+    },
+    {
+      "shop_id": "1006785",
+      "name": "セブン‐イレブン 那覇高校前店",
+      "address": "沖縄県那覇市松尾１丁目２１番５５号",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/1006785"
+    },
+    {
+      "shop_id": "1007754",
+      "name": "セブン‐イレブン 那覇銘苅１丁目店",
+      "address": "沖縄県那覇市銘苅１丁目３番４６号",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/1007754"
+    },
+    {
+      "shop_id": "1002075",
+      "name": "セブン‐イレブン 那覇前島２丁目店",
+      "address": "沖縄県那覇市前島２丁目１９番２２",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/1002075"
+    },
+    {
+      "shop_id": "1008811",
+      "name": "セブン‐イレブン 那覇沖映通り店",
+      "address": "沖縄県那覇市牧志１−３−４３",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/1008811"
+    },
+    {
+      "shop_id": "124042",
+      "name": "セブン‐イレブン 那覇安岡店",
+      "address": "沖縄県那覇市字銘苅多和田原２１４−３",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/124042"
+    },
+    {
+      "shop_id": "115189",
+      "name": "セブン‐イレブン 那覇新都心天久店",
+      "address": "沖縄県那覇市天久１丁目９番１",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/115189"
+    },
+    {
+      "shop_id": "121290",
+      "name": "セブン‐イレブン 那覇天久１丁目店",
+      "address": "沖縄県那覇市天久１丁目２７−２７",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/121290"
+    },
+    {
+      "shop_id": "115757",
+      "name": "セブン‐イレブン 那覇前島店",
+      "address": "沖縄県那覇市前島１丁目１番３",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/115757"
+    },
+    {
+      "shop_id": "117991",
+      "name": "セブン‐イレブン 首里城下町ＪＡおきなわ店",
+      "address": "沖縄県那覇市首里汀良町１−２９−２",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/117991"
+    },
+    {
+      "shop_id": "1006617",
+      "name": "セブン‐イレブン 那覇真嘉比３丁目店",
+      "address": "沖縄県那覇市真嘉比３－５－１７",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/1006617"
+    },
+    {
+      "shop_id": "1003924",
+      "name": "セブン‐イレブン 那覇首里平良町１丁目店",
+      "address": "沖縄県那覇市首里平良町１丁目３７番",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/1003924"
+    },
+    {
+      "shop_id": "113743",
+      "name": "セブン‐イレブン 那覇真嘉比２丁目店",
+      "address": "沖縄県那覇市真嘉比２丁目５−１６",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/113743"
+    },
+    {
+      "shop_id": "114039",
+      "name": "セブン‐イレブン 那覇首里大名町３丁目店",
+      "address": "沖縄県那覇市首里大名町３丁目３５番３",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/114039"
+    },
+    {
+      "shop_id": "1008446",
+      "name": "セブン‐イレブン 那覇市立病院店",
+      "address": "沖縄県那覇市古島２丁目３１番地１",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/1008446"
+    },
+    {
+      "shop_id": "1006786",
+      "name": "セブン‐イレブン 首里石嶺２丁目店",
+      "address": "沖縄県那覇市首里石嶺町２丁目７０番地２６",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/1006786"
+    },
+    {
+      "shop_id": "114748",
+      "name": "セブン‐イレブン ＤＲ沖縄県庁前ロイネット店",
+      "address": "沖縄県那覇市泉崎１丁目１０−２１",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/114748"
+    },
+    {
+      "shop_id": "1004107",
+      "name": "セブン‐イレブン ＤＲ那覇おもろまちプレミア店",
+      "address": "沖縄県那覇市おもろまち４丁目２番１４号",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/1004107"
+    },
+    {
+      "shop_id": "109510",
+      "name": "セブン‐イレブン 国際通松尾１丁目店",
+      "address": "沖縄県那覇市松尾１丁目４",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/109510"
+    },
+    {
+      "shop_id": "1011644",
+      "name": "セブン‐イレブン 那覇栄町店",
+      "address": "沖縄県那覇市字安里３８８−３９",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/1011644"
+    },
+    {
+      "shop_id": "118488",
+      "name": "セブン‐イレブン 国際通安里１丁目店",
+      "address": "沖縄県那覇市安里１丁目１番５９",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/118488"
+    },
+    {
+      "shop_id": "1012409",
+      "name": "セブン‐イレブン 那覇泊３丁目店",
+      "address": "沖縄県那覇市泊３丁目１３−２",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/1012409"
+    },
+    {
+      "shop_id": "1012628",
+      "name": "セブン‐イレブン 那覇東町店",
+      "address": "沖縄県那覇市東町５ー１０",
+      "prefecture_code": "47",
+      "city": "那覇市",
+      "source_url": "https://1kuji.com/shops/1012628"
+    },
+    {
+      "shop_id": "1002217",
+      "name": "セブン‐イレブン 国頭辺土名店",
+      "address": "沖縄県国頭郡国頭村字辺土名１４１３番地３",
+      "prefecture_code": "47",
+      "city": "国頭村",
+      "source_url": "https://1kuji.com/shops/1002217"
+    },
+    {
+      "shop_id": "118481",
+      "name": "セブン‐イレブン 今帰仁平敷店",
+      "address": "沖縄県国頭郡今帰仁村字平敷３０７番１",
+      "prefecture_code": "47",
+      "city": "今帰仁村",
+      "source_url": "https://1kuji.com/shops/118481"
+    },
+    {
+      "shop_id": "1002218",
+      "name": "セブン‐イレブン 本部大浜店",
+      "address": "沖縄県国頭郡本部町字大浜大崎原８５０番１４",
+      "prefecture_code": "47",
+      "city": "本部町",
+      "source_url": "https://1kuji.com/shops/1002218"
+    },
+    {
+      "shop_id": "115613",
+      "name": "セブン‐イレブン 恩納前兼久店",
+      "address": "沖縄県国頭郡恩納村字前兼久比嘉川原１５９−１",
+      "prefecture_code": "47",
+      "city": "恩納村",
+      "source_url": "https://1kuji.com/shops/115613"
+    },
+    {
+      "shop_id": "114731",
+      "name": "セブン‐イレブン 恩納名嘉真店",
+      "address": "沖縄県国頭郡恩納村字名嘉真下袋原２１９９番１",
+      "prefecture_code": "47",
+      "city": "恩納村",
+      "source_url": "https://1kuji.com/shops/114731"
+    },
+    {
+      "shop_id": "1010134",
+      "name": "セブン‐イレブン 恩納山田店",
+      "address": "沖縄県国頭郡恩納村山田久良波原３１１７",
+      "prefecture_code": "47",
+      "city": "恩納村",
+      "source_url": "https://1kuji.com/shops/1010134"
+    },
+    {
+      "shop_id": "114732",
+      "name": "セブン‐イレブン 宜野座松田店",
+      "address": "沖縄県国頭郡宜野座村字松田サ−原２４３７番",
+      "prefecture_code": "47",
+      "city": "宜野座村",
+      "source_url": "https://1kuji.com/shops/114732"
+    },
+    {
+      "shop_id": "114736",
+      "name": "セブン‐イレブン 宜野座漢那店",
+      "address": "沖縄県国頭郡宜野座村字漢那１６２４",
+      "prefecture_code": "47",
+      "city": "宜野座村",
+      "source_url": "https://1kuji.com/shops/114736"
+    },
+    {
+      "shop_id": "1002078",
+      "name": "セブン‐イレブン 金武インター店",
+      "address": "沖縄県国頭郡金武町字金武８１３１番１",
+      "prefecture_code": "47",
+      "city": "金武町",
+      "source_url": "https://1kuji.com/shops/1002078"
+    },
+    {
+      "shop_id": "1004969",
+      "name": "セブン‐イレブン 読谷比謝矼店",
+      "address": "沖縄県中頭郡読谷村字比謝矼１０３番",
+      "prefecture_code": "47",
+      "city": "読谷村",
+      "source_url": "https://1kuji.com/shops/1004969"
+    },
+    {
+      "shop_id": "120689",
+      "name": "セブン‐イレブン 読谷都屋店",
+      "address": "沖縄県中頭郡読谷村字座喜味３１８９",
+      "prefecture_code": "47",
+      "city": "読谷村",
+      "source_url": "https://1kuji.com/shops/120689"
+    },
+    {
+      "shop_id": "1002077",
+      "name": "セブン‐イレブン 読谷大湾店",
+      "address": "沖縄県中頭郡読谷村字大湾５３１−１３",
+      "prefecture_code": "47",
+      "city": "読谷村",
+      "source_url": "https://1kuji.com/shops/1002077"
+    },
+    {
+      "shop_id": "124045",
+      "name": "セブン‐イレブン 読谷喜名店",
+      "address": "沖縄県中頭郡読谷村喜名２２２４−３",
+      "prefecture_code": "47",
+      "city": "読谷村",
+      "source_url": "https://1kuji.com/shops/124045"
+    },
+    {
+      "shop_id": "115616",
+      "name": "セブン‐イレブン 読谷波平店",
+      "address": "沖縄県中頭郡読谷村字波平８４８",
+      "prefecture_code": "47",
+      "city": "読谷村",
+      "source_url": "https://1kuji.com/shops/115616"
+    },
+    {
+      "shop_id": "1000837",
+      "name": "セブン‐イレブン 嘉手納水釜店",
+      "address": "沖縄県中頭郡嘉手納町字水釜１９２−２",
+      "prefecture_code": "47",
+      "city": "嘉手納町",
+      "source_url": "https://1kuji.com/shops/1000837"
+    },
+    {
+      "shop_id": "109512",
+      "name": "セブン‐イレブン 北谷北前１丁目店",
+      "address": "沖縄県中頭郡北谷町北前１丁目２０−１",
+      "prefecture_code": "47",
+      "city": "北谷町",
+      "source_url": "https://1kuji.com/shops/109512"
+    },
+    {
+      "shop_id": "116582",
+      "name": "セブン‐イレブン 北谷伊平店",
+      "address": "沖縄県中頭郡北谷町伊平２丁目７番３４号",
+      "prefecture_code": "47",
+      "city": "北谷町",
+      "source_url": "https://1kuji.com/shops/116582"
+    },
+    {
+      "shop_id": "1004699",
+      "name": "セブン‐イレブン 北谷美浜２丁目店",
+      "address": "沖縄県中頭郡北谷町美浜２丁目６−１",
+      "prefecture_code": "47",
+      "city": "北谷町",
+      "source_url": "https://1kuji.com/shops/1004699"
+    },
+    {
+      "shop_id": "115611",
+      "name": "セブン‐イレブン 北谷上勢頭店",
+      "address": "沖縄県中頭郡北谷町字上勢頭８１４番５",
+      "prefecture_code": "47",
+      "city": "北谷町",
+      "source_url": "https://1kuji.com/shops/115611"
+    },
+    {
+      "shop_id": "1006880",
+      "name": "セブン‐イレブン 北谷浜川店",
+      "address": "沖縄県中頭郡北谷町浜川千原５−２",
+      "prefecture_code": "47",
+      "city": "北谷町",
+      "source_url": "https://1kuji.com/shops/1006880"
+    },
+    {
+      "shop_id": "120688",
+      "name": "セブン‐イレブン 北谷国体道路上勢頭店",
+      "address": "沖縄県中頭郡北谷町上勢頭８１２−１",
+      "prefecture_code": "47",
+      "city": "北谷町",
+      "source_url": "https://1kuji.com/shops/120688"
+    },
+    {
+      "shop_id": "1010001",
+      "name": "セブン‐イレブン 北谷美浜３丁目店",
+      "address": "沖縄県中頭郡北谷町美浜３丁目１番１",
+      "prefecture_code": "47",
+      "city": "北谷町",
+      "source_url": "https://1kuji.com/shops/1010001"
+    },
+    {
+      "shop_id": "111399",
+      "name": "セブン‐イレブン 北中城ライカム店",
+      "address": "沖縄県中頭郡北中城村字ライカム４７７",
+      "prefecture_code": "47",
+      "city": "北中城村",
+      "source_url": "https://1kuji.com/shops/111399"
+    },
+    {
+      "shop_id": "1005438",
+      "name": "セブン‐イレブン 北中城安谷屋店",
+      "address": "沖縄県中頭郡北中城村安谷屋１３５４－１",
+      "prefecture_code": "47",
+      "city": "北中城村",
+      "source_url": "https://1kuji.com/shops/1005438"
+    },
+    {
+      "shop_id": "111088",
+      "name": "セブン‐イレブン 琉球大学東口店",
+      "address": "沖縄県中頭郡中城村字南上原９５０番地",
+      "prefecture_code": "47",
+      "city": "中城村",
+      "source_url": "https://1kuji.com/shops/111088"
+    },
+    {
+      "shop_id": "110304",
+      "name": "セブン‐イレブン 中城村泊店",
+      "address": "沖縄県中頭郡中城村字泊前原４２１番１",
+      "prefecture_code": "47",
+      "city": "中城村",
+      "source_url": "https://1kuji.com/shops/110304"
+    },
+    {
+      "shop_id": "113744",
+      "name": "セブン‐イレブン 中城村南上原店",
+      "address": "沖縄県中頭郡中城村那覇広域都市計画事業南上原区画整理事業１３３街区０",
+      "prefecture_code": "47",
+      "city": "中城村",
+      "source_url": "https://1kuji.com/shops/113744"
+    },
+    {
+      "shop_id": "1005727",
+      "name": "セブン‐イレブン 西原我謝店",
+      "address": "沖縄県中頭郡西原町字我謝８１０−７",
+      "prefecture_code": "47",
+      "city": "西原町",
+      "source_url": "https://1kuji.com/shops/1005727"
+    },
+    {
+      "shop_id": "1008400",
+      "name": "セブン‐イレブン 西原翁長店",
+      "address": "沖縄県中頭郡西原町字翁長２４９番",
+      "prefecture_code": "47",
+      "city": "西原町",
+      "source_url": "https://1kuji.com/shops/1008400"
+    },
+    {
+      "shop_id": "1009789",
+      "name": "セブン‐イレブン 西原上原１丁目店",
+      "address": "沖縄県中頭郡西原町上原１丁目２６番１",
+      "prefecture_code": "47",
+      "city": "西原町",
+      "source_url": "https://1kuji.com/shops/1009789"
+    },
+    {
+      "shop_id": "112156",
+      "name": "セブン‐イレブン 与那原町与那原店",
+      "address": "沖縄県島尻郡与那原町与那原９７７",
+      "prefecture_code": "47",
+      "city": "与那原町",
+      "source_url": "https://1kuji.com/shops/112156"
+    },
+    {
+      "shop_id": "111410",
+      "name": "セブン‐イレブン 津嘉山ＪＡおきなわ店",
+      "address": "沖縄県島尻郡南風原町津嘉山３４３−１",
+      "prefecture_code": "47",
+      "city": "南風原町",
+      "source_url": "https://1kuji.com/shops/111410"
+    },
+    {
+      "shop_id": "118486",
+      "name": "セブン‐イレブン 南風原津嘉山南店",
+      "address": "沖縄県島尻郡南風原町字津嘉山１５６５",
+      "prefecture_code": "47",
+      "city": "南風原町",
+      "source_url": "https://1kuji.com/shops/118486"
+    },
+    {
+      "shop_id": "109742",
+      "name": "セブン‐イレブン 南風原新川店",
+      "address": "沖縄県島尻郡南風原町字新川２１８番地２",
+      "prefecture_code": "47",
+      "city": "南風原町",
+      "source_url": "https://1kuji.com/shops/109742"
+    },
+    {
+      "shop_id": "111412",
+      "name": "セブン‐イレブン 八重瀬東風平店",
+      "address": "沖縄県島尻郡八重瀬町字伊覇６５−１７",
+      "prefecture_code": "47",
+      "city": "八重瀬町",
+      "source_url": "https://1kuji.com/shops/111412"
+    },
+    {
+      "shop_id": "109508",
+      "name": "セブン‐イレブン 東風平ＪＡおきなわ店",
+      "address": "沖縄県島尻郡八重瀬町字東風平３８８",
+      "prefecture_code": "47",
+      "city": "八重瀬町",
+      "source_url": "https://1kuji.com/shops/109508"
+    },
+    {
+      "shop_id": "1002384",
+      "name": "セブン‐イレブン 南部徳洲会病院店",
+      "address": "沖縄県島尻郡八重瀬町字外間１７１番１",
+      "prefecture_code": "47",
+      "city": "八重瀬町",
+      "source_url": "https://1kuji.com/shops/1002384"
+    },
+    {
+      "shop_id": "1006618",
+      "name": "セブン‐イレブン 八重瀬東風平西店",
+      "address": "沖縄県島尻郡八重瀬町字東風平西原１２１８番１",
+      "prefecture_code": "47",
+      "city": "八重瀬町",
+      "source_url": "https://1kuji.com/shops/1006618"
+    },
+    {
+      "shop_id": "1001638",
+      "name": "セブン‐イレブン 宜野湾真栄原３丁目店",
+      "address": "沖縄県宜野湾市真栄原３丁目１１０−１３",
+      "prefecture_code": "47",
+      "city": "宜野湾市",
+      "source_url": "https://1kuji.com/shops/1001638"
+    },
+    {
+      "shop_id": "120687",
+      "name": "セブン‐イレブン 宜野湾真栄原２丁目店",
+      "address": "沖縄県宜野湾市真栄原２丁目３０番３",
+      "prefecture_code": "47",
+      "city": "宜野湾市",
+      "source_url": "https://1kuji.com/shops/120687"
+    },
+    {
+      "shop_id": "111129",
+      "name": "セブン‐イレブン 琉球大学北口店",
+      "address": "沖縄県宜野湾市我如古２丁目１１−１",
+      "prefecture_code": "47",
+      "city": "宜野湾市",
+      "source_url": "https://1kuji.com/shops/111129"
+    },
+    {
+      "shop_id": "115599",
+      "name": "セブン‐イレブン 宜野湾我如古４丁目店",
+      "address": "沖縄県宜野湾市我如古４丁目５－１１",
+      "prefecture_code": "47",
+      "city": "宜野湾市",
+      "source_url": "https://1kuji.com/shops/115599"
+    },
+    {
+      "shop_id": "1002527",
+      "name": "セブン‐イレブン 宜野湾２丁目店",
+      "address": "沖縄県宜野湾市宜野湾２丁目９番９号",
+      "prefecture_code": "47",
+      "city": "宜野湾市",
+      "source_url": "https://1kuji.com/shops/1002527"
+    },
+    {
+      "shop_id": "118487",
+      "name": "セブン‐イレブン 宜野湾神山１丁目店",
+      "address": "沖縄県宜野湾市神山１丁目５１３",
+      "prefecture_code": "47",
+      "city": "宜野湾市",
+      "source_url": "https://1kuji.com/shops/118487"
+    },
+    {
+      "shop_id": "120134",
+      "name": "セブン‐イレブン 宜野湾長田１丁目店",
+      "address": "沖縄県宜野湾市長田１丁目２６−２１",
+      "prefecture_code": "47",
+      "city": "宜野湾市",
+      "source_url": "https://1kuji.com/shops/120134"
+    },
+    {
+      "shop_id": "118162",
+      "name": "セブン‐イレブン 沖縄国際大学店",
+      "address": "沖縄県宜野湾市宜野湾２丁目６番１号",
+      "prefecture_code": "47",
+      "city": "宜野湾市",
+      "source_url": "https://1kuji.com/shops/118162"
+    },
+    {
+      "shop_id": "124043",
+      "name": "セブン‐イレブン 宜野湾真志喜店",
+      "address": "沖縄県宜野湾市真志喜６２５—３",
+      "prefecture_code": "47",
+      "city": "宜野湾市",
+      "source_url": "https://1kuji.com/shops/124043"
+    },
+    {
+      "shop_id": "1012394",
+      "name": "セブン‐イレブン 宜野湾野嵩１丁目店",
+      "address": "沖縄県宜野湾市野嵩１丁目３５−７",
+      "prefecture_code": "47",
+      "city": "宜野湾市",
+      "source_url": "https://1kuji.com/shops/1012394"
+    },
+    {
+      "shop_id": "1013300",
+      "name": "セブン‐イレブン 宜野湾嘉数３丁目店",
+      "address": "沖縄県宜野湾市嘉数３丁目２６４番３",
+      "prefecture_code": "47",
+      "city": "宜野湾市",
+      "source_url": "https://1kuji.com/shops/1013300"
+    },
+    {
+      "shop_id": "115614",
+      "name": "セブン‐イレブン 浦添城間かねひで店",
+      "address": "沖縄県浦添市字城間赤畑３０１２−２",
+      "prefecture_code": "47",
+      "city": "浦添市",
+      "source_url": "https://1kuji.com/shops/115614"
+    },
+    {
+      "shop_id": "111128",
+      "name": "セブン‐イレブン 浦添前田店",
+      "address": "沖縄県浦添市前田１２５１番",
+      "prefecture_code": "47",
+      "city": "浦添市",
+      "source_url": "https://1kuji.com/shops/111128"
+    },
+    {
+      "shop_id": "1003349",
+      "name": "セブン‐イレブン 浦添牧港１丁目店",
+      "address": "沖縄県浦添市牧港１丁目６４−１７",
+      "prefecture_code": "47",
+      "city": "浦添市",
+      "source_url": "https://1kuji.com/shops/1003349"
+    },
+    {
+      "shop_id": "1005929",
+      "name": "セブン‐イレブン 浦添港川１丁目店",
+      "address": "沖縄県浦添市港川１丁目２４－１８",
+      "prefecture_code": "47",
+      "city": "浦添市",
+      "source_url": "https://1kuji.com/shops/1005929"
+    },
+    {
+      "shop_id": "118436",
+      "name": "セブン‐イレブン 浦添城間４丁目店",
+      "address": "沖縄県浦添市城間４丁目３５番３−２号",
+      "prefecture_code": "47",
+      "city": "浦添市",
+      "source_url": "https://1kuji.com/shops/118436"
+    },
+    {
+      "shop_id": "120471",
+      "name": "セブン‐イレブン 浦添牧港５丁目店",
+      "address": "沖縄県浦添市牧港５丁目３８番",
+      "prefecture_code": "47",
+      "city": "浦添市",
+      "source_url": "https://1kuji.com/shops/120471"
+    },
+    {
+      "shop_id": "1009000",
+      "name": "セブン‐イレブン 浦添沢岻店",
+      "address": "沖縄県浦添市沢岻道平原１１２７−１",
+      "prefecture_code": "47",
+      "city": "浦添市",
+      "source_url": "https://1kuji.com/shops/1009000"
+    },
+    {
+      "shop_id": "110638",
+      "name": "セブン‐イレブン 浦添宮城２丁目店",
+      "address": "沖縄県浦添市宮城２丁目１７−３",
+      "prefecture_code": "47",
+      "city": "浦添市",
+      "source_url": "https://1kuji.com/shops/110638"
+    },
+    {
+      "shop_id": "1004805",
+      "name": "セブン‐イレブン 浦添経塚店",
+      "address": "沖縄県浦添市字経塚３７０−２",
+      "prefecture_code": "47",
+      "city": "浦添市",
+      "source_url": "https://1kuji.com/shops/1004805"
+    },
+    {
+      "shop_id": "1001636",
+      "name": "セブン‐イレブン 浦添市役所前店",
+      "address": "沖縄県浦添市安波茶１丁目９５番３",
+      "prefecture_code": "47",
+      "city": "浦添市",
+      "source_url": "https://1kuji.com/shops/1001636"
+    },
+    {
+      "shop_id": "109627",
+      "name": "セブン‐イレブン 浦添内間１丁目店",
+      "address": "沖縄県浦添市内間１丁目２−１",
+      "prefecture_code": "47",
+      "city": "浦添市",
+      "source_url": "https://1kuji.com/shops/109627"
+    },
+    {
+      "shop_id": "114747",
+      "name": "セブン‐イレブン 浦添宮城５丁目店",
+      "address": "沖縄県浦添市宮城５丁目９番１号",
+      "prefecture_code": "47",
+      "city": "浦添市",
+      "source_url": "https://1kuji.com/shops/114747"
+    },
+    {
+      "shop_id": "123672",
+      "name": "セブン‐イレブン 浦添牧港４丁目店",
+      "address": "沖縄県浦添市牧港４丁目５９６番",
+      "prefecture_code": "47",
+      "city": "浦添市",
+      "source_url": "https://1kuji.com/shops/123672"
+    },
+    {
+      "shop_id": "1001637",
+      "name": "セブン‐イレブン 浦添当山２丁目店",
+      "address": "沖縄県浦添市当山２丁目９番１",
+      "prefecture_code": "47",
+      "city": "浦添市",
+      "source_url": "https://1kuji.com/shops/1001637"
+    },
+    {
+      "shop_id": "115057",
+      "name": "セブン‐イレブン 国立劇場おきなわ前店",
+      "address": "沖縄県浦添市勢理客４丁目５６１番１０",
+      "prefecture_code": "47",
+      "city": "浦添市",
+      "source_url": "https://1kuji.com/shops/115057"
+    },
+    {
+      "shop_id": "1006616",
+      "name": "セブン‐イレブン 浦添屋富祖３丁目店",
+      "address": "沖縄県浦添市屋富祖３丁目１番７号",
+      "prefecture_code": "47",
+      "city": "浦添市",
+      "source_url": "https://1kuji.com/shops/1006616"
+    },
+    {
+      "shop_id": "118485",
+      "name": "セブン‐イレブン 浦添パイプライン伊祖店",
+      "address": "沖縄県浦添市伊祖２丁目１２９−２",
+      "prefecture_code": "47",
+      "city": "浦添市",
+      "source_url": "https://1kuji.com/shops/118485"
+    },
+    {
+      "shop_id": "1003906",
+      "name": "セブン‐イレブン 浦添グリーンハイツ経塚店",
+      "address": "沖縄県浦添市字経塚７８９－２",
+      "prefecture_code": "47",
+      "city": "浦添市",
+      "source_url": "https://1kuji.com/shops/1003906"
+    },
+    {
+      "shop_id": "115598",
+      "name": "セブン‐イレブン 浦添内間５丁目店",
+      "address": "沖縄県浦添市内間５丁目４３３番",
+      "prefecture_code": "47",
+      "city": "浦添市",
+      "source_url": "https://1kuji.com/shops/115598"
+    },
+    {
+      "shop_id": "115612",
+      "name": "セブン‐イレブン 名護真喜屋店",
+      "address": "沖縄県名護市字真喜屋黒崎７９９番１",
+      "prefecture_code": "47",
+      "city": "名護市",
+      "source_url": "https://1kuji.com/shops/115612"
+    },
+    {
+      "shop_id": "111406",
+      "name": "セブン‐イレブン 名護宇茂佐の森２丁目店",
+      "address": "沖縄県名護市宇茂佐の森２丁目１４−２",
+      "prefecture_code": "47",
+      "city": "名護市",
+      "source_url": "https://1kuji.com/shops/111406"
+    },
+    {
+      "shop_id": "121284",
+      "name": "セブン‐イレブン 名護宇茂佐店",
+      "address": "沖縄県名護市宇茂佐１６６９番地",
+      "prefecture_code": "47",
+      "city": "名護市",
+      "source_url": "https://1kuji.com/shops/121284"
+    },
+    {
+      "shop_id": "113740",
+      "name": "セブン‐イレブン 名護屋部店",
+      "address": "沖縄県名護市屋部５００",
+      "prefecture_code": "47",
+      "city": "名護市",
+      "source_url": "https://1kuji.com/shops/113740"
+    },
+    {
+      "shop_id": "1008070",
+      "name": "セブン‐イレブン 名護バイパス宮里店",
+      "address": "沖縄県名護市字宮里８７１番５",
+      "prefecture_code": "47",
+      "city": "名護市",
+      "source_url": "https://1kuji.com/shops/1008070"
+    },
+    {
+      "shop_id": "121285",
+      "name": "セブン‐イレブン 名護大東１丁目店",
+      "address": "沖縄県名護市大東１丁目１６５２",
+      "prefecture_code": "47",
+      "city": "名護市",
+      "source_url": "https://1kuji.com/shops/121285"
+    },
+    {
+      "shop_id": "1000007",
+      "name": "セブン‐イレブン 名護大南２丁目店",
+      "address": "沖縄県名護市大南２丁目１２２６",
+      "prefecture_code": "47",
+      "city": "名護市",
+      "source_url": "https://1kuji.com/shops/1000007"
+    },
+    {
+      "shop_id": "111085",
+      "name": "セブン‐イレブン 名護大北４丁目店",
+      "address": "沖縄県名護市大北４丁目２１番１６号",
+      "prefecture_code": "47",
+      "city": "名護市",
+      "source_url": "https://1kuji.com/shops/111085"
+    },
+    {
+      "shop_id": "118185",
+      "name": "セブン‐イレブン 名護名桜大学前店",
+      "address": "沖縄県名護市字為又為又原１１９９番１７",
+      "prefecture_code": "47",
+      "city": "名護市",
+      "source_url": "https://1kuji.com/shops/118185"
+    },
+    {
+      "shop_id": "111407",
+      "name": "セブン‐イレブン 名護宮里５丁目店",
+      "address": "沖縄県名護市宮里５丁目２０－５",
+      "prefecture_code": "47",
+      "city": "名護市",
+      "source_url": "https://1kuji.com/shops/111407"
+    },
+    {
+      "shop_id": "1005437",
+      "name": "セブン‐イレブン 名護宮里３丁目店",
+      "address": "沖縄県名護市宮里３丁目１番２号",
+      "prefecture_code": "47",
+      "city": "名護市",
+      "source_url": "https://1kuji.com/shops/1005437"
+    },
+    {
+      "shop_id": "1002770",
+      "name": "セブン‐イレブン 名護勝山病院前店",
+      "address": "沖縄県名護市字屋部４７０−４",
+      "prefecture_code": "47",
+      "city": "名護市",
+      "source_url": "https://1kuji.com/shops/1002770"
+    },
+    {
+      "shop_id": "120684",
+      "name": "セブン‐イレブン 名護世冨慶店",
+      "address": "沖縄県名護市世冨慶４３７番１",
+      "prefecture_code": "47",
+      "city": "名護市",
+      "source_url": "https://1kuji.com/shops/120684"
+    },
+    {
+      "shop_id": "118160",
+      "name": "セブン‐イレブン 名護東江４丁目店",
+      "address": "沖縄県名護市東江４−２２−３０",
+      "prefecture_code": "47",
+      "city": "名護市",
+      "source_url": "https://1kuji.com/shops/118160"
+    },
+    {
+      "shop_id": "120685",
+      "name": "セブン‐イレブン 名護為又店",
+      "address": "沖縄県名護市為又８５９−１",
+      "prefecture_code": "47",
+      "city": "名護市",
+      "source_url": "https://1kuji.com/shops/120685"
+    },
+    {
+      "shop_id": "1003348",
+      "name": "セブン‐イレブン 名護呉我店",
+      "address": "沖縄県名護市字呉我５６３",
+      "prefecture_code": "47",
+      "city": "名護市",
+      "source_url": "https://1kuji.com/shops/1003348"
+    },
+    {
+      "shop_id": "1009791",
+      "name": "セブン‐イレブン 名護伊差川店",
+      "address": "沖縄県名護市伊差川４９１番１",
+      "prefecture_code": "47",
+      "city": "名護市",
+      "source_url": "https://1kuji.com/shops/1009791"
+    },
+    {
+      "shop_id": "109513",
+      "name": "セブン‐イレブン 糸満兼城サンプラザ糸満店",
+      "address": "沖縄県糸満市兼城４００",
+      "prefecture_code": "47",
+      "city": "糸満市",
+      "source_url": "https://1kuji.com/shops/109513"
+    },
+    {
+      "shop_id": "109514",
+      "name": "セブン‐イレブン 糸満真栄里東店",
+      "address": "沖縄県糸満市字糸満１５８２",
+      "prefecture_code": "47",
+      "city": "糸満市",
+      "source_url": "https://1kuji.com/shops/109514"
+    },
+    {
+      "shop_id": "109504",
+      "name": "セブン‐イレブン 糸満座波店",
+      "address": "沖縄県糸満市字座波１０７１−１",
+      "prefecture_code": "47",
+      "city": "糸満市",
+      "source_url": "https://1kuji.com/shops/109504"
+    },
+    {
+      "shop_id": "1005930",
+      "name": "セブン‐イレブン 糸満伊原店",
+      "address": "沖縄県糸満市字伊原１５５−４",
+      "prefecture_code": "47",
+      "city": "糸満市",
+      "source_url": "https://1kuji.com/shops/1005930"
+    },
+    {
+      "shop_id": "1009876",
+      "name": "セブン‐イレブン 糸満照屋店",
+      "address": "沖縄県糸満市字照屋１２２５−２",
+      "prefecture_code": "47",
+      "city": "糸満市",
+      "source_url": "https://1kuji.com/shops/1009876"
+    },
+    {
+      "shop_id": "115615",
+      "name": "セブン‐イレブン 沖縄登川２丁目店",
+      "address": "沖縄県沖縄市登川２丁目９－１４",
+      "prefecture_code": "47",
+      "city": "沖縄市",
+      "source_url": "https://1kuji.com/shops/115615"
+    },
+    {
+      "shop_id": "110293",
+      "name": "セブン‐イレブン 沖縄高原６丁目店",
+      "address": "沖縄県沖縄市高原６丁目９番４",
+      "prefecture_code": "47",
+      "city": "沖縄市",
+      "source_url": "https://1kuji.com/shops/110293"
+    },
+    {
+      "shop_id": "1004804",
+      "name": "セブン‐イレブン 沖縄山内４丁目店",
+      "address": "沖縄県沖縄市山内４丁目１０－６",
+      "prefecture_code": "47",
+      "city": "沖縄市",
+      "source_url": "https://1kuji.com/shops/1004804"
+    },
+    {
+      "shop_id": "1003350",
+      "name": "セブン‐イレブン 沖縄園田１丁目店",
+      "address": "沖縄県沖縄市園田１丁目１番２１号",
+      "prefecture_code": "47",
+      "city": "沖縄市",
+      "source_url": "https://1kuji.com/shops/1003350"
+    },
+    {
+      "shop_id": "119990",
+      "name": "セブン‐イレブン 沖縄高原２丁目店",
+      "address": "沖縄県沖縄市高原２丁目１２４２番",
+      "prefecture_code": "47",
+      "city": "沖縄市",
+      "source_url": "https://1kuji.com/shops/119990"
+    },
+    {
+      "shop_id": "120472",
+      "name": "セブン‐イレブン 沖縄諸見里１丁目店",
+      "address": "沖縄県沖縄市諸見里１丁目２４番１号",
+      "prefecture_code": "47",
+      "city": "沖縄市",
+      "source_url": "https://1kuji.com/shops/120472"
+    },
+    {
+      "shop_id": "121291",
+      "name": "セブン‐イレブン 沖縄泡瀬店",
+      "address": "沖縄県沖縄市高原６丁目１番４",
+      "prefecture_code": "47",
+      "city": "沖縄市",
+      "source_url": "https://1kuji.com/shops/121291"
+    },
+    {
+      "shop_id": "1006787",
+      "name": "セブン‐イレブン 沖縄知花５丁目店",
+      "address": "沖縄県沖縄市知花５丁目３３番５号",
+      "prefecture_code": "47",
+      "city": "沖縄市",
+      "source_url": "https://1kuji.com/shops/1006787"
+    },
+    {
+      "shop_id": "1002076",
+      "name": "セブン‐イレブン 沖縄泡瀬２丁目店",
+      "address": "沖縄県沖縄市泡瀬２丁目９９番１",
+      "prefecture_code": "47",
+      "city": "沖縄市",
+      "source_url": "https://1kuji.com/shops/1002076"
+    },
+    {
+      "shop_id": "1008812",
+      "name": "セブン‐イレブン 沖縄宮里３丁目店",
+      "address": "沖縄県沖縄市宮里３丁目４５６−７",
+      "prefecture_code": "47",
+      "city": "沖縄市",
+      "source_url": "https://1kuji.com/shops/1008812"
+    },
+    {
+      "shop_id": "1004892",
+      "name": "セブン‐イレブン 沖縄越来２丁目店",
+      "address": "沖縄県沖縄市越来２丁目２３−１",
+      "prefecture_code": "47",
+      "city": "沖縄市",
+      "source_url": "https://1kuji.com/shops/1004892"
+    },
+    {
+      "shop_id": "111089",
+      "name": "セブン‐イレブン 沖縄胡屋１丁目店",
+      "address": "沖縄県沖縄市胡屋１丁目２−６",
+      "prefecture_code": "47",
+      "city": "沖縄市",
+      "source_url": "https://1kuji.com/shops/111089"
+    },
+    {
+      "shop_id": "110294",
+      "name": "セブン‐イレブン 沖縄美里店",
+      "address": "沖縄県沖縄市美原１丁目２１番４",
+      "prefecture_code": "47",
+      "city": "沖縄市",
+      "source_url": "https://1kuji.com/shops/110294"
+    },
+    {
+      "shop_id": "1005726",
+      "name": "セブン‐イレブン 沖縄古謝３丁目店",
+      "address": "沖縄県沖縄市古謝３丁目２７－８",
+      "prefecture_code": "47",
+      "city": "沖縄市",
+      "source_url": "https://1kuji.com/shops/1005726"
+    },
+    {
+      "shop_id": "115411",
+      "name": "セブン‐イレブン 沖縄宮里４丁目店",
+      "address": "沖縄県沖縄市宮里４丁目３番１０号",
+      "prefecture_code": "47",
+      "city": "沖縄市",
+      "source_url": "https://1kuji.com/shops/115411"
+    },
+    {
+      "shop_id": "110639",
+      "name": "セブン‐イレブン 沖縄照屋２丁目店",
+      "address": "沖縄県沖縄市照屋２丁目２３１−９",
+      "prefecture_code": "47",
+      "city": "沖縄市",
+      "source_url": "https://1kuji.com/shops/110639"
+    },
+    {
+      "shop_id": "1008426",
+      "name": "セブン‐イレブン 沖縄高原５丁目店",
+      "address": "沖縄県沖縄市高原５丁目８番１号",
+      "prefecture_code": "47",
+      "city": "沖縄市",
+      "source_url": "https://1kuji.com/shops/1008426"
+    },
+    {
+      "shop_id": "1006159",
+      "name": "セブン‐イレブン 沖縄桃原４丁目店",
+      "address": "沖縄県沖縄市桃原４丁目２７番１号",
+      "prefecture_code": "47",
+      "city": "沖縄市",
+      "source_url": "https://1kuji.com/shops/1006159"
+    },
+    {
+      "shop_id": "120326",
+      "name": "セブン‐イレブン 沖縄胡屋７丁目店",
+      "address": "沖縄県沖縄市胡屋７丁目５−１２",
+      "prefecture_code": "47",
+      "city": "沖縄市",
+      "source_url": "https://1kuji.com/shops/120326"
+    },
+    {
+      "shop_id": "124044",
+      "name": "セブン‐イレブン 沖縄与儀３丁目店",
+      "address": "沖縄県沖縄市与儀３−２０−１",
+      "prefecture_code": "47",
+      "city": "沖縄市",
+      "source_url": "https://1kuji.com/shops/124044"
+    },
+    {
+      "shop_id": "113741",
+      "name": "セブン‐イレブン 豊見城伊良波店",
+      "address": "沖縄県豊見城市字伊良波６８１−１",
+      "prefecture_code": "47",
+      "city": "豊見城市",
+      "source_url": "https://1kuji.com/shops/113741"
+    },
+    {
+      "shop_id": "1004145",
+      "name": "セブン‐イレブン 豊見城警察署前店",
+      "address": "沖縄県豊見城市字瀬長１１−３２",
+      "prefecture_code": "47",
+      "city": "豊見城市",
+      "source_url": "https://1kuji.com/shops/1004145"
+    },
+    {
+      "shop_id": "115596",
+      "name": "セブン‐イレブン 豊見城名嘉地北店",
+      "address": "沖縄県豊見城市字名嘉地３８７−１",
+      "prefecture_code": "47",
+      "city": "豊見城市",
+      "source_url": "https://1kuji.com/shops/115596"
+    },
+    {
+      "shop_id": "1004187",
+      "name": "セブン‐イレブン 豊見城インター南店",
+      "address": "沖縄県豊見城市高嶺３５７－８",
+      "prefecture_code": "47",
+      "city": "豊見城市",
+      "source_url": "https://1kuji.com/shops/1004187"
+    },
+    {
+      "shop_id": "1007753",
+      "name": "セブン‐イレブン 豊見城翁長北店",
+      "address": "沖縄県豊見城市字渡橋名２６９−１",
+      "prefecture_code": "47",
+      "city": "豊見城市",
+      "source_url": "https://1kuji.com/shops/1007753"
+    },
+    {
+      "shop_id": "1002072",
+      "name": "セブン‐イレブン 豊見城公園前店",
+      "address": "沖縄県豊見城市字豊見城１１６",
+      "prefecture_code": "47",
+      "city": "豊見城市",
+      "source_url": "https://1kuji.com/shops/1002072"
+    },
+    {
+      "shop_id": "109505",
+      "name": "セブン‐イレブン 豊見城金良店",
+      "address": "沖縄県豊見城市字金良１０８−１",
+      "prefecture_code": "47",
+      "city": "豊見城市",
+      "source_url": "https://1kuji.com/shops/109505"
+    },
+    {
+      "shop_id": "109503",
+      "name": "セブン‐イレブン 豊見城中央店",
+      "address": "沖縄県豊見城市字豊見城４５８−１",
+      "prefecture_code": "47",
+      "city": "豊見城市",
+      "source_url": "https://1kuji.com/shops/109503"
+    },
+    {
+      "shop_id": "1001635",
+      "name": "セブン‐イレブン 豊見城渡橋名店",
+      "address": "沖縄県豊見城市字渡橋名２８９−８６",
+      "prefecture_code": "47",
+      "city": "豊見城市",
+      "source_url": "https://1kuji.com/shops/1001635"
+    },
+    {
+      "shop_id": "112464",
+      "name": "セブン‐イレブン 豊見城高嶺店",
+      "address": "沖縄県豊見城市高嶺３９５−９９",
+      "prefecture_code": "47",
+      "city": "豊見城市",
+      "source_url": "https://1kuji.com/shops/112464"
+    },
+    {
+      "shop_id": "1001063",
+      "name": "セブン‐イレブン 豊見城我那覇店",
+      "address": "沖縄県豊見城市字我那覇４９０−１",
+      "prefecture_code": "47",
+      "city": "豊見城市",
+      "source_url": "https://1kuji.com/shops/1001063"
+    },
+    {
+      "shop_id": "124041",
+      "name": "セブン‐イレブン 豊見城宜保２丁目店",
+      "address": "沖縄県豊見城市宜保２丁目１番２",
+      "prefecture_code": "47",
+      "city": "豊見城市",
+      "source_url": "https://1kuji.com/shops/124041"
+    },
+    {
+      "shop_id": "118628",
+      "name": "セブン‐イレブン 石川インター店",
+      "address": "沖縄県うるま市石川２３３７番",
+      "prefecture_code": "47",
+      "city": "うるま市",
+      "source_url": "https://1kuji.com/shops/118628"
+    },
+    {
+      "shop_id": "1000849",
+      "name": "セブン‐イレブン 石川曙２丁目店",
+      "address": "沖縄県うるま市石川曙２丁目１−３８",
+      "prefecture_code": "47",
+      "city": "うるま市",
+      "source_url": "https://1kuji.com/shops/1000849"
+    },
+    {
+      "shop_id": "120690",
+      "name": "セブン‐イレブン うるま天願店",
+      "address": "沖縄県うるま市天願前原１３７",
+      "prefecture_code": "47",
+      "city": "うるま市",
+      "source_url": "https://1kuji.com/shops/120690"
+    },
+    {
+      "shop_id": "121292",
+      "name": "セブン‐イレブン うるま西原店",
+      "address": "沖縄県うるま市字西原５４−３",
+      "prefecture_code": "47",
+      "city": "うるま市",
+      "source_url": "https://1kuji.com/shops/121292"
+    },
+    {
+      "shop_id": "110295",
+      "name": "セブン‐イレブン うるまみどり町４丁目店",
+      "address": "沖縄県うるま市みどり町４丁目２０−４",
+      "prefecture_code": "47",
+      "city": "うるま市",
+      "source_url": "https://1kuji.com/shops/110295"
+    },
+    {
+      "shop_id": "110296",
+      "name": "セブン‐イレブン うるま赤道店",
+      "address": "沖縄県うるま市赤道３４６",
+      "prefecture_code": "47",
+      "city": "うるま市",
+      "source_url": "https://1kuji.com/shops/110296"
+    },
+    {
+      "shop_id": "1001639",
+      "name": "セブン‐イレブン うるま上江洲店",
+      "address": "沖縄県うるま市字田場河門原１１４１番１６",
+      "prefecture_code": "47",
+      "city": "うるま市",
+      "source_url": "https://1kuji.com/shops/1001639"
+    },
+    {
+      "shop_id": "1002079",
+      "name": "セブン‐イレブン うるま塩屋店",
+      "address": "沖縄県うるま市字塩屋浜原４５６番１",
+      "prefecture_code": "47",
+      "city": "うるま市",
+      "source_url": "https://1kuji.com/shops/1002079"
+    },
+    {
+      "shop_id": "1000881",
+      "name": "セブン‐イレブン うるま田場店",
+      "address": "沖縄県うるま市田場１８１３－１",
+      "prefecture_code": "47",
+      "city": "うるま市",
+      "source_url": "https://1kuji.com/shops/1000881"
+    },
+    {
+      "shop_id": "110640",
+      "name": "セブン‐イレブン うるま喜屋武店",
+      "address": "沖縄県うるま市字喜屋武４９４−１",
+      "prefecture_code": "47",
+      "city": "うるま市",
+      "source_url": "https://1kuji.com/shops/110640"
+    },
+    {
+      "shop_id": "111993",
+      "name": "セブン‐イレブン うるま宮里店",
+      "address": "沖縄県うるま市宮里７７７−１",
+      "prefecture_code": "47",
+      "city": "うるま市",
+      "source_url": "https://1kuji.com/shops/111993"
+    },
+    {
+      "shop_id": "115692",
+      "name": "セブン‐イレブン うるま前原店",
+      "address": "沖縄県うるま市字前原８６番１",
+      "prefecture_code": "47",
+      "city": "うるま市",
+      "source_url": "https://1kuji.com/shops/115692"
+    },
+    {
+      "shop_id": "111411",
+      "name": "セブン‐イレブン うるま勝連平安名店",
+      "address": "沖縄県うるま市勝連平安名国場堂１６４３",
+      "prefecture_code": "47",
+      "city": "うるま市",
+      "source_url": "https://1kuji.com/shops/111411"
+    },
+    {
+      "shop_id": "113747",
+      "name": "セブン‐イレブン うるま与勝店",
+      "address": "沖縄県うるま市字具志川１４６０",
+      "prefecture_code": "47",
+      "city": "うるま市",
+      "source_url": "https://1kuji.com/shops/113747"
+    },
+    {
+      "shop_id": "120691",
+      "name": "セブン‐イレブン 石川白浜１丁目店",
+      "address": "沖縄県うるま市石川白浜１丁目１８１番２",
+      "prefecture_code": "47",
+      "city": "うるま市",
+      "source_url": "https://1kuji.com/shops/120691"
+    },
+    {
+      "shop_id": "113745",
+      "name": "セブン‐イレブン 南城大里仲間店",
+      "address": "沖縄県南城市大里字仲間１０３３番１",
+      "prefecture_code": "47",
+      "city": "南城市",
+      "source_url": "https://1kuji.com/shops/113745"
+    },
+    {
+      "shop_id": "115600",
+      "name": "セブン‐イレブン 南城大里稲嶺店",
+      "address": "沖縄県南城市大里字稲嶺２０５６−１",
+      "prefecture_code": "47",
+      "city": "南城市",
+      "source_url": "https://1kuji.com/shops/115600"
+    },
+    {
+      "shop_id": "113746",
+      "name": "セブン‐イレブン 南城佐敷兼久店",
+      "address": "沖縄県南城市佐敷字兼久親田原１２２番１",
+      "prefecture_code": "47",
+      "city": "南城市",
+      "source_url": "https://1kuji.com/shops/113746"
+    },
+    {
+      "shop_id": "1007755",
+      "name": "セブン‐イレブン 南城玉城愛地店",
+      "address": "沖縄県南城市玉城愛地２２５−２",
+      "prefecture_code": "47",
+      "city": "南城市",
+      "source_url": "https://1kuji.com/shops/1007755"
+    },
+    {
+      "shop_id": "1006788",
+      "name": "セブン‐イレブン 南城玉城親慶原店",
+      "address": "沖縄県南城市玉城親慶原６番地",
+      "prefecture_code": "47",
+      "city": "南城市",
+      "source_url": "https://1kuji.com/shops/1006788"
     }
   ]
 }
