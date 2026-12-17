@@ -1,0 +1,1094 @@
+{
+  "lottery_id": "disney_toy9",
+  "product_id": 10797,
+  "source_url": "https://1kuji.com/shop_lists?product_id=disney_toy9",
+  "scope": "partial",
+  "kind": "authorized_convenience_store_listings",
+  "observed_on_jst": "2026-12-18",
+  "release_date": "2026-12-19",
+  "coverage": {
+    "nationwide_complete": false,
+    "prefectures_complete": 0,
+    "prefectures_total": 47,
+    "municipalities": [
+      {
+        "prefecture_code": "13",
+        "city_code": "13101",
+        "city": "千代田区",
+        "source_total_all_retailers": 47,
+        "convenience_store_rows": 46
+      },
+      {
+        "prefecture_code": "13",
+        "city_code": "13104",
+        "city": "新宿区",
+        "source_total_all_retailers": 87,
+        "convenience_store_rows": 86
+      }
+    ],
+    "requested_not_checked": [
+      "台東区",
+      "渋谷区",
+      "豊島区"
+    ]
+  },
+  "availability_note_zh": "販售門市名單，非即時庫存；未查區域不代表沒有販售。",
+  "shops": [
+    {
+      "shop_id": "56080",
+      "name": "セブン‐イレブン リクルートサウスタワー店",
+      "address": "東京都千代田区丸の内１−９−２グラントウキョウサウ",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/56080"
+    },
+    {
+      "shop_id": "89825",
+      "name": "セブン‐イレブン 有楽町駅前店",
+      "address": "東京都千代田区有楽町２−８−２",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/89825"
+    },
+    {
+      "shop_id": "39551",
+      "name": "セブン‐イレブン 丸の内センタービル店",
+      "address": "東京都千代田区丸の内１−６−１",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/39551"
+    },
+    {
+      "shop_id": "68404",
+      "name": "セブン‐イレブン 有楽町イトシア店",
+      "address": "東京都千代田区有楽町２−７−１",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/68404"
+    },
+    {
+      "shop_id": "108853",
+      "name": "セブン‐イレブン 丸の内二重橋ビル店",
+      "address": "東京都千代田区丸の内３丁目２−２",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/108853"
+    },
+    {
+      "shop_id": "56084",
+      "name": "セブン‐イレブン 駿河台三楽病院店",
+      "address": "東京都千代田区神田駿河台２丁目５",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/56084"
+    },
+    {
+      "shop_id": "39555",
+      "name": "セブン‐イレブン 九段南３丁目店",
+      "address": "東京都千代田区九段南３丁目９−１２",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/39555"
+    },
+    {
+      "shop_id": "108854",
+      "name": "セブン‐イレブン 千代田三番町店",
+      "address": "東京都千代田区三番町１−１６",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/108854"
+    },
+    {
+      "shop_id": "36971",
+      "name": "セブン‐イレブン 神田小川町２丁目店",
+      "address": "東京都千代田区神田小川町２−２−８",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/36971"
+    },
+    {
+      "shop_id": "24925",
+      "name": "セブン‐イレブン 九段南大妻通り店",
+      "address": "東京都千代田区九段南３−１−１",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/24925"
+    },
+    {
+      "shop_id": "29452",
+      "name": "セブン‐イレブン 秋葉原駅北店",
+      "address": "東京都千代田区神田練塀町３−３",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/29452"
+    },
+    {
+      "shop_id": "72204",
+      "name": "セブン‐イレブン 神田淡路町ワテラス店",
+      "address": "東京都千代田区神田淡路町２丁目１０５番地",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/72204"
+    },
+    {
+      "shop_id": "114074",
+      "name": "セブン‐イレブン 千代田鍛冶町２丁目店",
+      "address": "東京都千代田区鍛冶町２−９−８",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/114074"
+    },
+    {
+      "shop_id": "97422",
+      "name": "セブン‐イレブン 神田須田町中央通り店",
+      "address": "東京都千代田区神田須田町１丁目１６番地",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/97422"
+    },
+    {
+      "shop_id": "24102",
+      "name": "セブン‐イレブン 内神田２丁目店",
+      "address": "東京都千代田区内神田２丁目２−１",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/24102"
+    },
+    {
+      "shop_id": "118616",
+      "name": "セブン‐イレブン 秋葉原電気街口店",
+      "address": "東京都千代田区外神田１−１８−１９",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/118616"
+    },
+    {
+      "shop_id": "26868",
+      "name": "セブン‐イレブン 外神田４丁目店",
+      "address": "東京都千代田区外神田４−７−７",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/26868"
+    },
+    {
+      "shop_id": "28785",
+      "name": "セブン‐イレブン 秋葉原センタープレイス店",
+      "address": "東京都千代田区神田相生町１番",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/28785"
+    },
+    {
+      "shop_id": "32479",
+      "name": "セブン‐イレブン 外神田２丁目妻恋坂店",
+      "address": "東京都千代田区外神田２−１４−７",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/32479"
+    },
+    {
+      "shop_id": "72541",
+      "name": "セブン‐イレブン 神田万世橋南店",
+      "address": "東京都千代田区神田須田町１−９",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/72541"
+    },
+    {
+      "shop_id": "56086",
+      "name": "セブン‐イレブン 神田すずらん通り店",
+      "address": "東京都千代田区神田神保町1丁目5",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/56086"
+    },
+    {
+      "shop_id": "120657",
+      "name": "セブン‐イレブン 神田専大通り店",
+      "address": "東京都千代田区神田神保町２−３８−１",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/120657"
+    },
+    {
+      "shop_id": "68405",
+      "name": "セブン‐イレブン 神田神保町３丁目店",
+      "address": "東京都千代田区神田神保町３−２−６",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/68405"
+    },
+    {
+      "shop_id": "36822",
+      "name": "セブン‐イレブン 飯田橋４丁目店",
+      "address": "東京都千代田区飯田橋４丁目１−１１",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/36822"
+    },
+    {
+      "shop_id": "29168",
+      "name": "セブン‐イレブン 神田神保町２丁目店",
+      "address": "東京都千代田区神田神保町２−２",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/29168"
+    },
+    {
+      "shop_id": "56090",
+      "name": "セブン‐イレブン 北の丸スクエア店",
+      "address": "東京都千代田区九段北１−１３−１２",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/56090"
+    },
+    {
+      "shop_id": "25690",
+      "name": "セブン‐イレブン 麹町駅前店",
+      "address": "東京都千代田区二番町４−３",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/25690"
+    },
+    {
+      "shop_id": "39550",
+      "name": "セブン‐イレブン 新丸ビル店",
+      "address": "東京都千代田区丸の内１−５−１新丸の内ビルＢ１Ｆ",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/39550"
+    },
+    {
+      "shop_id": "39556",
+      "name": "セブン‐イレブン 九段北４丁目店",
+      "address": "東京都千代田区九段北４−２−２",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/39556"
+    },
+    {
+      "shop_id": "102233",
+      "name": "セブン‐イレブン 千代田平河町１丁目店",
+      "address": "東京都千代田区平河町１−８−３",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/102233"
+    },
+    {
+      "shop_id": "78627",
+      "name": "セブン‐イレブン ＡＩＭ三井住友海上駿河台ビル店",
+      "address": "東京都千代田区神田駿河台３−９",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/78627"
+    },
+    {
+      "shop_id": "115530",
+      "name": "セブン‐イレブン 中央合同庁舎５号館店",
+      "address": "東京都千代田区霞が関１−２−２",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/115530"
+    },
+    {
+      "shop_id": "121193",
+      "name": "セブン‐イレブン 東京ミッドタウン日比谷ラウンジ店",
+      "address": "東京都千代田区有楽町１丁目１−２",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/121193"
+    },
+    {
+      "shop_id": "1003404",
+      "name": "セブン‐イレブン 内幸町１丁目店",
+      "address": "東京都千代田区内幸町１−６−６",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/1003404"
+    },
+    {
+      "shop_id": "102442",
+      "name": "セブン‐イレブン 東京ミッドタウン日比谷店",
+      "address": "東京都千代田区有楽町１丁目１−４",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/102442"
+    },
+    {
+      "shop_id": "46564",
+      "name": "セブン‐イレブン 千代田岩本町２丁目店",
+      "address": "東京都千代田区岩本町２−１８−１",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/46564"
+    },
+    {
+      "shop_id": "122229",
+      "name": "セブン‐イレブン 千代田岩本町３丁目店",
+      "address": "東京都千代田区岩本町３−１−２",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/122229"
+    },
+    {
+      "shop_id": "99206",
+      "name": "セブン‐イレブン 千代田岩本町１丁目店",
+      "address": "東京都千代田区岩本町１−７−１",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/99206"
+    },
+    {
+      "shop_id": "72215",
+      "name": "セブン‐イレブン 千代田一番町店",
+      "address": "東京都千代田区一番町４−４",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/72215"
+    },
+    {
+      "shop_id": "67135",
+      "name": "セブン‐イレブン 千代田大神宮通り店",
+      "address": "東京都千代田区富士見２−４−６",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/67135"
+    },
+    {
+      "shop_id": "25523",
+      "name": "セブン‐イレブン 千代田二番町店",
+      "address": "東京都千代田区二番町８−８",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/25523"
+    },
+    {
+      "shop_id": "82661",
+      "name": "セブン‐イレブン 麹町５丁目店",
+      "address": "東京都千代田区麹町５−３−５",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/82661"
+    },
+    {
+      "shop_id": "68603",
+      "name": "セブン‐イレブン ＡＩＭ三井住友海上火災保険新館店",
+      "address": "東京都千代田区神田駿河台３−１１−１",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/68603"
+    },
+    {
+      "shop_id": "113712",
+      "name": "セブン‐イレブン 神田紺屋町店",
+      "address": "東京都千代田区神田紺屋町８",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/113712"
+    },
+    {
+      "shop_id": "1002954",
+      "name": "セブン‐イレブン 秋葉原駅前店",
+      "address": "東京都千代田区神田佐久間町１−２１−１",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/1002954"
+    },
+    {
+      "shop_id": "1007491",
+      "name": "セブン‐イレブン ＬＩＮＥヤフー本社店",
+      "address": "東京都千代田区紀尾井町１番地３",
+      "prefecture_code": "13",
+      "city": "千代田区",
+      "source_url": "https://1kuji.com/shops/1007491"
+    },
+    {
+      "shop_id": "62696",
+      "name": "セブン‐イレブン 西武新宿店",
+      "address": "東京都新宿区歌舞伎町１−２６−６",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/62696"
+    },
+    {
+      "shop_id": "70339",
+      "name": "セブン‐イレブン 高田馬場２丁目店",
+      "address": "東京都新宿区高田馬場２丁目１−２",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/70339"
+    },
+    {
+      "shop_id": "78625",
+      "name": "セブン‐イレブン 新宿大久保通り店",
+      "address": "東京都新宿区大久保２−１９−４",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/78625"
+    },
+    {
+      "shop_id": "72202",
+      "name": "セブン‐イレブン 高田馬場稲門ビル店",
+      "address": "東京都新宿区高田馬場２−１８−１１",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/72202"
+    },
+    {
+      "shop_id": "82449",
+      "name": "セブン‐イレブン 高田馬場１丁目店",
+      "address": "東京都新宿区高田馬場１−５−２１",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/82449"
+    },
+    {
+      "shop_id": "27608",
+      "name": "セブン‐イレブン 早稲田店",
+      "address": "東京都新宿区早稲田鶴巻町５２１",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/27608"
+    },
+    {
+      "shop_id": "56081",
+      "name": "セブン‐イレブン 新宿若松町店",
+      "address": "東京都新宿区若松町３１−８",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/56081"
+    },
+    {
+      "shop_id": "121187",
+      "name": "セブン‐イレブン 歌舞伎町２丁目中央店",
+      "address": "東京都新宿区歌舞伎町２丁目３３−３",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/121187"
+    },
+    {
+      "shop_id": "79862",
+      "name": "セブン‐イレブン 西早稲田２丁目店",
+      "address": "東京都新宿区西早稲田２−２−３",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/79862"
+    },
+    {
+      "shop_id": "65977",
+      "name": "セブン‐イレブン 新宿区役所通り店",
+      "address": "東京都新宿区歌舞伎町１−２−１３",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/65977"
+    },
+    {
+      "shop_id": "44760",
+      "name": "セブン‐イレブン 西早稲田１丁目店",
+      "address": "東京都新宿区西早稲田１−９−２１",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/44760"
+    },
+    {
+      "shop_id": "103662",
+      "name": "セブン‐イレブン 新宿早稲田高校前店",
+      "address": "東京都新宿区早稲田町７０−１",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/103662"
+    },
+    {
+      "shop_id": "85596",
+      "name": "セブン‐イレブン 新宿東宝ビル店",
+      "address": "東京都新宿区歌舞伎町１−１９−１",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/85596"
+    },
+    {
+      "shop_id": "95865",
+      "name": "セブン‐イレブン 新宿職安通り店",
+      "address": "東京都新宿区百人町１−１−１",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/95865"
+    },
+    {
+      "shop_id": "23485",
+      "name": "セブン‐イレブン 新宿西早稲田３丁目店",
+      "address": "東京都新宿区西早稲田３丁目１５−３",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/23485"
+    },
+    {
+      "shop_id": "81062",
+      "name": "セブン‐イレブン 歌舞伎町２丁目東店",
+      "address": "東京都新宿区歌舞伎町２丁目１−３",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/81062"
+    },
+    {
+      "shop_id": "39494",
+      "name": "セブン‐イレブン 新宿揚場町店",
+      "address": "東京都新宿区揚場町2-18",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/39494"
+    },
+    {
+      "shop_id": "64159",
+      "name": "セブン‐イレブン 新宿筑土八幡町店",
+      "address": "東京都新宿区筑土八幡町２−２０",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/64159"
+    },
+    {
+      "shop_id": "104623",
+      "name": "セブン‐イレブン 牛込北町店",
+      "address": "東京都新宿区箪笥町２８番１",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/104623"
+    },
+    {
+      "shop_id": "96540",
+      "name": "セブン‐イレブン 市谷砂土原町店",
+      "address": "東京都新宿区市谷砂土原町３丁目４−１",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/96540"
+    },
+    {
+      "shop_id": "96541",
+      "name": "セブン‐イレブン 市谷柳町店",
+      "address": "東京都新宿区市谷柳町１−１",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/96541"
+    },
+    {
+      "shop_id": "1007455",
+      "name": "セブン‐イレブン 市谷新見附橋店",
+      "address": "東京都新宿区市谷田町２−２０−４",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/1007455"
+    },
+    {
+      "shop_id": "101506",
+      "name": "セブン‐イレブン 新宿神楽坂３丁目店",
+      "address": "東京都新宿区神楽坂３丁目２−７",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/101506"
+    },
+    {
+      "shop_id": "92655",
+      "name": "セブン‐イレブン 新宿１丁目新宿通り店",
+      "address": "東京都新宿区新宿１−１−８",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/92655"
+    },
+    {
+      "shop_id": "121189",
+      "name": "セブン‐イレブン 西新宿ＮＴＴビル店",
+      "address": "東京都新宿区西新宿１丁目２２−１４",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/121189"
+    },
+    {
+      "shop_id": "61597",
+      "name": "セブン‐イレブン 西新宿新和ビル店",
+      "address": "東京都新宿区西新宿３−２−４",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/61597"
+    },
+    {
+      "shop_id": "99202",
+      "name": "セブン‐イレブン 東京都議会議事堂店",
+      "address": "東京都新宿区西新宿２−８−１",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/99202"
+    },
+    {
+      "shop_id": "58252",
+      "name": "セブン‐イレブン ハイアットリージェンシー東京店",
+      "address": "東京都新宿区西新宿２−７−２",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/58252"
+    },
+    {
+      "shop_id": "1012467",
+      "name": "セブン‐イレブン ＲＯＹＡＬ伊勢丹新宿店",
+      "address": "東京都新宿区新宿３丁目１４−１",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/1012467"
+    },
+    {
+      "shop_id": "85827",
+      "name": "セブン‐イレブン 新宿５丁目靖国通り店",
+      "address": "東京都新宿区新宿５丁目１１−２",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/85827"
+    },
+    {
+      "shop_id": "87851",
+      "name": "セブン‐イレブン 新宿３丁目店",
+      "address": "東京都新宿区新宿３丁目３５−１８",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/87851"
+    },
+    {
+      "shop_id": "87852",
+      "name": "セブン‐イレブン 新宿富久町店",
+      "address": "東京都新宿区富久町１７番２号",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/87852"
+    },
+    {
+      "shop_id": "111364",
+      "name": "セブン‐イレブン 新宿１丁目北店",
+      "address": "東京都新宿区新宿１−３６−９",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/111364"
+    },
+    {
+      "shop_id": "1004993",
+      "name": "セブン‐イレブン 新宿信濃町店",
+      "address": "東京都新宿区信濃町１ー２",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/1004993"
+    },
+    {
+      "shop_id": "97426",
+      "name": "セブン‐イレブン 新宿曙橋駅北店",
+      "address": "東京都新宿区市谷台町３−１",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/97426"
+    },
+    {
+      "shop_id": "39486",
+      "name": "セブン‐イレブン 新宿２丁目店",
+      "address": "東京都新宿区新宿２ー３ー１１",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/39486"
+    },
+    {
+      "shop_id": "36480",
+      "name": "セブン‐イレブン 四谷４丁目店",
+      "address": "東京都新宿区四谷４−３",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/36480"
+    },
+    {
+      "shop_id": "58253",
+      "name": "セブン‐イレブン 新宿左門町店",
+      "address": "東京都新宿区左門町２−６",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/58253"
+    },
+    {
+      "shop_id": "114878",
+      "name": "セブン‐イレブン 京王新宿３丁目ビル店",
+      "address": "東京都新宿区新宿３−１−２４",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/114878"
+    },
+    {
+      "shop_id": "109699",
+      "name": "セブン‐イレブン 新宿６丁目文化センター通り店",
+      "address": "東京都新宿区新宿６丁目３３２番１５",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/109699"
+    },
+    {
+      "shop_id": "119702",
+      "name": "セブン‐イレブン 新宿舟町店",
+      "address": "東京都新宿区舟町１１−２１",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/119702"
+    },
+    {
+      "shop_id": "30070",
+      "name": "セブン‐イレブン 新宿上落合１丁目店",
+      "address": "東京都新宿区上落合１−２９−７",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/30070"
+    },
+    {
+      "shop_id": "56099",
+      "name": "セブン‐イレブン 西新宿７丁目店",
+      "address": "東京都新宿区西新宿７−２１−３",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/56099"
+    },
+    {
+      "shop_id": "69013",
+      "name": "セブン‐イレブン 高田馬場小滝橋店",
+      "address": "東京都新宿区高田馬場４−４０−１３",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/69013"
+    },
+    {
+      "shop_id": "92355",
+      "name": "セブン‐イレブン 西新宿７丁目小滝橋通り店",
+      "address": "東京都新宿区西新宿７−７−２６",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/92355"
+    },
+    {
+      "shop_id": "39490",
+      "name": "セブン‐イレブン 新宿都税事務所前店",
+      "address": "東京都新宿区西新宿７−１６−１１",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/39490"
+    },
+    {
+      "shop_id": "85829",
+      "name": "セブン‐イレブン 北新宿１丁目大久保通り店",
+      "address": "東京都新宿区北新宿１−１２−１７",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/85829"
+    },
+    {
+      "shop_id": "92656",
+      "name": "セブン‐イレブン 新宿高田馬場４丁目南店",
+      "address": "東京都新宿区高田馬場４−１−７",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/92656"
+    },
+    {
+      "shop_id": "1005191",
+      "name": "セブン‐イレブン 新宿百人町３丁目店",
+      "address": "東京都新宿区百人町３−２６−２",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/1005191"
+    },
+    {
+      "shop_id": "56100",
+      "name": "セブン‐イレブン 新宿下落合１丁目店",
+      "address": "東京都新宿区下落合１丁目６－３",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/56100"
+    },
+    {
+      "shop_id": "36445",
+      "name": "セブン‐イレブン 高田馬場店",
+      "address": "東京都新宿区高田馬場４−３３−１",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/36445"
+    },
+    {
+      "shop_id": "115528",
+      "name": "セブン‐イレブン 高田馬場３丁目早稲田通り店",
+      "address": "東京都新宿区高田馬場３−１２−６",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/115528"
+    },
+    {
+      "shop_id": "79864",
+      "name": "セブン‐イレブン 高田馬場３丁目店",
+      "address": "東京都新宿区高田馬場３−５−３",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/79864"
+    },
+    {
+      "shop_id": "107734",
+      "name": "セブン‐イレブン 西新宿３丁目店",
+      "address": "東京都新宿区西新宿３丁目１８−２０",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/107734"
+    },
+    {
+      "shop_id": "1008769",
+      "name": "セブン‐イレブン 新宿下落合４丁目店",
+      "address": "東京都新宿区下落合４−２１−１９",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/1008769"
+    },
+    {
+      "shop_id": "69017",
+      "name": "セブン‐イレブン 新宿中落合３丁目店",
+      "address": "東京都新宿区中落合３−１−３",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/69017"
+    },
+    {
+      "shop_id": "1003910",
+      "name": "セブン‐イレブン 新宿西落合１丁目北店",
+      "address": "東京都新宿区西落合１丁目３７番１",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/1003910"
+    },
+    {
+      "shop_id": "1007931",
+      "name": "セブン‐イレブン ＫＯＹＯ国立国際医療センター店",
+      "address": "東京都新宿区戸山１−２１−１",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/1007931"
+    },
+    {
+      "shop_id": "32995",
+      "name": "セブン‐イレブン 新宿駅靖国通り店",
+      "address": "東京都新宿区歌舞伎町１−１７−２",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/32995"
+    },
+    {
+      "shop_id": "78654",
+      "name": "セブン‐イレブン 新宿市谷田町２丁目店",
+      "address": "東京都新宿区市谷田町２−３",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/78654"
+    },
+    {
+      "shop_id": "67136",
+      "name": "セブン‐イレブン 飯田橋升本ビル店",
+      "address": "東京都新宿区揚場町１−２１",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/67136"
+    },
+    {
+      "shop_id": "73834",
+      "name": "セブン‐イレブン 歌舞伎町２丁目店",
+      "address": "東京都新宿区歌舞伎町２丁目１９",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/73834"
+    },
+    {
+      "shop_id": "73431",
+      "name": "セブン‐イレブン 新宿大久保１丁目店",
+      "address": "東京都新宿区大久保１−２−１７",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/73431"
+    },
+    {
+      "shop_id": "101797",
+      "name": "セブン‐イレブン 西早稲田１丁目新目白通り店",
+      "address": "東京都新宿区西早稲田１−２３−２０",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/101797"
+    },
+    {
+      "shop_id": "58268",
+      "name": "セブン‐イレブン 大久保２丁目明治通り店",
+      "address": "東京都新宿区大久保２−２−６",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/58268"
+    },
+    {
+      "shop_id": "26119",
+      "name": "セブン‐イレブン 新宿喜久井町店",
+      "address": "東京都新宿区喜久井町４８",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/26119"
+    },
+    {
+      "shop_id": "104374",
+      "name": "セブン‐イレブン 新宿大久保３丁目店",
+      "address": "東京都新宿区大久保３丁目２−１２",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/104374"
+    },
+    {
+      "shop_id": "87861",
+      "name": "セブン‐イレブン ７ＦＳ工学院大学新宿校店",
+      "address": "東京都新宿区西新宿１−２４−２",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/87861"
+    },
+    {
+      "shop_id": "87427",
+      "name": "セブン‐イレブン 新宿上落合３丁目店",
+      "address": "東京都新宿区上落合３−２３−６",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/87427"
+    },
+    {
+      "shop_id": "100936",
+      "name": "セブン‐イレブン 西新宿５丁目中央店",
+      "address": "東京都新宿区西新宿５丁目７００",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/100936"
+    },
+    {
+      "shop_id": "58269",
+      "name": "セブン‐イレブン 新宿曙橋駅西店",
+      "address": "東京都新宿区愛住町２２",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/58269"
+    },
+    {
+      "shop_id": "39485",
+      "name": "セブン‐イレブン 四谷３丁目店",
+      "address": "東京都新宿区四谷３丁目１２",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/39485"
+    },
+    {
+      "shop_id": "89847",
+      "name": "セブン‐イレブン 新宿２丁目新宿通り店",
+      "address": "東京都新宿区新宿２−６−４",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/89847"
+    },
+    {
+      "shop_id": "69738",
+      "name": "セブン‐イレブン 西新宿１丁目西店",
+      "address": "東京都新宿区西新宿１−１４−１５",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/69738"
+    },
+    {
+      "shop_id": "69739",
+      "name": "セブン‐イレブン 新大久保駅西店",
+      "address": "東京都新宿区百人町１−１５−２１",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/69739"
+    },
+    {
+      "shop_id": "36557",
+      "name": "セブン‐イレブン 新宿大久保駅前店",
+      "address": "東京都新宿区百人町２ー２１ー３",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/36557"
+    },
+    {
+      "shop_id": "109550",
+      "name": "セブン‐イレブン 新宿上落合３丁目山手通り店",
+      "address": "東京都新宿区上落合３−５−１",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/109550"
+    },
+    {
+      "shop_id": "26440",
+      "name": "セブン‐イレブン 西新宿小滝橋通り店",
+      "address": "東京都新宿区西新宿７−１０−１７",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/26440"
+    },
+    {
+      "shop_id": "68606",
+      "name": "セブン‐イレブン 新宿西落合１の東店",
+      "address": "東京都新宿区西落合１丁目３−１１",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/68606"
+    },
+    {
+      "shop_id": "114558",
+      "name": "セブン‐イレブン ＤＲ西新宿ダイワロイネットホテル店",
+      "address": "東京都新宿区西新宿６−１２−３９",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/114558"
+    },
+    {
+      "shop_id": "56934",
+      "name": "セブン‐イレブン ＡＩＭ総務省第二庁舎店",
+      "address": "東京都新宿区若松町１９−１",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/56934"
+    },
+    {
+      "shop_id": "1009001",
+      "name": "セブン‐イレブン 小田急新宿エース北館店",
+      "address": "東京都新宿区西新宿１丁目西口地下街１号",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/1009001"
+    },
+    {
+      "shop_id": "1011627",
+      "name": "セブン‐イレブン 北新宿１丁目小滝橋通り店",
+      "address": "東京都新宿区北新宿１−８−２",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/1011627"
+    },
+    {
+      "shop_id": "1011253",
+      "name": "セブン‐イレブン 新宿四谷２丁目店",
+      "address": "東京都新宿区四谷２−１０",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/1011253"
+    },
+    {
+      "shop_id": "1011362",
+      "name": "セブン‐イレブン 新宿御苑駅前店",
+      "address": "東京都新宿区新宿１−６−５",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/1011362"
+    },
+    {
+      "shop_id": "1010666",
+      "name": "セブン‐イレブン 西新宿６丁目店",
+      "address": "東京都新宿区西新宿６−１２−６",
+      "prefecture_code": "13",
+      "city": "新宿区",
+      "source_url": "https://1kuji.com/shops/1010666"
+    }
+  ]
+}
