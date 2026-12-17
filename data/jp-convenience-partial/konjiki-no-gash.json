@@ -1,0 +1,35 @@
+{
+  "lottery_id": "konjiki-no-gash",
+  "name_ja": "一番くじ 金色のガッシュ！！",
+  "product_id": 10806,
+  "source_url": "https://1kuji.com/shop_lists?product_id=konjiki-no-gash",
+  "scope": "partial",
+  "kind": "authorized_convenience_store_listings",
+  "observed_on_jst": "2026-12-18",
+  "release_date": "2026-12-12",
+  "coverage": {
+    "nationwide_complete": false,
+    "prefectures_complete": 0,
+    "prefectures_total": 47,
+    "municipalities": [
+      {
+        "prefecture_code": "23",
+        "city_code": "23105",
+        "city": "名古屋市中村区",
+        "source_total_all_retailers": 4,
+        "convenience_store_rows": 0,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "23",
+        "city_code": "23106",
+        "city": "名古屋市中区",
+        "source_total_all_retailers": 2,
+        "convenience_store_rows": 0,
+        "observed_on_jst": "2026-12-18"
+      }
+    ]
+  },
+  "availability_note_zh": "已核對兩區的官方販售名單，沒有列出超商；非即時庫存，未查區域不代表沒有販售。",
+  "shops": []
+}
