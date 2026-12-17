@@ -8,9 +8,160 @@
   "release_date": "2026-12-19",
   "coverage": {
     "nationwide_complete": false,
-    "prefectures_complete": 0,
+    "prefectures_complete": 2,
     "prefectures_total": 47,
     "municipalities": [
+      {
+        "prefecture_code": "05",
+        "city_code": "05201",
+        "city": "秋田市",
+        "source_total_all_retailers": 36,
+        "convenience_store_rows": 35,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "05",
+        "city_code": "05202",
+        "city": "能代市",
+        "source_total_all_retailers": 2,
+        "convenience_store_rows": 2,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "05",
+        "city_code": "05203",
+        "city": "横手市",
+        "source_total_all_retailers": 14,
+        "convenience_store_rows": 14,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "05",
+        "city_code": "05204",
+        "city": "大館市",
+        "source_total_all_retailers": 7,
+        "convenience_store_rows": 7,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "05",
+        "city_code": "05206",
+        "city": "男鹿市",
+        "source_total_all_retailers": 3,
+        "convenience_store_rows": 3,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "05",
+        "city_code": "05207",
+        "city": "湯沢市",
+        "source_total_all_retailers": 6,
+        "convenience_store_rows": 6,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "05",
+        "city_code": "05209",
+        "city": "鹿角市",
+        "source_total_all_retailers": 2,
+        "convenience_store_rows": 2,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "05",
+        "city_code": "05210",
+        "city": "由利本荘市",
+        "source_total_all_retailers": 9,
+        "convenience_store_rows": 9,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "05",
+        "city_code": "05211",
+        "city": "潟上市",
+        "source_total_all_retailers": 3,
+        "convenience_store_rows": 3,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "05",
+        "city_code": "05212",
+        "city": "大仙市",
+        "source_total_all_retailers": 9,
+        "convenience_store_rows": 9,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "05",
+        "city_code": "05213",
+        "city": "北秋田市",
+        "source_total_all_retailers": 1,
+        "convenience_store_rows": 1,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "05",
+        "city_code": "05214",
+        "city": "にかほ市",
+        "source_total_all_retailers": 4,
+        "convenience_store_rows": 4,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "05",
+        "city_code": "05215",
+        "city": "仙北市",
+        "source_total_all_retailers": 1,
+        "convenience_store_rows": 1,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "05",
+        "city_code": "05361",
+        "city": "五城目町",
+        "source_total_all_retailers": 1,
+        "convenience_store_rows": 1,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "05",
+        "city_code": "05363",
+        "city": "八郎潟町",
+        "source_total_all_retailers": 1,
+        "convenience_store_rows": 1,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "05",
+        "city_code": "05368",
+        "city": "大潟村",
+        "source_total_all_retailers": 1,
+        "convenience_store_rows": 1,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "05",
+        "city_code": "05434",
+        "city": "美郷町",
+        "source_total_all_retailers": 2,
+        "convenience_store_rows": 2,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "05",
+        "city_code": "05463",
+        "city": "羽後町",
+        "source_total_all_retailers": 1,
+        "convenience_store_rows": 1,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "23",
+        "city_code": "23105",
+        "city": "名古屋市中村区",
+        "source_total_all_retailers": 37,
+        "convenience_store_rows": 36
+      },
       {
         "prefecture_code": "23",
         "city_code": "23106",
@@ -19,11 +170,112 @@
         "convenience_store_rows": 49
       },
       {
-        "prefecture_code": "23",
-        "city_code": "23105",
-        "city": "名古屋市中村区",
-        "source_total_all_retailers": 37,
-        "convenience_store_rows": 36
+        "prefecture_code": "31",
+        "city_code": "31201",
+        "city": "鳥取市",
+        "source_total_all_retailers": 22,
+        "convenience_store_rows": 21,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "31",
+        "city_code": "31202",
+        "city": "米子市",
+        "source_total_all_retailers": 19,
+        "convenience_store_rows": 19,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "31",
+        "city_code": "31203",
+        "city": "倉吉市",
+        "source_total_all_retailers": 4,
+        "convenience_store_rows": 4,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "31",
+        "city_code": "31204",
+        "city": "境港市",
+        "source_total_all_retailers": 5,
+        "convenience_store_rows": 5,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "31",
+        "city_code": "31329",
+        "city": "八頭町",
+        "source_total_all_retailers": 1,
+        "convenience_store_rows": 1,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "31",
+        "city_code": "31364",
+        "city": "三朝町",
+        "source_total_all_retailers": 1,
+        "convenience_store_rows": 1,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "31",
+        "city_code": "31370",
+        "city": "湯梨浜町",
+        "source_total_all_retailers": 2,
+        "convenience_store_rows": 2,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "31",
+        "city_code": "31371",
+        "city": "琴浦町",
+        "source_total_all_retailers": 1,
+        "convenience_store_rows": 1,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "31",
+        "city_code": "31372",
+        "city": "北栄町",
+        "source_total_all_retailers": 1,
+        "convenience_store_rows": 1,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "31",
+        "city_code": "31384",
+        "city": "日吉津村",
+        "source_total_all_retailers": 1,
+        "convenience_store_rows": 1,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "31",
+        "city_code": "31386",
+        "city": "大山町",
+        "source_total_all_retailers": 1,
+        "convenience_store_rows": 1,
+        "observed_on_jst": "2026-12-18"
+      }
+    ],
+    "complete_prefectures": [
+      {
+        "prefecture_code": "05",
+        "prefecture_name": "秋田県",
+        "listed_municipalities": 18,
+        "verified_municipalities": 18,
+        "source_total_all_retailers": 103,
+        "convenience_store_rows": 102,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "31",
+        "prefecture_name": "鳥取県",
+        "listed_municipalities": 11,
+        "verified_municipalities": 11,
+        "source_total_all_retailers": 58,
+        "convenience_store_rows": 57,
+        "observed_on_jst": "2026-12-18"
       }
     ]
   },
@@ -708,6 +960,1278 @@
       "prefecture_code": "23",
       "city": "名古屋市中村区",
       "source_url": "https://1kuji.com/shops/24789"
+    },
+    {
+      "shop_id": "82649",
+      "name": "セブン‐イレブン 秋田山王１丁目店",
+      "address": "秋田県秋田市山王１丁目１２−２５",
+      "prefecture_code": "05",
+      "city": "秋田市",
+      "source_url": "https://1kuji.com/shops/82649"
+    },
+    {
+      "shop_id": "82428",
+      "name": "セブン‐イレブン 秋田卸町３丁目店",
+      "address": "秋田県秋田市卸町３丁目１番２号",
+      "prefecture_code": "05",
+      "city": "秋田市",
+      "source_url": "https://1kuji.com/shops/82428"
+    },
+    {
+      "shop_id": "1004827",
+      "name": "セブン‐イレブン 秋田手形山崎店",
+      "address": "秋田県秋田市手形字山崎９２−７",
+      "prefecture_code": "05",
+      "city": "秋田市",
+      "source_url": "https://1kuji.com/shops/1004827"
+    },
+    {
+      "shop_id": "118194",
+      "name": "セブン‐イレブン ホテルメトロポリタン秋田店",
+      "address": "秋田県秋田市中通７丁目２−１",
+      "prefecture_code": "05",
+      "city": "秋田市",
+      "source_url": "https://1kuji.com/shops/118194"
+    },
+    {
+      "shop_id": "1007921",
+      "name": "セブン‐イレブン 秋田新屋扇町店",
+      "address": "秋田県秋田市新屋扇町１２−５５",
+      "prefecture_code": "05",
+      "city": "秋田市",
+      "source_url": "https://1kuji.com/shops/1007921"
+    },
+    {
+      "shop_id": "1000001",
+      "name": "セブン‐イレブン 秋田新屋田尻沢店",
+      "address": "秋田県秋田市新屋町字田尻沢１３７番３",
+      "prefecture_code": "05",
+      "city": "秋田市",
+      "source_url": "https://1kuji.com/shops/1000001"
+    },
+    {
+      "shop_id": "76061",
+      "name": "セブン‐イレブン 秋田赤十字病院店",
+      "address": "秋田県秋田市上北手猿田字苗代沢２２２−１",
+      "prefecture_code": "05",
+      "city": "秋田市",
+      "source_url": "https://1kuji.com/shops/76061"
+    },
+    {
+      "shop_id": "81041",
+      "name": "セブン‐イレブン 秋田東通仲町店",
+      "address": "秋田県秋田市東通仲町３−２４",
+      "prefecture_code": "05",
+      "city": "秋田市",
+      "source_url": "https://1kuji.com/shops/81041"
+    },
+    {
+      "shop_id": "120045",
+      "name": "セブン‐イレブン 秋田添川店",
+      "address": "秋田県秋田市添川字境内川原４８−２",
+      "prefecture_code": "05",
+      "city": "秋田市",
+      "source_url": "https://1kuji.com/shops/120045"
+    },
+    {
+      "shop_id": "75583",
+      "name": "セブン‐イレブン 秋田東通８丁目店",
+      "address": "秋田県秋田市東通８丁目３番１号",
+      "prefecture_code": "05",
+      "city": "秋田市",
+      "source_url": "https://1kuji.com/shops/75583"
+    },
+    {
+      "shop_id": "101438",
+      "name": "セブン‐イレブン 秋田広面屋敷田店",
+      "address": "秋田県秋田市広面字屋敷田３１６番地",
+      "prefecture_code": "05",
+      "city": "秋田市",
+      "source_url": "https://1kuji.com/shops/101438"
+    },
+    {
+      "shop_id": "1003332",
+      "name": "セブン‐イレブン 秋田仁井田二ツ屋店",
+      "address": "秋田県秋田市仁井田二ツ屋１丁目８番３号",
+      "prefecture_code": "05",
+      "city": "秋田市",
+      "source_url": "https://1kuji.com/shops/1003332"
+    },
+    {
+      "shop_id": "72099",
+      "name": "セブン‐イレブン 秋田中通６丁目店",
+      "address": "秋田県秋田市中通６丁目８−１",
+      "prefecture_code": "05",
+      "city": "秋田市",
+      "source_url": "https://1kuji.com/shops/72099"
+    },
+    {
+      "shop_id": "72098",
+      "name": "セブン‐イレブン 秋田広面店",
+      "address": "秋田県秋田市広面字谷地沖１７−２",
+      "prefecture_code": "05",
+      "city": "秋田市",
+      "source_url": "https://1kuji.com/shops/72098"
+    },
+    {
+      "shop_id": "107698",
+      "name": "セブン‐イレブン フォンテ秋田店",
+      "address": "秋田県秋田市中通２丁目８番１号",
+      "prefecture_code": "05",
+      "city": "秋田市",
+      "source_url": "https://1kuji.com/shops/107698"
+    },
+    {
+      "shop_id": "73147",
+      "name": "セブン‐イレブン 秋田牛島東３丁目店",
+      "address": "秋田県秋田市牛島東３丁目４番１４号",
+      "prefecture_code": "05",
+      "city": "秋田市",
+      "source_url": "https://1kuji.com/shops/73147"
+    },
+    {
+      "shop_id": "77456",
+      "name": "セブン‐イレブン 秋田手形西谷地店",
+      "address": "秋田県秋田市手形字西谷地３１",
+      "prefecture_code": "05",
+      "city": "秋田市",
+      "source_url": "https://1kuji.com/shops/77456"
+    },
+    {
+      "shop_id": "92344",
+      "name": "セブン‐イレブン 秋田仁井田本町店",
+      "address": "秋田県秋田市仁井田本町５丁目６３番",
+      "prefecture_code": "05",
+      "city": "秋田市",
+      "source_url": "https://1kuji.com/shops/92344"
+    },
+    {
+      "shop_id": "88828",
+      "name": "セブン‐イレブン 秋田御所野堤台店",
+      "address": "秋田県秋田市御所野堤台１丁目５−１−２",
+      "prefecture_code": "05",
+      "city": "秋田市",
+      "source_url": "https://1kuji.com/shops/88828"
+    },
+    {
+      "shop_id": "73148",
+      "name": "セブン‐イレブン 秋田四ツ小屋店",
+      "address": "秋田県秋田市四ツ小屋字与左エ門川原４０８番３",
+      "prefecture_code": "05",
+      "city": "秋田市",
+      "source_url": "https://1kuji.com/shops/73148"
+    },
+    {
+      "shop_id": "118614",
+      "name": "セブン‐イレブン 秋田土崎港店",
+      "address": "秋田県秋田市土崎港北７丁目２−３",
+      "prefecture_code": "05",
+      "city": "秋田市",
+      "source_url": "https://1kuji.com/shops/118614"
+    },
+    {
+      "shop_id": "76457",
+      "name": "セブン‐イレブン 秋田土崎港北７丁目店",
+      "address": "秋田県秋田市土崎港北７丁目５−１６",
+      "prefecture_code": "05",
+      "city": "秋田市",
+      "source_url": "https://1kuji.com/shops/76457"
+    },
+    {
+      "shop_id": "77455",
+      "name": "セブン‐イレブン 秋田寺内堂ノ沢店",
+      "address": "秋田県秋田市寺内堂ノ沢１−９−１６",
+      "prefecture_code": "05",
+      "city": "秋田市",
+      "source_url": "https://1kuji.com/shops/77455"
+    },
+    {
+      "shop_id": "1005881",
+      "name": "セブン‐イレブン 秋田飯島道東１丁目店",
+      "address": "秋田県秋田市飯島道東１丁目７番５２号",
+      "prefecture_code": "05",
+      "city": "秋田市",
+      "source_url": "https://1kuji.com/shops/1005881"
+    },
+    {
+      "shop_id": "76459",
+      "name": "セブン‐イレブン 秋田将軍野南２丁目店",
+      "address": "秋田県秋田市将軍野南２丁目５−３７",
+      "prefecture_code": "05",
+      "city": "秋田市",
+      "source_url": "https://1kuji.com/shops/76459"
+    },
+    {
+      "shop_id": "72101",
+      "name": "セブン‐イレブン 秋田将軍野南３丁目店",
+      "address": "秋田県秋田市将軍野南３丁目１２番３９号",
+      "prefecture_code": "05",
+      "city": "秋田市",
+      "source_url": "https://1kuji.com/shops/72101"
+    },
+    {
+      "shop_id": "73815",
+      "name": "セブン‐イレブン 秋田寺内蛭根店",
+      "address": "秋田県秋田市寺内蛭根１丁目３番３４",
+      "prefecture_code": "05",
+      "city": "秋田市",
+      "source_url": "https://1kuji.com/shops/73815"
+    },
+    {
+      "shop_id": "76460",
+      "name": "セブン‐イレブン 秋田旭南１丁目店",
+      "address": "秋田県秋田市旭南１丁目９−２６",
+      "prefecture_code": "05",
+      "city": "秋田市",
+      "source_url": "https://1kuji.com/shops/76460"
+    },
+    {
+      "shop_id": "76461",
+      "name": "セブン‐イレブン 秋田川尻みよし町店",
+      "address": "秋田県秋田市川尻みよし町１２番１１号",
+      "prefecture_code": "05",
+      "city": "秋田市",
+      "source_url": "https://1kuji.com/shops/76461"
+    },
+    {
+      "shop_id": "107699",
+      "name": "セブン‐イレブン 秋田山王大通り店",
+      "address": "秋田県秋田市山王２丁目４番３０号",
+      "prefecture_code": "05",
+      "city": "秋田市",
+      "source_url": "https://1kuji.com/shops/107699"
+    },
+    {
+      "shop_id": "99364",
+      "name": "セブン‐イレブン 秋田割山店",
+      "address": "秋田県秋田市新屋勝平町２番２４号",
+      "prefecture_code": "05",
+      "city": "秋田市",
+      "source_url": "https://1kuji.com/shops/99364"
+    },
+    {
+      "shop_id": "83887",
+      "name": "セブン‐イレブン 秋田保戸野桜町店",
+      "address": "秋田県秋田市保戸野桜町４−１５",
+      "prefecture_code": "05",
+      "city": "秋田市",
+      "source_url": "https://1kuji.com/shops/83887"
+    },
+    {
+      "shop_id": "73149",
+      "name": "セブン‐イレブン 秋田山王６丁目店",
+      "address": "秋田県秋田市山王６丁目２番１４号",
+      "prefecture_code": "05",
+      "city": "秋田市",
+      "source_url": "https://1kuji.com/shops/73149"
+    },
+    {
+      "shop_id": "72100",
+      "name": "セブン‐イレブン 秋田通町店",
+      "address": "秋田県秋田市大町１丁目２番１２号",
+      "prefecture_code": "05",
+      "city": "秋田市",
+      "source_url": "https://1kuji.com/shops/72100"
+    },
+    {
+      "shop_id": "82429",
+      "name": "セブン‐イレブン 秋田外旭川八柳２丁目店",
+      "address": "秋田県秋田市外旭川八柳２丁目２−２０",
+      "prefecture_code": "05",
+      "city": "秋田市",
+      "source_url": "https://1kuji.com/shops/82429"
+    },
+    {
+      "shop_id": "1009565",
+      "name": "セブン‐イレブン 能代落合上前田店",
+      "address": "秋田県能代市落合字上前田１８９番１",
+      "prefecture_code": "05",
+      "city": "能代市",
+      "source_url": "https://1kuji.com/shops/1009565"
+    },
+    {
+      "shop_id": "1009568",
+      "name": "セブン‐イレブン 能代南インター店",
+      "address": "秋田県能代市浅内字浅内堤下１１８番地３",
+      "prefecture_code": "05",
+      "city": "能代市",
+      "source_url": "https://1kuji.com/shops/1009568"
+    },
+    {
+      "shop_id": "83537",
+      "name": "セブン‐イレブン 横手雄物川店",
+      "address": "秋田県横手市雄物川町今宿字鳴田１２６番１",
+      "prefecture_code": "05",
+      "city": "横手市",
+      "source_url": "https://1kuji.com/shops/83537"
+    },
+    {
+      "shop_id": "120654",
+      "name": "セブン‐イレブン 十文字佐賀会店",
+      "address": "秋田県横手市十文字町佐賀会字下沖田４０番６",
+      "prefecture_code": "05",
+      "city": "横手市",
+      "source_url": "https://1kuji.com/shops/120654"
+    },
+    {
+      "shop_id": "69199",
+      "name": "セブン‐イレブン 横手浅舞店",
+      "address": "秋田県横手市平鹿町浅舞字福田３１８番１",
+      "prefecture_code": "05",
+      "city": "横手市",
+      "source_url": "https://1kuji.com/shops/69199"
+    },
+    {
+      "shop_id": "110614",
+      "name": "セブン‐イレブン 横手醍醐店",
+      "address": "秋田県横手市平鹿町醍醐字鰌田１４番地",
+      "prefecture_code": "05",
+      "city": "横手市",
+      "source_url": "https://1kuji.com/shops/110614"
+    },
+    {
+      "shop_id": "107695",
+      "name": "セブン‐イレブン 横手婦気大堤店",
+      "address": "秋田県横手市婦気大堤字下久保１４４番１",
+      "prefecture_code": "05",
+      "city": "横手市",
+      "source_url": "https://1kuji.com/shops/107695"
+    },
+    {
+      "shop_id": "104876",
+      "name": "セブン‐イレブン 横手市役所前店",
+      "address": "秋田県横手市田中町９番２０号",
+      "prefecture_code": "05",
+      "city": "横手市",
+      "source_url": "https://1kuji.com/shops/104876"
+    },
+    {
+      "shop_id": "97401",
+      "name": "セブン‐イレブン 横手上真山店",
+      "address": "秋田県横手市横手町字上真山１６８",
+      "prefecture_code": "05",
+      "city": "横手市",
+      "source_url": "https://1kuji.com/shops/97401"
+    },
+    {
+      "shop_id": "67074",
+      "name": "セブン‐イレブン 横手条里１丁目店",
+      "address": "秋田県横手市条里１丁目１４番２１号",
+      "prefecture_code": "05",
+      "city": "横手市",
+      "source_url": "https://1kuji.com/shops/67074"
+    },
+    {
+      "shop_id": "68400",
+      "name": "セブン‐イレブン 横手松原町店",
+      "address": "秋田県横手市松原町２番７８号",
+      "prefecture_code": "05",
+      "city": "横手市",
+      "source_url": "https://1kuji.com/shops/68400"
+    },
+    {
+      "shop_id": "68552",
+      "name": "セブン‐イレブン 横手三ノ口店",
+      "address": "秋田県横手市横手町字三ノ口１−１",
+      "prefecture_code": "05",
+      "city": "横手市",
+      "source_url": "https://1kuji.com/shops/68552"
+    },
+    {
+      "shop_id": "69200",
+      "name": "セブン‐イレブン 横手大屋新町店",
+      "address": "秋田県横手市大屋新町字中野３２５−１",
+      "prefecture_code": "05",
+      "city": "横手市",
+      "source_url": "https://1kuji.com/shops/69200"
+    },
+    {
+      "shop_id": "70335",
+      "name": "セブン‐イレブン 横手八幡店",
+      "address": "秋田県横手市八幡字上長田２２",
+      "prefecture_code": "05",
+      "city": "横手市",
+      "source_url": "https://1kuji.com/shops/70335"
+    },
+    {
+      "shop_id": "82425",
+      "name": "セブン‐イレブン 横手平和町店",
+      "address": "秋田県横手市平和町９番３号",
+      "prefecture_code": "05",
+      "city": "横手市",
+      "source_url": "https://1kuji.com/shops/82425"
+    },
+    {
+      "shop_id": "68401",
+      "name": "セブン‐イレブン 十文字町仁井田店",
+      "address": "秋田県横手市十文字町仁井田字町東１６０番２",
+      "prefecture_code": "05",
+      "city": "横手市",
+      "source_url": "https://1kuji.com/shops/68401"
+    },
+    {
+      "shop_id": "94642",
+      "name": "セブン‐イレブン 大館池内店",
+      "address": "秋田県大館市池内字田中２７８番",
+      "prefecture_code": "05",
+      "city": "大館市",
+      "source_url": "https://1kuji.com/shops/94642"
+    },
+    {
+      "shop_id": "1006761",
+      "name": "セブン‐イレブン 大館餅田２丁目店",
+      "address": "秋田県大館市餅田２丁目６－４５",
+      "prefecture_code": "05",
+      "city": "大館市",
+      "source_url": "https://1kuji.com/shops/1006761"
+    },
+    {
+      "shop_id": "89799",
+      "name": "セブン‐イレブン 大館御成町店",
+      "address": "秋田県大館市御成町３丁目６番７７号",
+      "prefecture_code": "05",
+      "city": "大館市",
+      "source_url": "https://1kuji.com/shops/89799"
+    },
+    {
+      "shop_id": "87838",
+      "name": "セブン‐イレブン 大館大田面店",
+      "address": "秋田県大館市字大田面３９７−３",
+      "prefecture_code": "05",
+      "city": "大館市",
+      "source_url": "https://1kuji.com/shops/87838"
+    },
+    {
+      "shop_id": "1004828",
+      "name": "セブン‐イレブン 大館柄沢山王台店",
+      "address": "秋田県大館市柄沢字山王台２２番１",
+      "prefecture_code": "05",
+      "city": "大館市",
+      "source_url": "https://1kuji.com/shops/1004828"
+    },
+    {
+      "shop_id": "107078",
+      "name": "セブン‐イレブン 大館市役所前店",
+      "address": "秋田県大館市桂城８−１０",
+      "prefecture_code": "05",
+      "city": "大館市",
+      "source_url": "https://1kuji.com/shops/107078"
+    },
+    {
+      "shop_id": "1002502",
+      "name": "セブン‐イレブン 比内町扇田店",
+      "address": "秋田県大館市比内町扇田字下扇田８−２",
+      "prefecture_code": "05",
+      "city": "大館市",
+      "source_url": "https://1kuji.com/shops/1002502"
+    },
+    {
+      "shop_id": "97402",
+      "name": "セブン‐イレブン 男鹿船川港店",
+      "address": "秋田県男鹿市船川港金川字留山１４−６",
+      "prefecture_code": "05",
+      "city": "男鹿市",
+      "source_url": "https://1kuji.com/shops/97402"
+    },
+    {
+      "shop_id": "84172",
+      "name": "セブン‐イレブン 男鹿船越店",
+      "address": "秋田県男鹿市船越字内子８１番３",
+      "prefecture_code": "05",
+      "city": "男鹿市",
+      "source_url": "https://1kuji.com/shops/84172"
+    },
+    {
+      "shop_id": "102067",
+      "name": "セブン‐イレブン 男鹿船越内子店",
+      "address": "秋田県男鹿市船越字内子１番５０１",
+      "prefecture_code": "05",
+      "city": "男鹿市",
+      "source_url": "https://1kuji.com/shops/102067"
+    },
+    {
+      "shop_id": "85294",
+      "name": "セブン‐イレブン 雄勝こまちインター店",
+      "address": "秋田県湯沢市小野字新田８３番１",
+      "prefecture_code": "05",
+      "city": "湯沢市",
+      "source_url": "https://1kuji.com/shops/85294"
+    },
+    {
+      "shop_id": "82426",
+      "name": "セブン‐イレブン 湯沢川連町店",
+      "address": "秋田県湯沢市川連町字野村１１番１",
+      "prefecture_code": "05",
+      "city": "湯沢市",
+      "source_url": "https://1kuji.com/shops/82426"
+    },
+    {
+      "shop_id": "79855",
+      "name": "セブン‐イレブン 湯沢千石町１丁目店",
+      "address": "秋田県湯沢市千石町１丁目１−２６",
+      "prefecture_code": "05",
+      "city": "湯沢市",
+      "source_url": "https://1kuji.com/shops/79855"
+    },
+    {
+      "shop_id": "68402",
+      "name": "セブン‐イレブン 湯沢山田店",
+      "address": "秋田県湯沢市字上荻生田１０３番１",
+      "prefecture_code": "05",
+      "city": "湯沢市",
+      "source_url": "https://1kuji.com/shops/68402"
+    },
+    {
+      "shop_id": "68403",
+      "name": "セブン‐イレブン 湯沢古館町店",
+      "address": "秋田県湯沢市古館町１−３",
+      "prefecture_code": "05",
+      "city": "湯沢市",
+      "source_url": "https://1kuji.com/shops/68403"
+    },
+    {
+      "shop_id": "1009987",
+      "name": "セブン‐イレブン 秋田湯沢北店",
+      "address": "秋田県湯沢市杉沢字森道下１番地１",
+      "prefecture_code": "05",
+      "city": "湯沢市",
+      "source_url": "https://1kuji.com/shops/1009987"
+    },
+    {
+      "shop_id": "87837",
+      "name": "セブン‐イレブン 鹿角花輪北店",
+      "address": "秋田県鹿角市花輪字小坂１４番１",
+      "prefecture_code": "05",
+      "city": "鹿角市",
+      "source_url": "https://1kuji.com/shops/87837"
+    },
+    {
+      "shop_id": "107696",
+      "name": "セブン‐イレブン 鹿角花輪駅前店",
+      "address": "秋田県鹿角市花輪字堰向７０番",
+      "prefecture_code": "05",
+      "city": "鹿角市",
+      "source_url": "https://1kuji.com/shops/107696"
+    },
+    {
+      "shop_id": "84985",
+      "name": "セブン‐イレブン 由利本荘本田仲町店",
+      "address": "秋田県由利本荘市本田仲町７３番２",
+      "prefecture_code": "05",
+      "city": "由利本荘市",
+      "source_url": "https://1kuji.com/shops/84985"
+    },
+    {
+      "shop_id": "96523",
+      "name": "セブン‐イレブン 由利本荘蓼沼店",
+      "address": "秋田県由利本荘市一番堰１７２−１",
+      "prefecture_code": "05",
+      "city": "由利本荘市",
+      "source_url": "https://1kuji.com/shops/96523"
+    },
+    {
+      "shop_id": "85590",
+      "name": "セブン‐イレブン 由利本荘石脇店",
+      "address": "秋田県由利本荘市石脇字田尻野６番２２",
+      "prefecture_code": "05",
+      "city": "由利本荘市",
+      "source_url": "https://1kuji.com/shops/85590"
+    },
+    {
+      "shop_id": "95853",
+      "name": "セブン‐イレブン 由利本荘大門本町通店",
+      "address": "秋田県由利本荘市裏尾崎町５２−４",
+      "prefecture_code": "05",
+      "city": "由利本荘市",
+      "source_url": "https://1kuji.com/shops/95853"
+    },
+    {
+      "shop_id": "84986",
+      "name": "セブン‐イレブン 由利本荘大鍬町店",
+      "address": "秋田県由利本荘市大鍬町３７９−３",
+      "prefecture_code": "05",
+      "city": "由利本荘市",
+      "source_url": "https://1kuji.com/shops/84986"
+    },
+    {
+      "shop_id": "119698",
+      "name": "セブン‐イレブン 由利本荘井戸尻店",
+      "address": "秋田県由利本荘市井戸尻２番１",
+      "prefecture_code": "05",
+      "city": "由利本荘市",
+      "source_url": "https://1kuji.com/shops/119698"
+    },
+    {
+      "shop_id": "100914",
+      "name": "セブン‐イレブン 由利本荘西目町店",
+      "address": "秋田県由利本荘市西目町沼田字新道下２−１４９",
+      "prefecture_code": "05",
+      "city": "由利本荘市",
+      "source_url": "https://1kuji.com/shops/100914"
+    },
+    {
+      "shop_id": "78587",
+      "name": "セブン‐イレブン 由利本荘荒町店",
+      "address": "秋田県由利本荘市荒町字真城７９−１",
+      "prefecture_code": "05",
+      "city": "由利本荘市",
+      "source_url": "https://1kuji.com/shops/78587"
+    },
+    {
+      "shop_id": "1012220",
+      "name": "セブン‐イレブン 由利本荘中梵天店",
+      "address": "秋田県由利本荘市中梵天３０番地１",
+      "prefecture_code": "05",
+      "city": "由利本荘市",
+      "source_url": "https://1kuji.com/shops/1012220"
+    },
+    {
+      "shop_id": "111379",
+      "name": "セブン‐イレブン 潟上昭和大久保店",
+      "address": "秋田県潟上市昭和大久保字堤ノ上１１５番",
+      "prefecture_code": "05",
+      "city": "潟上市",
+      "source_url": "https://1kuji.com/shops/111379"
+    },
+    {
+      "shop_id": "87608",
+      "name": "セブン‐イレブン 潟上天王二田店",
+      "address": "秋田県潟上市天王字二田２１９−５",
+      "prefecture_code": "05",
+      "city": "潟上市",
+      "source_url": "https://1kuji.com/shops/87608"
+    },
+    {
+      "shop_id": "1008139",
+      "name": "セブン‐イレブン 潟上昭和豊川店",
+      "address": "秋田県潟上市昭和豊川竜毛開沢２５−１",
+      "prefecture_code": "05",
+      "city": "潟上市",
+      "source_url": "https://1kuji.com/shops/1008139"
+    },
+    {
+      "shop_id": "74741",
+      "name": "セブン‐イレブン 大仙長野店",
+      "address": "秋田県大仙市長野字紫嶋４８番２",
+      "prefecture_code": "05",
+      "city": "大仙市",
+      "source_url": "https://1kuji.com/shops/74741"
+    },
+    {
+      "shop_id": "82427",
+      "name": "セブン‐イレブン 大仙戸地谷店",
+      "address": "秋田県大仙市戸地谷字大和田３５６番１",
+      "prefecture_code": "05",
+      "city": "大仙市",
+      "source_url": "https://1kuji.com/shops/82427"
+    },
+    {
+      "shop_id": "100916",
+      "name": "セブン‐イレブン 大仙飯田インター店",
+      "address": "秋田県大仙市飯田字家ノ前１２",
+      "prefecture_code": "05",
+      "city": "大仙市",
+      "source_url": "https://1kuji.com/shops/100916"
+    },
+    {
+      "shop_id": "74742",
+      "name": "セブン‐イレブン 大仙飯田店",
+      "address": "秋田県大仙市飯田字大道端１３",
+      "prefecture_code": "05",
+      "city": "大仙市",
+      "source_url": "https://1kuji.com/shops/74742"
+    },
+    {
+      "shop_id": "83538",
+      "name": "セブン‐イレブン 大仙佐野町店",
+      "address": "秋田県大仙市佐野町９番３９号",
+      "prefecture_code": "05",
+      "city": "大仙市",
+      "source_url": "https://1kuji.com/shops/83538"
+    },
+    {
+      "shop_id": "107697",
+      "name": "セブン‐イレブン 大仙上栄町店",
+      "address": "秋田県大仙市大曲上栄町６番１９号",
+      "prefecture_code": "05",
+      "city": "大仙市",
+      "source_url": "https://1kuji.com/shops/107697"
+    },
+    {
+      "shop_id": "71042",
+      "name": "セブン‐イレブン 大仙橋本店",
+      "address": "秋田県大仙市橋本字上橋本３８１番地１４",
+      "prefecture_code": "05",
+      "city": "大仙市",
+      "source_url": "https://1kuji.com/shops/71042"
+    },
+    {
+      "shop_id": "69955",
+      "name": "セブン‐イレブン 大仙福田町店",
+      "address": "秋田県大仙市福田町２１−２１−２",
+      "prefecture_code": "05",
+      "city": "大仙市",
+      "source_url": "https://1kuji.com/shops/69955"
+    },
+    {
+      "shop_id": "1006056",
+      "name": "セブン‐イレブン 大仙神宮寺店",
+      "address": "秋田県大仙市神宮寺字切欠４２−１",
+      "prefecture_code": "05",
+      "city": "大仙市",
+      "source_url": "https://1kuji.com/shops/1006056"
+    },
+    {
+      "shop_id": "103632",
+      "name": "セブン‐イレブン 北秋田鷹巣店",
+      "address": "秋田県北秋田市栄字中綱１２３",
+      "prefecture_code": "05",
+      "city": "北秋田市",
+      "source_url": "https://1kuji.com/shops/103632"
+    },
+    {
+      "shop_id": "1008984",
+      "name": "セブン‐イレブン 仁賀保庁舎前店",
+      "address": "秋田県にかほ市平沢字田角森１０７番１",
+      "prefecture_code": "05",
+      "city": "にかほ市",
+      "source_url": "https://1kuji.com/shops/1008984"
+    },
+    {
+      "shop_id": "1005880",
+      "name": "セブン‐イレブン にかほ芹田店",
+      "address": "秋田県にかほ市芹田字家ノ森２２−１",
+      "prefecture_code": "05",
+      "city": "にかほ市",
+      "source_url": "https://1kuji.com/shops/1005880"
+    },
+    {
+      "shop_id": "89797",
+      "name": "セブン‐イレブン にかほ平沢店",
+      "address": "秋田県にかほ市平沢字館ヶ森１−１０",
+      "prefecture_code": "05",
+      "city": "にかほ市",
+      "source_url": "https://1kuji.com/shops/89797"
+    },
+    {
+      "shop_id": "31570",
+      "name": "セブン‐イレブン 秋田にかほ象潟店",
+      "address": "秋田県にかほ市象潟町字才ノ神２０番地９",
+      "prefecture_code": "05",
+      "city": "にかほ市",
+      "source_url": "https://1kuji.com/shops/31570"
+    },
+    {
+      "shop_id": "124192",
+      "name": "セブン‐イレブン 田沢湖店",
+      "address": "秋田県仙北市田沢湖生保内字沼田７３番１",
+      "prefecture_code": "05",
+      "city": "仙北市",
+      "source_url": "https://1kuji.com/shops/124192"
+    },
+    {
+      "shop_id": "119699",
+      "name": "セブン‐イレブン 五城目町役場前店",
+      "address": "秋田県南秋田郡五城目町東磯ノ目２丁目７番３",
+      "prefecture_code": "05",
+      "city": "五城目町",
+      "source_url": "https://1kuji.com/shops/119699"
+    },
+    {
+      "shop_id": "102066",
+      "name": "セブン‐イレブン 八郎潟川崎店",
+      "address": "秋田県南秋田郡八郎潟町川崎字昼寝２２６番１",
+      "prefecture_code": "05",
+      "city": "八郎潟町",
+      "source_url": "https://1kuji.com/shops/102066"
+    },
+    {
+      "shop_id": "100915",
+      "name": "セブン‐イレブン 秋田大潟店",
+      "address": "秋田県南秋田郡大潟村字西５丁目１６番地３",
+      "prefecture_code": "05",
+      "city": "大潟村",
+      "source_url": "https://1kuji.com/shops/100915"
+    },
+    {
+      "shop_id": "67075",
+      "name": "セブン‐イレブン 六郷バイパス店",
+      "address": "秋田県仙北郡美郷町六郷字白山１９−３",
+      "prefecture_code": "05",
+      "city": "美郷町",
+      "source_url": "https://1kuji.com/shops/67075"
+    },
+    {
+      "shop_id": "1003331",
+      "name": "セブン‐イレブン 美郷土崎店",
+      "address": "秋田県仙北郡美郷町土崎字上野乙１１１−４",
+      "prefecture_code": "05",
+      "city": "美郷町",
+      "source_url": "https://1kuji.com/shops/1003331"
+    },
+    {
+      "shop_id": "85589",
+      "name": "セブン‐イレブン 羽後西馬音内店",
+      "address": "秋田県雄勝郡羽後町西馬音内字中野３２−６",
+      "prefecture_code": "05",
+      "city": "羽後町",
+      "source_url": "https://1kuji.com/shops/85589"
+    },
+    {
+      "shop_id": "102698",
+      "name": "セブン‐イレブン 鳥取湯所町店",
+      "address": "鳥取県鳥取市湯所町２丁目２５８",
+      "prefecture_code": "31",
+      "city": "鳥取市",
+      "source_url": "https://1kuji.com/shops/102698"
+    },
+    {
+      "shop_id": "1006072",
+      "name": "セブン‐イレブン 鳥取市民会館前店",
+      "address": "鳥取県鳥取市上魚町３５番１",
+      "prefecture_code": "31",
+      "city": "鳥取市",
+      "source_url": "https://1kuji.com/shops/1006072"
+    },
+    {
+      "shop_id": "102093",
+      "name": "セブン‐イレブン 鳥取吉方店",
+      "address": "鳥取県鳥取市吉方１３１番地",
+      "prefecture_code": "31",
+      "city": "鳥取市",
+      "source_url": "https://1kuji.com/shops/102093"
+    },
+    {
+      "shop_id": "101498",
+      "name": "セブン‐イレブン 鳥取雲山店",
+      "address": "鳥取県鳥取市雲山３７２−４",
+      "prefecture_code": "31",
+      "city": "鳥取市",
+      "source_url": "https://1kuji.com/shops/101498"
+    },
+    {
+      "shop_id": "99830",
+      "name": "セブン‐イレブン 鳥取緑ケ丘１丁目店",
+      "address": "鳥取県鳥取市緑ケ丘１丁目１２−４２",
+      "prefecture_code": "31",
+      "city": "鳥取市",
+      "source_url": "https://1kuji.com/shops/99830"
+    },
+    {
+      "shop_id": "116495",
+      "name": "セブン‐イレブン 鳥取面影小前店",
+      "address": "鳥取県鳥取市雲山１１０番１",
+      "prefecture_code": "31",
+      "city": "鳥取市",
+      "source_url": "https://1kuji.com/shops/116495"
+    },
+    {
+      "shop_id": "1007079",
+      "name": "セブン‐イレブン 鳥取吉成１丁目店",
+      "address": "鳥取県鳥取市吉成１丁目４５１番１０",
+      "prefecture_code": "31",
+      "city": "鳥取市",
+      "source_url": "https://1kuji.com/shops/1007079"
+    },
+    {
+      "shop_id": "1004810",
+      "name": "セブン‐イレブン 鳥取駅南店",
+      "address": "鳥取県鳥取市富安２丁目１７番地",
+      "prefecture_code": "31",
+      "city": "鳥取市",
+      "source_url": "https://1kuji.com/shops/1004810"
+    },
+    {
+      "shop_id": "114933",
+      "name": "セブン‐イレブン おみやげ楽市シャミネ鳥取店",
+      "address": "鳥取県鳥取市東品治町１１１−１",
+      "prefecture_code": "31",
+      "city": "鳥取市",
+      "source_url": "https://1kuji.com/shops/114933"
+    },
+    {
+      "shop_id": "1005890",
+      "name": "セブン‐イレブン 鳥取永楽温泉町店",
+      "address": "鳥取県鳥取市永楽温泉町３５８番",
+      "prefecture_code": "31",
+      "city": "鳥取市",
+      "source_url": "https://1kuji.com/shops/1005890"
+    },
+    {
+      "shop_id": "1004906",
+      "name": "セブン‐イレブン 鳥取卯垣店",
+      "address": "鳥取県鳥取市卯垣字植田１３６番２",
+      "prefecture_code": "31",
+      "city": "鳥取市",
+      "source_url": "https://1kuji.com/shops/1004906"
+    },
+    {
+      "shop_id": "109732",
+      "name": "セブン‐イレブン 鳥取千代水３丁目店",
+      "address": "鳥取県鳥取市千代水３丁目１２３",
+      "prefecture_code": "31",
+      "city": "鳥取市",
+      "source_url": "https://1kuji.com/shops/109732"
+    },
+    {
+      "shop_id": "113733",
+      "name": "セブン‐イレブン 鳥取布勢店",
+      "address": "鳥取県鳥取市布勢字河徳３２８−１",
+      "prefecture_code": "31",
+      "city": "鳥取市",
+      "source_url": "https://1kuji.com/shops/113733"
+    },
+    {
+      "shop_id": "104418",
+      "name": "セブン‐イレブン 鳥取天神町店",
+      "address": "鳥取県鳥取市天神町７０−１",
+      "prefecture_code": "31",
+      "city": "鳥取市",
+      "source_url": "https://1kuji.com/shops/104418"
+    },
+    {
+      "shop_id": "99831",
+      "name": "セブン‐イレブン 鳥取津ノ井店",
+      "address": "鳥取県鳥取市津ノ井字下遠沖３０４番地２",
+      "prefecture_code": "31",
+      "city": "鳥取市",
+      "source_url": "https://1kuji.com/shops/99831"
+    },
+    {
+      "shop_id": "101499",
+      "name": "セブン‐イレブン 鳥取千代水４丁目店",
+      "address": "鳥取県鳥取市千代水４丁目１１番",
+      "prefecture_code": "31",
+      "city": "鳥取市",
+      "source_url": "https://1kuji.com/shops/101499"
+    },
+    {
+      "shop_id": "114016",
+      "name": "セブン‐イレブン 鳥取的場店",
+      "address": "鳥取県鳥取市的場字マニトバ１３６番１",
+      "prefecture_code": "31",
+      "city": "鳥取市",
+      "source_url": "https://1kuji.com/shops/114016"
+    },
+    {
+      "shop_id": "1004704",
+      "name": "セブン‐イレブン 鳥取気高町北浜店",
+      "address": "鳥取県鳥取市気高町北浜２丁目３０番",
+      "prefecture_code": "31",
+      "city": "鳥取市",
+      "source_url": "https://1kuji.com/shops/1004704"
+    },
+    {
+      "shop_id": "111078",
+      "name": "セブン‐イレブン 鳥取下坂本店",
+      "address": "鳥取県鳥取市気高町下坂本１０１９番８７",
+      "prefecture_code": "31",
+      "city": "鳥取市",
+      "source_url": "https://1kuji.com/shops/111078"
+    },
+    {
+      "shop_id": "110785",
+      "name": "セブン‐イレブン 鳥取河原町店",
+      "address": "鳥取県鳥取市河原町布袋字東屋敷３４３−１",
+      "prefecture_code": "31",
+      "city": "鳥取市",
+      "source_url": "https://1kuji.com/shops/110785"
+    },
+    {
+      "shop_id": "1012313",
+      "name": "セブン‐イレブン 鳥取用瀬町店",
+      "address": "鳥取県鳥取市用瀬町用瀬字樋ノ口４７１ー１０",
+      "prefecture_code": "31",
+      "city": "鳥取市",
+      "source_url": "https://1kuji.com/shops/1012313"
+    },
+    {
+      "shop_id": "95926",
+      "name": "セブン‐イレブン 米子西福原６丁目店",
+      "address": "鳥取県米子市西福原６丁目８８３番２",
+      "prefecture_code": "31",
+      "city": "米子市",
+      "source_url": "https://1kuji.com/shops/95926"
+    },
+    {
+      "shop_id": "96627",
+      "name": "セブン‐イレブン 米子西福原３丁目店",
+      "address": "鳥取県米子市西福原３丁目７−２５",
+      "prefecture_code": "31",
+      "city": "米子市",
+      "source_url": "https://1kuji.com/shops/96627"
+    },
+    {
+      "shop_id": "1000848",
+      "name": "セブン‐イレブン 米子東倉吉町店",
+      "address": "鳥取県米子市東倉吉町６番２",
+      "prefecture_code": "31",
+      "city": "米子市",
+      "source_url": "https://1kuji.com/shops/1000848"
+    },
+    {
+      "shop_id": "115186",
+      "name": "セブン‐イレブン 米子旗ヶ崎７丁目店",
+      "address": "鳥取県米子市旗ヶ崎７丁目１１番１８号",
+      "prefecture_code": "31",
+      "city": "米子市",
+      "source_url": "https://1kuji.com/shops/115186"
+    },
+    {
+      "shop_id": "104419",
+      "name": "セブン‐イレブン 米子夜見町店",
+      "address": "鳥取県米子市夜見町字古屋敷２８１０番",
+      "prefecture_code": "31",
+      "city": "米子市",
+      "source_url": "https://1kuji.com/shops/104419"
+    },
+    {
+      "shop_id": "106977",
+      "name": "セブン‐イレブン 米子日原店",
+      "address": "鳥取県米子市日原８０４番３",
+      "prefecture_code": "31",
+      "city": "米子市",
+      "source_url": "https://1kuji.com/shops/106977"
+    },
+    {
+      "shop_id": "97527",
+      "name": "セブン‐イレブン 米子諏訪店",
+      "address": "鳥取県米子市諏訪３３４番１０",
+      "prefecture_code": "31",
+      "city": "米子市",
+      "source_url": "https://1kuji.com/shops/97527"
+    },
+    {
+      "shop_id": "1007080",
+      "name": "セブン‐イレブン 米子尾高店",
+      "address": "鳥取県米子市尾高２７７２番",
+      "prefecture_code": "31",
+      "city": "米子市",
+      "source_url": "https://1kuji.com/shops/1007080"
+    },
+    {
+      "shop_id": "92434",
+      "name": "セブン‐イレブン 米子二本木店",
+      "address": "鳥取県米子市二本木１１２９−１",
+      "prefecture_code": "31",
+      "city": "米子市",
+      "source_url": "https://1kuji.com/shops/92434"
+    },
+    {
+      "shop_id": "88971",
+      "name": "セブン‐イレブン 米子河崎店",
+      "address": "鳥取県米子市河崎３３０９−６",
+      "prefecture_code": "31",
+      "city": "米子市",
+      "source_url": "https://1kuji.com/shops/88971"
+    },
+    {
+      "shop_id": "93042",
+      "name": "セブン‐イレブン 米子米原５丁目店",
+      "address": "鳥取県米子市米原５−４９１",
+      "prefecture_code": "31",
+      "city": "米子市",
+      "source_url": "https://1kuji.com/shops/93042"
+    },
+    {
+      "shop_id": "92435",
+      "name": "セブン‐イレブン 米子車尾南１丁目店",
+      "address": "鳥取県米子市車尾南１丁目４５０番２",
+      "prefecture_code": "31",
+      "city": "米子市",
+      "source_url": "https://1kuji.com/shops/92435"
+    },
+    {
+      "shop_id": "1007081",
+      "name": "セブン‐イレブン 皆生温泉３丁目店",
+      "address": "鳥取県米子市皆生温泉３丁目１番４０号",
+      "prefecture_code": "31",
+      "city": "米子市",
+      "source_url": "https://1kuji.com/shops/1007081"
+    },
+    {
+      "shop_id": "1006074",
+      "name": "セブン‐イレブン 米子昭和町店",
+      "address": "鳥取県米子市昭和町７５番",
+      "prefecture_code": "31",
+      "city": "米子市",
+      "source_url": "https://1kuji.com/shops/1006074"
+    },
+    {
+      "shop_id": "101866",
+      "name": "セブン‐イレブン 米子新開１丁目店",
+      "address": "鳥取県米子市新開１丁目１２５９番４",
+      "prefecture_code": "31",
+      "city": "米子市",
+      "source_url": "https://1kuji.com/shops/101866"
+    },
+    {
+      "shop_id": "88077",
+      "name": "セブン‐イレブン 米子角盤町２丁目店",
+      "address": "鳥取県米子市角盤町２丁目１１１",
+      "prefecture_code": "31",
+      "city": "米子市",
+      "source_url": "https://1kuji.com/shops/88077"
+    },
+    {
+      "shop_id": "1004973",
+      "name": "セブン‐イレブン 米子中島店",
+      "address": "鳥取県米子市中島２丁目３７０−１",
+      "prefecture_code": "31",
+      "city": "米子市",
+      "source_url": "https://1kuji.com/shops/1004973"
+    },
+    {
+      "shop_id": "1011635",
+      "name": "セブン‐イレブン 米子淀江インター店",
+      "address": "鳥取県米子市淀江町今津字岸ノ前１５２番２",
+      "prefecture_code": "31",
+      "city": "米子市",
+      "source_url": "https://1kuji.com/shops/1011635"
+    },
+    {
+      "shop_id": "1009579",
+      "name": "セブン‐イレブン 米子両三柳中央店",
+      "address": "鳥取県米子市両三柳４９５−１",
+      "prefecture_code": "31",
+      "city": "米子市",
+      "source_url": "https://1kuji.com/shops/1009579"
+    },
+    {
+      "shop_id": "120717",
+      "name": "セブン‐イレブン 倉吉新町店",
+      "address": "鳥取県倉吉市新町３丁目１０８０−１",
+      "prefecture_code": "31",
+      "city": "倉吉市",
+      "source_url": "https://1kuji.com/shops/120717"
+    },
+    {
+      "shop_id": "111011",
+      "name": "セブン‐イレブン 倉吉東巌城町店",
+      "address": "鳥取県倉吉市東巌城町１９０",
+      "prefecture_code": "31",
+      "city": "倉吉市",
+      "source_url": "https://1kuji.com/shops/111011"
+    },
+    {
+      "shop_id": "1009110",
+      "name": "セブン‐イレブン 倉吉秋喜店",
+      "address": "鳥取県倉吉市秋喜４９５番１",
+      "prefecture_code": "31",
+      "city": "倉吉市",
+      "source_url": "https://1kuji.com/shops/1009110"
+    },
+    {
+      "shop_id": "1010651",
+      "name": "セブン‐イレブン 倉吉伊木店",
+      "address": "鳥取県倉吉市伊木２４９−６",
+      "prefecture_code": "31",
+      "city": "倉吉市",
+      "source_url": "https://1kuji.com/shops/1010651"
+    },
+    {
+      "shop_id": "97528",
+      "name": "セブン‐イレブン 境港市役所前店",
+      "address": "鳥取県境港市上道町３４３１−１",
+      "prefecture_code": "31",
+      "city": "境港市",
+      "source_url": "https://1kuji.com/shops/97528"
+    },
+    {
+      "shop_id": "107859",
+      "name": "セブン‐イレブン 境港上道町店",
+      "address": "鳥取県境港市上道町１８５５番１５",
+      "prefecture_code": "31",
+      "city": "境港市",
+      "source_url": "https://1kuji.com/shops/107859"
+    },
+    {
+      "shop_id": "92734",
+      "name": "セブン‐イレブン 境港竹内町店",
+      "address": "鳥取県境港市竹内町３６５３−５９",
+      "prefecture_code": "31",
+      "city": "境港市",
+      "source_url": "https://1kuji.com/shops/92734"
+    },
+    {
+      "shop_id": "1003415",
+      "name": "セブン‐イレブン 境港渡町店",
+      "address": "鳥取県境港市渡町字丸垣９６０番１",
+      "prefecture_code": "31",
+      "city": "境港市",
+      "source_url": "https://1kuji.com/shops/1003415"
+    },
+    {
+      "shop_id": "99254",
+      "name": "セブン‐イレブン 米子鬼太郎空港店",
+      "address": "鳥取県境港市佐斐神町１６３４番地",
+      "prefecture_code": "31",
+      "city": "境港市",
+      "source_url": "https://1kuji.com/shops/99254"
+    },
+    {
+      "shop_id": "1006073",
+      "name": "セブン‐イレブン 八頭宮谷店",
+      "address": "鳥取県八頭郡八頭町宮谷字下六反田２４９番３",
+      "prefecture_code": "31",
+      "city": "八頭町",
+      "source_url": "https://1kuji.com/shops/1006073"
+    },
+    {
+      "shop_id": "124348",
+      "name": "セブン‐イレブン 三朝町役場前店",
+      "address": "鳥取県東伯郡三朝町大瀬１２０５番２",
+      "prefecture_code": "31",
+      "city": "三朝町",
+      "source_url": "https://1kuji.com/shops/124348"
+    },
+    {
+      "shop_id": "1006133",
+      "name": "セブン‐イレブン 泊東郷インター前店",
+      "address": "鳥取県東伯郡湯梨浜町大字園字池渕２１９０番１",
+      "prefecture_code": "31",
+      "city": "湯梨浜町",
+      "source_url": "https://1kuji.com/shops/1006133"
+    },
+    {
+      "shop_id": "116496",
+      "name": "セブン‐イレブン 湯梨浜田後店",
+      "address": "鳥取県東伯郡湯梨浜町大字田後３６８",
+      "prefecture_code": "31",
+      "city": "湯梨浜町",
+      "source_url": "https://1kuji.com/shops/116496"
+    },
+    {
+      "shop_id": "92433",
+      "name": "セブン‐イレブン 琴浦逢束店",
+      "address": "鳥取県東伯郡琴浦町逢束１０６８－１",
+      "prefecture_code": "31",
+      "city": "琴浦町",
+      "source_url": "https://1kuji.com/shops/92433"
+    },
+    {
+      "shop_id": "1006878",
+      "name": "セブン‐イレブン 北栄下神店",
+      "address": "鳥取県東伯郡北栄町下神字円崎３８４−１",
+      "prefecture_code": "31",
+      "city": "北栄町",
+      "source_url": "https://1kuji.com/shops/1006878"
+    },
+    {
+      "shop_id": "96628",
+      "name": "セブン‐イレブン 日吉津店",
+      "address": "鳥取県西伯郡日吉津村日吉津１３６２",
+      "prefecture_code": "31",
+      "city": "日吉津村",
+      "source_url": "https://1kuji.com/shops/96628"
+    },
+    {
+      "shop_id": "123725",
+      "name": "セブン‐イレブン 大山インター店",
+      "address": "鳥取県西伯郡大山町平木字宮川６０２−３",
+      "prefecture_code": "31",
+      "city": "大山町",
+      "source_url": "https://1kuji.com/shops/123725"
     }
   ]
 }
