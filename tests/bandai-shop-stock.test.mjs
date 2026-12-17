@@ -26,3 +26,16 @@ test('retains previous timestamp and rows if a branch fails', () => {
   assert.deepEqual(out.items, previous.items);
   assert.equal(out.unavailable, true);
 });
+
+test('reads manual tables by header; treats dashes as unknown and cross marks as sold out', () => {
+  const table = '<table><thead><tr><th><span>商品名</span></th><th>備考</th><th>在庫状況</th></tr></thead><tbody>' +
+    '<tr><td><a href="https://1kuji.com/products/new1">一番くじ A</a></td><td></td><td>〇</td></tr>' +
+    '<tr><td>一番くじ B</td><td></td><td><strong>✕</strong></td></tr>' +
+    '<tr><td>一番くじ C</td><td>12/26</td><td>ー</td></tr>' +
+    '<tr><td>一番くじ D</td><td>備考</td><td>△</td></tr>' +
+    '</tbody></table>';
+  assert.deepEqual(parseShopStock(page(table)).map((it) => [it.id, it.title, it.status, it.price]), [
+    ['new1', '一番くじ A', '在庫あり', null],
+    [null, '一番くじ B', '売り切れ', null],
+  ]);
+});
