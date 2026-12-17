@@ -480,6 +480,70 @@
         "source_total_all_retailers": 4,
         "convenience_store_rows": 4,
         "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "27",
+        "city_code": "27127",
+        "city": "大阪市北区",
+        "source_total_all_retailers": 70,
+        "convenience_store_rows": 68,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "27",
+        "city_code": "27128",
+        "city": "大阪市中央区",
+        "source_total_all_retailers": 42,
+        "convenience_store_rows": 41,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "27",
+        "city_code": "27111",
+        "city": "大阪市浪速区",
+        "source_total_all_retailers": 20,
+        "convenience_store_rows": 20,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "27",
+        "city_code": "27109",
+        "city": "大阪市天王寺区",
+        "source_total_all_retailers": 20,
+        "convenience_store_rows": 20,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "26",
+        "city_code": "26106",
+        "city": "京都市下京区",
+        "source_total_all_retailers": 27,
+        "convenience_store_rows": 27,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "26",
+        "city_code": "26104",
+        "city": "京都市中京区",
+        "source_total_all_retailers": 28,
+        "convenience_store_rows": 28,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "26",
+        "city_code": "26105",
+        "city": "京都市東山区",
+        "source_total_all_retailers": 5,
+        "convenience_store_rows": 5,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "26",
+        "city_code": "26107",
+        "city": "京都市南区",
+        "source_total_all_retailers": 19,
+        "convenience_store_rows": 18,
+        "observed_on_jst": "2026-12-18"
       }
     ],
     "complete_prefectures": [
@@ -6169,6 +6233,1822 @@
       "prefecture_code": "40",
       "city": "福岡市中央区",
       "source_url": "https://1kuji.com/shops/32268"
+    },
+    {
+      "shop_id": "56252",
+      "name": "セブン‐イレブン 中之島セントラルタワー店",
+      "address": "大阪府大阪市北区中之島２丁目２−７",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/56252"
+    },
+    {
+      "shop_id": "113895",
+      "name": "セブン‐イレブン キヨスクＪＲ大阪駅御堂筋口内北店",
+      "address": "大阪府大阪市北区梅田３丁目１番１号",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/113895"
+    },
+    {
+      "shop_id": "113896",
+      "name": "セブン‐イレブン キヨスクＪＲ大阪駅御堂筋口内南店",
+      "address": "大阪府大阪市北区梅田３丁目１番１号",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/113896"
+    },
+    {
+      "shop_id": "1004110",
+      "name": "セブン‐イレブン ハートインＪＲ大阪駅連絡橋口店",
+      "address": "大阪府大阪市北区梅田３丁目１番１号",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/1004110"
+    },
+    {
+      "shop_id": "1006774",
+      "name": "セブン‐イレブン 大阪中崎西２丁目店",
+      "address": "大阪府大阪市北区中崎西２丁目１−１３",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/1006774"
+    },
+    {
+      "shop_id": "82679",
+      "name": "セブン‐イレブン 梅田太融寺町店",
+      "address": "大阪府大阪市北区太融寺町８−１７",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/82679"
+    },
+    {
+      "shop_id": "88928",
+      "name": "セブン‐イレブン 梅田神山西店",
+      "address": "大阪府大阪市北区太融寺町３−２４",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/88928"
+    },
+    {
+      "shop_id": "92982",
+      "name": "セブン‐イレブン 梅田堂山店",
+      "address": "大阪府大阪市北区堂山町８−１７",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/92982"
+    },
+    {
+      "shop_id": "92983",
+      "name": "セブン‐イレブン 大阪扇町店",
+      "address": "大阪府大阪市北区末広町２−３７",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/92983"
+    },
+    {
+      "shop_id": "99457",
+      "name": "セブン‐イレブン ハートインヴィアイン梅田店",
+      "address": "大阪府大阪市北区小松原町１−２０",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/99457"
+    },
+    {
+      "shop_id": "81165",
+      "name": "セブン‐イレブン 梅田曽根崎新地２丁目店",
+      "address": "大阪府大阪市北区曽根崎新地２−３−２１",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/81165"
+    },
+    {
+      "shop_id": "1001089",
+      "name": "セブン‐イレブン ハートインクロスト大阪店",
+      "address": "大阪府大阪市北区梅田３−１−１大阪駅Ｂ１Ｆクロスト",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/1001089"
+    },
+    {
+      "shop_id": "119741",
+      "name": "セブン‐イレブン ハートインエキマルシェ大阪店",
+      "address": "大阪府大阪市北区梅田３−１−１",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/119741"
+    },
+    {
+      "shop_id": "92984",
+      "name": "セブン‐イレブン ハートインＪＲ大阪駅連絡橋口内店",
+      "address": "大阪府大阪市北区梅田３丁目１番１号",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/92984"
+    },
+    {
+      "shop_id": "108871",
+      "name": "セブン‐イレブン ハートインＪＲ北新地駅東改札口店",
+      "address": "大阪府大阪市北区梅田１丁目３番",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/108871"
+    },
+    {
+      "shop_id": "120678",
+      "name": "セブン‐イレブン 堂島アバンザ店",
+      "address": "大阪府大阪市北区堂島１丁目６番２０号",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/120678"
+    },
+    {
+      "shop_id": "58325",
+      "name": "セブン‐イレブン 大阪駅前第３ビル店",
+      "address": "大阪府大阪市北区梅田１丁目１−３",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/58325"
+    },
+    {
+      "shop_id": "1009473",
+      "name": "セブン‐イレブン 大阪大淀中１丁目店",
+      "address": "大阪府大阪市北区大淀中１丁目１２番５",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/1009473"
+    },
+    {
+      "shop_id": "86379",
+      "name": "セブン‐イレブン 大阪北新地店",
+      "address": "大阪府大阪市北区曽根崎新地１丁目３−２６",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/86379"
+    },
+    {
+      "shop_id": "80517",
+      "name": "セブン‐イレブン 天神橋筋６丁目駅南店",
+      "address": "大阪府大阪市北区天神橋５丁目８番２３号",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/80517"
+    },
+    {
+      "shop_id": "1003954",
+      "name": "セブン‐イレブン 大阪長柄東２丁目店",
+      "address": "大阪府大阪市北区長柄東２丁目１１番１９号",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/1003954"
+    },
+    {
+      "shop_id": "1006208",
+      "name": "セブン‐イレブン 大阪東天満２丁目店",
+      "address": "大阪府大阪市北区東天満２－５－１",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/1006208"
+    },
+    {
+      "shop_id": "92985",
+      "name": "セブン‐イレブン 大阪同心北店",
+      "address": "大阪府大阪市北区同心２丁目９−１７",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/92985"
+    },
+    {
+      "shop_id": "64208",
+      "name": "セブン‐イレブン 大阪天神橋８丁目店",
+      "address": "大阪府大阪市北区天神橋８丁目４−１１",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/64208"
+    },
+    {
+      "shop_id": "87645",
+      "name": "セブン‐イレブン 大阪長柄中店",
+      "address": "大阪府大阪市北区長柄中２丁目２番９号",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/87645"
+    },
+    {
+      "shop_id": "23778",
+      "name": "セブン‐イレブン 大阪同心２丁目店",
+      "address": "大阪府大阪市北区同心２丁目１５−２７",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/23778"
+    },
+    {
+      "shop_id": "33301",
+      "name": "セブン‐イレブン 大阪天神橋４丁目店",
+      "address": "大阪府大阪市北区天神橋４丁目９−３",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/33301"
+    },
+    {
+      "shop_id": "92986",
+      "name": "セブン‐イレブン キヨスクＪＲ天満駅改札口店",
+      "address": "大阪府大阪市北区錦町１番２０号",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/92986"
+    },
+    {
+      "shop_id": "97502",
+      "name": "セブン‐イレブン 大阪池田町店",
+      "address": "大阪府大阪市北区池田町１２−２",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/97502"
+    },
+    {
+      "shop_id": "60315",
+      "name": "セブン‐イレブン 大阪天神橋５丁目店",
+      "address": "大阪府大阪市北区天神橋５丁目４−２１",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/60315"
+    },
+    {
+      "shop_id": "29100",
+      "name": "セブン‐イレブン 大阪天満１丁目店",
+      "address": "大阪府大阪市北区天満１丁目１９−４",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/29100"
+    },
+    {
+      "shop_id": "106967",
+      "name": "セブン‐イレブン ハートインＪＲ大阪天満宮改札口店",
+      "address": "大阪府大阪市北区天神橋２丁目ＪＲ大阪天満宮西改札外",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/106967"
+    },
+    {
+      "shop_id": "33289",
+      "name": "セブン‐イレブン 大阪紅梅町店",
+      "address": "大阪府大阪市北区紅梅町１−７",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/33289"
+    },
+    {
+      "shop_id": "29447",
+      "name": "セブン‐イレブン 大阪豊崎３丁目店",
+      "address": "大阪府大阪市北区豊崎３－１４－１２",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/29447"
+    },
+    {
+      "shop_id": "85500",
+      "name": "セブン‐イレブン 梅田曽根崎警察署前店",
+      "address": "大阪府大阪市北区曽根崎２−１２−７",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/85500"
+    },
+    {
+      "shop_id": "39376",
+      "name": "セブン‐イレブン 大阪西天満４丁目店",
+      "address": "大阪府大阪市北区西天満４－６－１８",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/39376"
+    },
+    {
+      "shop_id": "95910",
+      "name": "セブン‐イレブン 梅田万歳町店",
+      "address": "大阪府大阪市北区万歳町３番４７号",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/95910"
+    },
+    {
+      "shop_id": "96974",
+      "name": "セブン‐イレブン 大阪南森町店",
+      "address": "大阪府大阪市北区南森町１丁目３−１９",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/96974"
+    },
+    {
+      "shop_id": "99825",
+      "name": "セブン‐イレブン 大阪天神西町店",
+      "address": "大阪府大阪市北区南森町１丁目２－１９",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/99825"
+    },
+    {
+      "shop_id": "39375",
+      "name": "セブン‐イレブン 大阪西天満１丁目店",
+      "address": "大阪府大阪市北区西天満１丁目２−５",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/39375"
+    },
+    {
+      "shop_id": "64936",
+      "name": "セブン‐イレブン 大阪曽根崎２丁目店",
+      "address": "大阪府大阪市北区曽根崎２−１５−２９",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/64936"
+    },
+    {
+      "shop_id": "103676",
+      "name": "セブン‐イレブン 大阪中崎町店",
+      "address": "大阪府大阪市北区中崎１丁目９番９号",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/103676"
+    },
+    {
+      "shop_id": "78023",
+      "name": "セブン‐イレブン 大阪中崎西店",
+      "address": "大阪府大阪市北区中崎西１丁目１−１５",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/78023"
+    },
+    {
+      "shop_id": "72471",
+      "name": "セブン‐イレブン グランフロント大阪店",
+      "address": "大阪府大阪市北区大深町３番１号",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/72471"
+    },
+    {
+      "shop_id": "87900",
+      "name": "セブン‐イレブン 大阪天神橋６丁目店",
+      "address": "大阪府大阪市北区本庄東１丁目１−１０",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/87900"
+    },
+    {
+      "shop_id": "1002038",
+      "name": "セブン‐イレブン 大阪豊崎２丁目店",
+      "address": "大阪府大阪市北区豊崎２丁目１１番９号",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/1002038"
+    },
+    {
+      "shop_id": "1007948",
+      "name": "セブン‐イレブン 大阪大深町店",
+      "address": "大阪府大阪市北区大深町２−２",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/1007948"
+    },
+    {
+      "shop_id": "68681",
+      "name": "セブン‐イレブン 大阪芝田２丁目店",
+      "address": "大阪府大阪市北区芝田２丁目２−１３",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/68681"
+    },
+    {
+      "shop_id": "79348",
+      "name": "セブン‐イレブン グランフロント大阪フロアナイン店",
+      "address": "大阪府大阪市北区大深町３−１グランフロント大阪北館９０２",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/79348"
+    },
+    {
+      "shop_id": "26693",
+      "name": "セブン‐イレブン 大阪本庄西２丁目店",
+      "address": "大阪府大阪市北区本庄西２丁目１−２４",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/26693"
+    },
+    {
+      "shop_id": "113913",
+      "name": "セブン‐イレブン アントレマルシェ大阪店",
+      "address": "大阪府大阪市北区梅田３−１−１",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/113913"
+    },
+    {
+      "shop_id": "119943",
+      "name": "セブン‐イレブン 中之島ダイビル店",
+      "address": "大阪府大阪市北区中之島３丁目３−２３",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/119943"
+    },
+    {
+      "shop_id": "108872",
+      "name": "セブン‐イレブン ハートインＪＲ大阪駅御堂筋南口店",
+      "address": "大阪府大阪市北区梅田３−１−１",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/108872"
+    },
+    {
+      "shop_id": "119944",
+      "name": "セブン‐イレブン ダイビル本館店",
+      "address": "大阪府大阪市北区中之島３丁目６番３２号",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/119944"
+    },
+    {
+      "shop_id": "70010",
+      "name": "セブン‐イレブン 大阪中之島６丁目店",
+      "address": "大阪府大阪市北区中之島６−１−４９",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/70010"
+    },
+    {
+      "shop_id": "107812",
+      "name": "セブン‐イレブン 大阪関電ビル前店",
+      "address": "大阪府大阪市北区中之島３丁目５−２１",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/107812"
+    },
+    {
+      "shop_id": "101489",
+      "name": "セブン‐イレブン 大阪中津南店",
+      "address": "大阪府大阪市北区中津６－５－２２",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/101489"
+    },
+    {
+      "shop_id": "85348",
+      "name": "セブン‐イレブン 梅田スカイビル前店",
+      "address": "大阪府大阪市北区大淀南１−７−１８",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/85348"
+    },
+    {
+      "shop_id": "1005000",
+      "name": "セブン‐イレブン ハートインＪＲ大阪駅西店",
+      "address": "大阪府大阪市北区梅田３丁目１３８",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/1005000"
+    },
+    {
+      "shop_id": "56259",
+      "name": "セブン‐イレブン 大阪大淀南１丁目店",
+      "address": "大阪府大阪市北区大淀南１−１０−１１",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/56259"
+    },
+    {
+      "shop_id": "110045",
+      "name": "セブン‐イレブン ハートインＪＲ大阪駅桜橋口内店",
+      "address": "大阪府大阪市北区梅田３丁目１番１号",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/110045"
+    },
+    {
+      "shop_id": "87646",
+      "name": "セブン‐イレブン 大阪駅前第２ビルＢ１店",
+      "address": "大阪府大阪市北区梅田１丁目２−２",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/87646"
+    },
+    {
+      "shop_id": "1006874",
+      "name": "セブン‐イレブン ハートインうめきたグリーンプレイス店",
+      "address": "大阪府大阪市北区大深町５番１号",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/1006874"
+    },
+    {
+      "shop_id": "1000874",
+      "name": "セブン‐イレブン 大阪天満３丁目店",
+      "address": "大阪府大阪市北区天満３丁目１８番６号",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/1000874"
+    },
+    {
+      "shop_id": "90256",
+      "name": "セブン‐イレブン 大阪天神橋１丁目店",
+      "address": "大阪府大阪市北区天神橋１－５－１３",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/90256"
+    },
+    {
+      "shop_id": "1009960",
+      "name": "セブン‐イレブン 大阪兎我野町店",
+      "address": "大阪府大阪市北区兎我野町２−１９",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/1009960"
+    },
+    {
+      "shop_id": "1009590",
+      "name": "セブン‐イレブン 地下鉄中津駅北店",
+      "address": "大阪府大阪市北区中津１丁目１７番２６号",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/1009590"
+    },
+    {
+      "shop_id": "74627",
+      "name": "セブン‐イレブン 大阪東天満１丁目店",
+      "address": "大阪府大阪市北区東天満１丁目１２−１３",
+      "prefecture_code": "27",
+      "city": "大阪市北区",
+      "source_url": "https://1kuji.com/shops/74627"
+    },
+    {
+      "shop_id": "1008797",
+      "name": "セブン‐イレブン 大阪淡路町１丁目店",
+      "address": "大阪府大阪市中央区淡路町１丁目５番１５",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/1008797"
+    },
+    {
+      "shop_id": "113892",
+      "name": "セブン‐イレブン 北浜道修町通店",
+      "address": "大阪府大阪市中央区道修町１丁目５番７号",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/113892"
+    },
+    {
+      "shop_id": "86843",
+      "name": "セブン‐イレブン ハートインＪＲ森ノ宮駅北口店",
+      "address": "大阪府大阪市中央区森ノ宮中央１−１−４５",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/86843"
+    },
+    {
+      "shop_id": "99458",
+      "name": "セブン‐イレブン 大阪大手橋前店",
+      "address": "大阪府大阪市中央区淡路町１－１－２",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/99458"
+    },
+    {
+      "shop_id": "99413",
+      "name": "セブン‐イレブン 大阪道頓堀２丁目店",
+      "address": "大阪府大阪市中央区道頓堀２丁目２番９号",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/99413"
+    },
+    {
+      "shop_id": "1008415",
+      "name": "セブン‐イレブン 大阪千日前１丁目店",
+      "address": "大阪府大阪市中央区千日前１丁目３５番３",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/1008415"
+    },
+    {
+      "shop_id": "113903",
+      "name": "セブン‐イレブン 大阪瓦町４丁目店",
+      "address": "大阪府大阪市中央区瓦町４−３−４",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/113903"
+    },
+    {
+      "shop_id": "46472",
+      "name": "セブン‐イレブン 大阪淡路町４丁目店",
+      "address": "大阪府大阪市中央区淡路町４丁目４−１１",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/46472"
+    },
+    {
+      "shop_id": "90803",
+      "name": "セブン‐イレブン 大阪淡路町２丁目店",
+      "address": "大阪府大阪市中央区淡路町２−６−１１",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/90803"
+    },
+    {
+      "shop_id": "119673",
+      "name": "セブン‐イレブン 大阪今橋２丁目店",
+      "address": "大阪府大阪市中央区今橋２丁目４番１０号",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/119673"
+    },
+    {
+      "shop_id": "56254",
+      "name": "セブン‐イレブン 大阪東心斎橋１丁目店",
+      "address": "大阪府大阪市中央区東心斎橋１−１２−１７",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/56254"
+    },
+    {
+      "shop_id": "113905",
+      "name": "セブン‐イレブン 船場心斎橋筋店",
+      "address": "大阪府大阪市中央区久太郎町３丁目５番８号",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/113905"
+    },
+    {
+      "shop_id": "76067",
+      "name": "セブン‐イレブン 大阪本町駅中央店",
+      "address": "大阪府大阪市中央区船場中央４−１−１０",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/76067"
+    },
+    {
+      "shop_id": "95608",
+      "name": "セブン‐イレブン 南船場三休橋筋店",
+      "address": "大阪府大阪市中央区南船場２丁目１１−２１",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/95608"
+    },
+    {
+      "shop_id": "82902",
+      "name": "セブン‐イレブン 心斎橋長堀通西店",
+      "address": "大阪府大阪市中央区南船場４丁目２９番３",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/82902"
+    },
+    {
+      "shop_id": "113907",
+      "name": "セブン‐イレブン 大阪南船場３丁目店",
+      "address": "大阪府大阪市中央区南船場３丁目８−６",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/113907"
+    },
+    {
+      "shop_id": "60394",
+      "name": "セブン‐イレブン 大阪西心斎橋１丁目店",
+      "address": "大阪府大阪市中央区西心斎橋１−１０−１５",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/60394"
+    },
+    {
+      "shop_id": "37051",
+      "name": "セブン‐イレブン 大阪堺筋本町駅前店",
+      "address": "大阪府大阪市中央区本町１丁目８−１２",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/37051"
+    },
+    {
+      "shop_id": "1002852",
+      "name": "セブン‐イレブン 本町ガーデンシティテラス店",
+      "address": "大阪府大阪市中央区安土町３丁目５番１３号",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/1002852"
+    },
+    {
+      "shop_id": "113908",
+      "name": "セブン‐イレブン 堺筋本町南店",
+      "address": "大阪府大阪市中央区南本町１丁目８番４号",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/113908"
+    },
+    {
+      "shop_id": "58324",
+      "name": "セブン‐イレブン クリスタ長堀ウエストタウン店",
+      "address": "大阪府大阪市中央区南船場４丁目長堀地下街７号",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/58324"
+    },
+    {
+      "shop_id": "39367",
+      "name": "セブン‐イレブン 大阪南船場４丁目店",
+      "address": "大阪府大阪市中央区南船場４−６−２０",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/39367"
+    },
+    {
+      "shop_id": "75672",
+      "name": "セブン‐イレブン 大阪久太郎町４丁目店",
+      "address": "大阪府大阪市中央区久太郎町４−３−１",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/75672"
+    },
+    {
+      "shop_id": "94697",
+      "name": "セブン‐イレブン 難波千日前店",
+      "address": "大阪府大阪市中央区難波千日前７−１９",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/94697"
+    },
+    {
+      "shop_id": "115385",
+      "name": "セブン‐イレブン 南海なんば駅中央口店",
+      "address": "大阪府大阪市中央区難波５丁目１番６０号",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/115385"
+    },
+    {
+      "shop_id": "106968",
+      "name": "セブン‐イレブン 南海なんばスカイオ店",
+      "address": "大阪府大阪市中央区難波５丁目１番６０号",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/106968"
+    },
+    {
+      "shop_id": "39364",
+      "name": "セブン‐イレブン 大阪谷町６丁目店",
+      "address": "大阪府大阪市中央区谷町６丁目４−１",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/39364"
+    },
+    {
+      "shop_id": "113921",
+      "name": "セブン‐イレブン 大阪谷町７丁目店",
+      "address": "大阪府大阪市中央区谷町７丁目５番１５号",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/113921"
+    },
+    {
+      "shop_id": "58327",
+      "name": "セブン‐イレブン 大阪瓦屋町３丁目店",
+      "address": "大阪府大阪市中央区瓦屋町３丁目８番６号",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/58327"
+    },
+    {
+      "shop_id": "81889",
+      "name": "セブン‐イレブン 大阪谷町９丁目店",
+      "address": "大阪府大阪市中央区谷町９丁目２番３０",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/81889"
+    },
+    {
+      "shop_id": "109769",
+      "name": "セブン‐イレブン 読売テレビ店",
+      "address": "大阪府大阪市中央区城見１丁目３−５０",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/109769"
+    },
+    {
+      "shop_id": "46614",
+      "name": "セブン‐イレブン 大阪谷町３丁目店",
+      "address": "大阪府大阪市中央区谷町３丁目１−１７",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/46614"
+    },
+    {
+      "shop_id": "106324",
+      "name": "セブン‐イレブン 大阪島町１丁目店",
+      "address": "大阪府大阪市中央区島町１丁目１番５号",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/106324"
+    },
+    {
+      "shop_id": "39362",
+      "name": "セブン‐イレブン 大阪大手前１丁目店",
+      "address": "大阪府大阪市中央区大手前１−４−１２",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/39362"
+    },
+    {
+      "shop_id": "79884",
+      "name": "セブン‐イレブン 大阪ビジネスパーク東店",
+      "address": "大阪府大阪市中央区城見２丁目２−５３",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/79884"
+    },
+    {
+      "shop_id": "110046",
+      "name": "セブン‐イレブン 大阪森ノ宮中央１丁目店",
+      "address": "大阪府大阪市中央区森ノ宮中央１丁目１−３８",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/110046"
+    },
+    {
+      "shop_id": "1008816",
+      "name": "セブン‐イレブン 大阪高津１丁目店",
+      "address": "大阪府大阪市中央区高津１丁目２番１３号",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/1008816"
+    },
+    {
+      "shop_id": "1011394",
+      "name": "セブン‐イレブン 大阪北久宝寺町４丁目店",
+      "address": "大阪府大阪市中央区北久宝寺町４丁目３−１１",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/1011394"
+    },
+    {
+      "shop_id": "1011986",
+      "name": "セブン‐イレブン 大阪島之内２丁目店",
+      "address": "大阪府大阪市中央区島之内２丁目６番１５号",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/1011986"
+    },
+    {
+      "shop_id": "77077",
+      "name": "セブン‐イレブン 大阪玉造１丁目店",
+      "address": "大阪府大阪市中央区玉造１−１１−８",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/77077"
+    },
+    {
+      "shop_id": "1012412",
+      "name": "セブン‐イレブン 三井住友銀行大阪本店ビル店",
+      "address": "大阪府大阪市中央区北浜４−６−５",
+      "prefecture_code": "27",
+      "city": "大阪市中央区",
+      "source_url": "https://1kuji.com/shops/1012412"
+    },
+    {
+      "shop_id": "117977",
+      "name": "セブン‐イレブン 大阪幸町２丁目店",
+      "address": "大阪府大阪市浪速区幸町２丁目７番１０",
+      "prefecture_code": "27",
+      "city": "大阪市浪速区",
+      "source_url": "https://1kuji.com/shops/117977"
+    },
+    {
+      "shop_id": "122250",
+      "name": "セブン‐イレブン 大阪幸町２丁目東店",
+      "address": "大阪府大阪市浪速区幸町２−２−１３",
+      "prefecture_code": "27",
+      "city": "大阪市浪速区",
+      "source_url": "https://1kuji.com/shops/122250"
+    },
+    {
+      "shop_id": "1007746",
+      "name": "セブン‐イレブン 大阪塩草３丁目店",
+      "address": "大阪府大阪市浪速区塩草３丁目９番１１号",
+      "prefecture_code": "27",
+      "city": "大阪市浪速区",
+      "source_url": "https://1kuji.com/shops/1007746"
+    },
+    {
+      "shop_id": "115546",
+      "name": "セブン‐イレブン 大阪幸町３丁目店",
+      "address": "大阪府大阪市浪速区幸町３丁目４番１１号",
+      "prefecture_code": "27",
+      "city": "大阪市浪速区",
+      "source_url": "https://1kuji.com/shops/115546"
+    },
+    {
+      "shop_id": "97006",
+      "name": "セブン‐イレブン 大阪桜川２丁目店",
+      "address": "大阪府大阪市浪速区桜川２丁目５−２５",
+      "prefecture_code": "27",
+      "city": "大阪市浪速区",
+      "source_url": "https://1kuji.com/shops/97006"
+    },
+    {
+      "shop_id": "64651",
+      "name": "セブン‐イレブン 大阪敷津西２丁目店",
+      "address": "大阪府大阪市浪速区敷津西２丁目５−１０",
+      "prefecture_code": "27",
+      "city": "大阪市浪速区",
+      "source_url": "https://1kuji.com/shops/64651"
+    },
+    {
+      "shop_id": "24317",
+      "name": "セブン‐イレブン 大阪日本橋５丁目店",
+      "address": "大阪府大阪市浪速区日本橋５−１１−１",
+      "prefecture_code": "27",
+      "city": "大阪市浪速区",
+      "source_url": "https://1kuji.com/shops/24317"
+    },
+    {
+      "shop_id": "82682",
+      "name": "セブン‐イレブン 大阪日本橋オタロード店",
+      "address": "大阪府大阪市浪速区日本橋西１丁目４番１９号",
+      "prefecture_code": "27",
+      "city": "大阪市浪速区",
+      "source_url": "https://1kuji.com/shops/82682"
+    },
+    {
+      "shop_id": "68686",
+      "name": "セブン‐イレブン 今宮戎前店",
+      "address": "大阪府大阪市浪速区恵美須西１−７−８",
+      "prefecture_code": "27",
+      "city": "大阪市浪速区",
+      "source_url": "https://1kuji.com/shops/68686"
+    },
+    {
+      "shop_id": "36705",
+      "name": "セブン‐イレブン 大阪大国町駅北店",
+      "address": "大阪府大阪市浪速区敷津西１−１−９",
+      "prefecture_code": "27",
+      "city": "大阪市浪速区",
+      "source_url": "https://1kuji.com/shops/36705"
+    },
+    {
+      "shop_id": "36709",
+      "name": "セブン‐イレブン 大阪難波サンケイビル店",
+      "address": "大阪府大阪市浪速区湊町２丁目１－５７",
+      "prefecture_code": "27",
+      "city": "大阪市浪速区",
+      "source_url": "https://1kuji.com/shops/36709"
+    },
+    {
+      "shop_id": "55796",
+      "name": "セブン‐イレブン 大阪難波中３丁目南店",
+      "address": "大阪府大阪市浪速区難波中３丁目１６−１",
+      "prefecture_code": "27",
+      "city": "大阪市浪速区",
+      "source_url": "https://1kuji.com/shops/55796"
+    },
+    {
+      "shop_id": "123659",
+      "name": "セブン‐イレブン 大阪元町２丁目店",
+      "address": "大阪府大阪市浪速区元町２丁目９−１０",
+      "prefecture_code": "27",
+      "city": "大阪市浪速区",
+      "source_url": "https://1kuji.com/shops/123659"
+    },
+    {
+      "shop_id": "73453",
+      "name": "セブン‐イレブン 大阪恵美須西１丁目店",
+      "address": "大阪府大阪市浪速区恵美須西１−２−１",
+      "prefecture_code": "27",
+      "city": "大阪市浪速区",
+      "source_url": "https://1kuji.com/shops/73453"
+    },
+    {
+      "shop_id": "110273",
+      "name": "セブン‐イレブン 大阪日本橋東３丁目店",
+      "address": "大阪府大阪市浪速区日本橋東３丁目７番３",
+      "prefecture_code": "27",
+      "city": "大阪市浪速区",
+      "source_url": "https://1kuji.com/shops/110273"
+    },
+    {
+      "shop_id": "104670",
+      "name": "セブン‐イレブン 大阪大国１丁目店",
+      "address": "大阪府大阪市浪速区大国１丁目２−１２",
+      "prefecture_code": "27",
+      "city": "大阪市浪速区",
+      "source_url": "https://1kuji.com/shops/104670"
+    },
+    {
+      "shop_id": "122251",
+      "name": "セブン‐イレブン 大阪大国町駅南店",
+      "address": "大阪府大阪市浪速区大国１丁目７番１６",
+      "prefecture_code": "27",
+      "city": "大阪市浪速区",
+      "source_url": "https://1kuji.com/shops/122251"
+    },
+    {
+      "shop_id": "74870",
+      "name": "セブン‐イレブン 浪速日本橋西店",
+      "address": "大阪府大阪市浪速区日本橋西２丁目２番１９号",
+      "prefecture_code": "27",
+      "city": "大阪市浪速区",
+      "source_url": "https://1kuji.com/shops/74870"
+    },
+    {
+      "shop_id": "1006103",
+      "name": "セブン‐イレブン アパホテル大阪難波駅店",
+      "address": "大阪府大阪市浪速区湊町１−２−１３",
+      "prefecture_code": "27",
+      "city": "大阪市浪速区",
+      "source_url": "https://1kuji.com/shops/1006103"
+    },
+    {
+      "shop_id": "1009996",
+      "name": "セブン‐イレブン 大阪日本橋東１丁目店",
+      "address": "大阪府大阪市浪速区日本橋東一丁目５番３号",
+      "prefecture_code": "27",
+      "city": "大阪市浪速区",
+      "source_url": "https://1kuji.com/shops/1009996"
+    },
+    {
+      "shop_id": "109321",
+      "name": "セブン‐イレブン キヨスクＪＲ鶴橋駅中央改札口店",
+      "address": "大阪府大阪市天王寺区下味原町１番１号",
+      "prefecture_code": "27",
+      "city": "大阪市天王寺区",
+      "source_url": "https://1kuji.com/shops/109321"
+    },
+    {
+      "shop_id": "36701",
+      "name": "セブン‐イレブン 大阪上本町２丁目店",
+      "address": "大阪府大阪市天王寺区上本町２−１−１８",
+      "prefecture_code": "27",
+      "city": "大阪市天王寺区",
+      "source_url": "https://1kuji.com/shops/36701"
+    },
+    {
+      "shop_id": "109325",
+      "name": "セブン‐イレブン 大阪小橋町店",
+      "address": "大阪府大阪市天王寺区小橋町３−１６",
+      "prefecture_code": "27",
+      "city": "大阪市天王寺区",
+      "source_url": "https://1kuji.com/shops/109325"
+    },
+    {
+      "shop_id": "109722",
+      "name": "セブン‐イレブン ハートインＪＲ玉造駅改札口店",
+      "address": "大阪府大阪市天王寺区玉造元町１−４０",
+      "prefecture_code": "27",
+      "city": "大阪市天王寺区",
+      "source_url": "https://1kuji.com/shops/109722"
+    },
+    {
+      "shop_id": "85867",
+      "name": "セブン‐イレブン ハートインＪＲ寺田町駅北口店",
+      "address": "大阪府大阪市天王寺区大道４丁目１１番２１号",
+      "prefecture_code": "27",
+      "city": "大阪市天王寺区",
+      "source_url": "https://1kuji.com/shops/85867"
+    },
+    {
+      "shop_id": "113922",
+      "name": "セブン‐イレブン ハートインＪＲ天王寺駅中央口店",
+      "address": "大阪府大阪市天王寺区悲田院町１０−４５",
+      "prefecture_code": "27",
+      "city": "大阪市天王寺区",
+      "source_url": "https://1kuji.com/shops/113922"
+    },
+    {
+      "shop_id": "39370",
+      "name": "セブン‐イレブン 大阪生玉前町南店",
+      "address": "大阪府大阪市天王寺区生玉前町５番１７号",
+      "prefecture_code": "27",
+      "city": "大阪市天王寺区",
+      "source_url": "https://1kuji.com/shops/39370"
+    },
+    {
+      "shop_id": "113923",
+      "name": "セブン‐イレブン ハートインＪＲ天王寺駅東改札内店",
+      "address": "大阪府大阪市天王寺区悲田院町１０番４５号",
+      "prefecture_code": "27",
+      "city": "大阪市天王寺区",
+      "source_url": "https://1kuji.com/shops/113923"
+    },
+    {
+      "shop_id": "122204",
+      "name": "セブン‐イレブン 大阪上汐３丁目店",
+      "address": "大阪府大阪市天王寺区上汐３丁目２−１１",
+      "prefecture_code": "27",
+      "city": "大阪市天王寺区",
+      "source_url": "https://1kuji.com/shops/122204"
+    },
+    {
+      "shop_id": "60318",
+      "name": "セブン‐イレブン 大阪寺田町２丁目店",
+      "address": "大阪府大阪市天王寺区寺田町２丁目２−１５",
+      "prefecture_code": "27",
+      "city": "大阪市天王寺区",
+      "source_url": "https://1kuji.com/shops/60318"
+    },
+    {
+      "shop_id": "36703",
+      "name": "セブン‐イレブン 大阪生玉前町店",
+      "address": "大阪府大阪市天王寺区生玉前町１−２２",
+      "prefecture_code": "27",
+      "city": "大阪市天王寺区",
+      "source_url": "https://1kuji.com/shops/36703"
+    },
+    {
+      "shop_id": "45721",
+      "name": "セブン‐イレブン 大阪上本町６丁目店",
+      "address": "大阪府大阪市天王寺区上本町６丁目９ー１７",
+      "prefecture_code": "27",
+      "city": "大阪市天王寺区",
+      "source_url": "https://1kuji.com/shops/45721"
+    },
+    {
+      "shop_id": "1001264",
+      "name": "セブン‐イレブン 大阪烏ケ辻１丁目店",
+      "address": "大阪府大阪市天王寺区烏ケ辻１丁目５７番",
+      "prefecture_code": "27",
+      "city": "大阪市天王寺区",
+      "source_url": "https://1kuji.com/shops/1001264"
+    },
+    {
+      "shop_id": "67225",
+      "name": "セブン‐イレブン 大阪鶴橋駅西店",
+      "address": "大阪府大阪市天王寺区味原町１５−１６",
+      "prefecture_code": "27",
+      "city": "大阪市天王寺区",
+      "source_url": "https://1kuji.com/shops/67225"
+    },
+    {
+      "shop_id": "37053",
+      "name": "セブン‐イレブン 大阪細工谷１丁目店",
+      "address": "大阪府大阪市天王寺区細工谷１丁目４−２２",
+      "prefecture_code": "27",
+      "city": "大阪市天王寺区",
+      "source_url": "https://1kuji.com/shops/37053"
+    },
+    {
+      "shop_id": "93193",
+      "name": "セブン‐イレブン ハートインＪＲ桃谷駅南口店",
+      "address": "大阪府大阪市天王寺区堂ケ芝１丁目８番２７号",
+      "prefecture_code": "27",
+      "city": "大阪市天王寺区",
+      "source_url": "https://1kuji.com/shops/93193"
+    },
+    {
+      "shop_id": "44792",
+      "name": "セブン‐イレブン 大阪筆ヶ崎町店",
+      "address": "大阪府大阪市天王寺区筆ヶ崎町１−９",
+      "prefecture_code": "27",
+      "city": "大阪市天王寺区",
+      "source_url": "https://1kuji.com/shops/44792"
+    },
+    {
+      "shop_id": "113925",
+      "name": "セブン‐イレブン アントレマルシェ天王寺店",
+      "address": "大阪府大阪市天王寺区悲田院町１０番４５号",
+      "prefecture_code": "27",
+      "city": "大阪市天王寺区",
+      "source_url": "https://1kuji.com/shops/113925"
+    },
+    {
+      "shop_id": "90945",
+      "name": "セブン‐イレブン ハートインＪＲ鶴橋駅１番のりば店",
+      "address": "大阪府大阪市天王寺区下味原町１番１号",
+      "prefecture_code": "27",
+      "city": "大阪市天王寺区",
+      "source_url": "https://1kuji.com/shops/90945"
+    },
+    {
+      "shop_id": "118215",
+      "name": "セブン‐イレブン 天王寺生玉町店",
+      "address": "大阪府大阪市天王寺区生玉町２番２号",
+      "prefecture_code": "27",
+      "city": "大阪市天王寺区",
+      "source_url": "https://1kuji.com/shops/118215"
+    },
+    {
+      "shop_id": "82693",
+      "name": "セブン‐イレブン 四条麩屋町店",
+      "address": "京都府京都市下京区四条通麸屋町西入立売東町２８番地",
+      "prefecture_code": "26",
+      "city": "京都市下京区",
+      "source_url": "https://1kuji.com/shops/82693"
+    },
+    {
+      "shop_id": "89966",
+      "name": "セブン‐イレブン 梅小路公園西店",
+      "address": "京都府京都市下京区朱雀内畑町４１",
+      "prefecture_code": "26",
+      "city": "京都市下京区",
+      "source_url": "https://1kuji.com/shops/89966"
+    },
+    {
+      "shop_id": "72322",
+      "name": "セブン‐イレブン 京都西大路花屋町店",
+      "address": "京都府京都市下京区西七条掛越町６４",
+      "prefecture_code": "26",
+      "city": "京都市下京区",
+      "source_url": "https://1kuji.com/shops/72322"
+    },
+    {
+      "shop_id": "118435",
+      "name": "セブン‐イレブン 京都河原町五条店",
+      "address": "京都府京都市下京区河原町通五条上る安土町６１２番地",
+      "prefecture_code": "26",
+      "city": "京都市下京区",
+      "source_url": "https://1kuji.com/shops/118435"
+    },
+    {
+      "shop_id": "106973",
+      "name": "セブン‐イレブン ハートインＪＲ京都駅中央改札口店",
+      "address": "京都府京都市下京区烏丸通塩小路下ル東塩小路町",
+      "prefecture_code": "26",
+      "city": "京都市下京区",
+      "source_url": "https://1kuji.com/shops/106973"
+    },
+    {
+      "shop_id": "113730",
+      "name": "セブン‐イレブン ハートインＪＲ梅小路京都西駅前店",
+      "address": "京都府京都市下京区朱雀正会町１−２８",
+      "prefecture_code": "26",
+      "city": "京都市下京区",
+      "source_url": "https://1kuji.com/shops/113730"
+    },
+    {
+      "shop_id": "107830",
+      "name": "セブン‐イレブン ハートインＪＲ京都駅西口店",
+      "address": "京都府京都市下京区烏丸通塩小路下ル東塩小路町",
+      "prefecture_code": "26",
+      "city": "京都市下京区",
+      "source_url": "https://1kuji.com/shops/107830"
+    },
+    {
+      "shop_id": "1006877",
+      "name": "セブン‐イレブン 京都大宮木津屋橋店",
+      "address": "京都府京都市下京区大宮通木津屋橋下る上中之町２番",
+      "prefecture_code": "26",
+      "city": "京都市下京区",
+      "source_url": "https://1kuji.com/shops/1006877"
+    },
+    {
+      "shop_id": "39011",
+      "name": "セブン‐イレブン 下京区役所前店",
+      "address": "京都府京都市下京区木津屋橋通油小路東入南町５７７",
+      "prefecture_code": "26",
+      "city": "京都市下京区",
+      "source_url": "https://1kuji.com/shops/39011"
+    },
+    {
+      "shop_id": "110062",
+      "name": "セブン‐イレブン 京都堀川仏光寺店",
+      "address": "京都府京都市下京区堀川通仏光寺下る吉水町３２５−１",
+      "prefecture_code": "26",
+      "city": "京都市下京区",
+      "source_url": "https://1kuji.com/shops/110062"
+    },
+    {
+      "shop_id": "23640",
+      "name": "セブン‐イレブン 京都東洞院七条店",
+      "address": "京都府京都市下京区東洞院通七条下ル塩小路町５２３",
+      "prefecture_code": "26",
+      "city": "京都市下京区",
+      "source_url": "https://1kuji.com/shops/23640"
+    },
+    {
+      "shop_id": "110308",
+      "name": "セブン‐イレブン 京都松原麩屋町店",
+      "address": "京都府京都市下京区松原通富小路東入松原中之町５０１",
+      "prefecture_code": "26",
+      "city": "京都市下京区",
+      "source_url": "https://1kuji.com/shops/110308"
+    },
+    {
+      "shop_id": "111008",
+      "name": "セブン‐イレブン 京都烏丸綾小路店",
+      "address": "京都府京都市下京区綾小路通烏丸西入童侍者町１７１",
+      "prefecture_code": "26",
+      "city": "京都市下京区",
+      "source_url": "https://1kuji.com/shops/111008"
+    },
+    {
+      "shop_id": "113951",
+      "name": "セブン‐イレブン アントレマルシェ京都西口改札内店",
+      "address": "京都府京都市下京区烏丸通塩小路下ル東塩小路町",
+      "prefecture_code": "26",
+      "city": "京都市下京区",
+      "source_url": "https://1kuji.com/shops/113951"
+    },
+    {
+      "shop_id": "87915",
+      "name": "セブン‐イレブン ハートインＪＲ京都駅東塩小路店",
+      "address": "京都府京都市下京区西洞院通塩小路下ル東塩小路町９４０",
+      "prefecture_code": "26",
+      "city": "京都市下京区",
+      "source_url": "https://1kuji.com/shops/87915"
+    },
+    {
+      "shop_id": "81183",
+      "name": "セブン‐イレブン ハートインＪＲ京都駅東口改札内店",
+      "address": "京都府京都市下京区烏丸通塩小路下ル東塩小路町",
+      "prefecture_code": "26",
+      "city": "京都市下京区",
+      "source_url": "https://1kuji.com/shops/81183"
+    },
+    {
+      "shop_id": "90033",
+      "name": "セブン‐イレブン 京都堀川塩小路南店",
+      "address": "京都府京都市下京区油小路通塩小路下る西油小路町２７番地",
+      "prefecture_code": "26",
+      "city": "京都市下京区",
+      "source_url": "https://1kuji.com/shops/90033"
+    },
+    {
+      "shop_id": "106484",
+      "name": "セブン‐イレブン 京都七条大橋店",
+      "address": "京都府京都市下京区七条通木屋町下る大宮町４６５番",
+      "prefecture_code": "26",
+      "city": "京都市下京区",
+      "source_url": "https://1kuji.com/shops/106484"
+    },
+    {
+      "shop_id": "1002051",
+      "name": "セブン‐イレブン 京都東洞院四条店",
+      "address": "京都府京都市下京区東洞院通四条下ル元悪王子町５１",
+      "prefecture_code": "26",
+      "city": "京都市下京区",
+      "source_url": "https://1kuji.com/shops/1002051"
+    },
+    {
+      "shop_id": "28602",
+      "name": "セブン‐イレブン 烏丸五条店",
+      "address": "京都府京都市下京区東洞院通五条下ル下万寿寺町５００",
+      "prefecture_code": "26",
+      "city": "京都市下京区",
+      "source_url": "https://1kuji.com/shops/28602"
+    },
+    {
+      "shop_id": "29606",
+      "name": "セブン‐イレブン 京都駅八条口店",
+      "address": "京都府京都市下京区東塩小路釜殿町３１−１",
+      "prefecture_code": "26",
+      "city": "京都市下京区",
+      "source_url": "https://1kuji.com/shops/29606"
+    },
+    {
+      "shop_id": "28277",
+      "name": "セブン‐イレブン 京都堀川松原店",
+      "address": "京都府京都市下京区橋橘町1",
+      "prefecture_code": "26",
+      "city": "京都市下京区",
+      "source_url": "https://1kuji.com/shops/28277"
+    },
+    {
+      "shop_id": "103681",
+      "name": "セブン‐イレブン 京都四条堀川店",
+      "address": "京都府京都市下京区四条通堀川西入唐津屋町５３５番地",
+      "prefecture_code": "26",
+      "city": "京都市下京区",
+      "source_url": "https://1kuji.com/shops/103681"
+    },
+    {
+      "shop_id": "30258",
+      "name": "セブン‐イレブン 五条千本店",
+      "address": "京都府京都市下京区中堂寺坊城町６５",
+      "prefecture_code": "26",
+      "city": "京都市下京区",
+      "source_url": "https://1kuji.com/shops/30258"
+    },
+    {
+      "shop_id": "58781",
+      "name": "セブン‐イレブン 京都河原町高辻店",
+      "address": "京都府京都市下京区河原町通松原上ル清水町２７７",
+      "prefecture_code": "26",
+      "city": "京都市下京区",
+      "source_url": "https://1kuji.com/shops/58781"
+    },
+    {
+      "shop_id": "1010002",
+      "name": "セブン‐イレブン 京都柳馬場仏光寺店",
+      "address": "京都府京都市下京区仏光寺通柳馬場東前町４１５番１",
+      "prefecture_code": "26",
+      "city": "京都市下京区",
+      "source_url": "https://1kuji.com/shops/1010002"
+    },
+    {
+      "shop_id": "87914",
+      "name": "セブン‐イレブン 京都西七条店",
+      "address": "京都府京都市下京区西七条北月読町６５番２",
+      "prefecture_code": "26",
+      "city": "京都市下京区",
+      "source_url": "https://1kuji.com/shops/87914"
+    },
+    {
+      "shop_id": "46484",
+      "name": "セブン‐イレブン 京都東洞院錦店",
+      "address": "京都府京都市中京区東洞院錦小路下ル元竹田町６４７−１",
+      "prefecture_code": "26",
+      "city": "京都市中京区",
+      "source_url": "https://1kuji.com/shops/46484"
+    },
+    {
+      "shop_id": "96614",
+      "name": "セブン‐イレブン 夷川柳馬場店",
+      "address": "京都府京都市中京区柳馬場通夷川上ル５丁目２３７",
+      "prefecture_code": "26",
+      "city": "京都市中京区",
+      "source_url": "https://1kuji.com/shops/96614"
+    },
+    {
+      "shop_id": "1006876",
+      "name": "セブン‐イレブン 京都高倉六角店",
+      "address": "京都府京都市中京区六角通高倉西入滕屋町１７９−２",
+      "prefecture_code": "26",
+      "city": "京都市中京区",
+      "source_url": "https://1kuji.com/shops/1006876"
+    },
+    {
+      "shop_id": "28836",
+      "name": "セブン‐イレブン 京都四条西洞院通り店",
+      "address": "京都府京都市中京区西洞院通り錦小路上る古西町４５７",
+      "prefecture_code": "26",
+      "city": "京都市中京区",
+      "source_url": "https://1kuji.com/shops/28836"
+    },
+    {
+      "shop_id": "1003931",
+      "name": "セブン‐イレブン 京都河原町二条店",
+      "address": "京都府京都市中京区河原町通二条下る一之船入町３６６番地",
+      "prefecture_code": "26",
+      "city": "京都市中京区",
+      "source_url": "https://1kuji.com/shops/1003931"
+    },
+    {
+      "shop_id": "29391",
+      "name": "セブン‐イレブン 京都河原町姉小路店",
+      "address": "京都府京都市中京区河原町三条上ル下丸屋町４１０−３",
+      "prefecture_code": "26",
+      "city": "京都市中京区",
+      "source_url": "https://1kuji.com/shops/29391"
+    },
+    {
+      "shop_id": "92421",
+      "name": "セブン‐イレブン 京都寺町六角店",
+      "address": "京都府京都市中京区新京極通三条下る桜之町４０６−４",
+      "prefecture_code": "26",
+      "city": "京都市中京区",
+      "source_url": "https://1kuji.com/shops/92421"
+    },
+    {
+      "shop_id": "28245",
+      "name": "セブン‐イレブン 京都間之町御池店",
+      "address": "京都府京都市中京区御池通間之町東入高宮町２０６",
+      "prefecture_code": "26",
+      "city": "京都市中京区",
+      "source_url": "https://1kuji.com/shops/28245"
+    },
+    {
+      "shop_id": "124345",
+      "name": "セブン‐イレブン 京都河原町蛸薬師店",
+      "address": "京都府京都市中京区裏寺町通蛸薬師下る裏寺町５９９番地",
+      "prefecture_code": "26",
+      "city": "京都市中京区",
+      "source_url": "https://1kuji.com/shops/124345"
+    },
+    {
+      "shop_id": "85353",
+      "name": "セブン‐イレブン 京都三条両替町店",
+      "address": "京都府京都市中京区御倉町７３番地",
+      "prefecture_code": "26",
+      "city": "京都市中京区",
+      "source_url": "https://1kuji.com/shops/85353"
+    },
+    {
+      "shop_id": "114926",
+      "name": "セブン‐イレブン 京都御所南店",
+      "address": "京都府京都市中京区東洞院通丸太町下る三本木町４３９番",
+      "prefecture_code": "26",
+      "city": "京都市中京区",
+      "source_url": "https://1kuji.com/shops/114926"
+    },
+    {
+      "shop_id": "110061",
+      "name": "セブン‐イレブン 京都東洞院押小路店",
+      "address": "京都府京都市中京区東洞院通押小路下る船屋町４０１",
+      "prefecture_code": "26",
+      "city": "京都市中京区",
+      "source_url": "https://1kuji.com/shops/110061"
+    },
+    {
+      "shop_id": "28218",
+      "name": "セブン‐イレブン 京都堀川三条店",
+      "address": "京都府京都市中京区三条通堀川東入橋東詰町１番地",
+      "prefecture_code": "26",
+      "city": "京都市中京区",
+      "source_url": "https://1kuji.com/shops/28218"
+    },
+    {
+      "shop_id": "56278",
+      "name": "セブン‐イレブン 烏丸御池店",
+      "address": "京都府京都市中京区烏丸通御池下る虎屋町５６６−１",
+      "prefecture_code": "26",
+      "city": "京都市中京区",
+      "source_url": "https://1kuji.com/shops/56278"
+    },
+    {
+      "shop_id": "92722",
+      "name": "セブン‐イレブン 京都市役所西店",
+      "address": "京都府京都市中京区寺町通御池上る上本能寺前町４７９番",
+      "prefecture_code": "26",
+      "city": "京都市中京区",
+      "source_url": "https://1kuji.com/shops/92722"
+    },
+    {
+      "shop_id": "118473",
+      "name": "セブン‐イレブン 京都御池通龍池町店",
+      "address": "京都府京都市中京区御池通室町東入龍池町４４８−２",
+      "prefecture_code": "26",
+      "city": "京都市中京区",
+      "source_url": "https://1kuji.com/shops/118473"
+    },
+    {
+      "shop_id": "96615",
+      "name": "セブン‐イレブン 京福西院駅前店",
+      "address": "京都府京都市中京区壬生淵田町１８－２",
+      "prefecture_code": "26",
+      "city": "京都市中京区",
+      "source_url": "https://1kuji.com/shops/96615"
+    },
+    {
+      "shop_id": "85068",
+      "name": "セブン‐イレブン 西小路丸太町店",
+      "address": "京都府京都市中京区西ノ京馬代町１９番",
+      "prefecture_code": "26",
+      "city": "京都市中京区",
+      "source_url": "https://1kuji.com/shops/85068"
+    },
+    {
+      "shop_id": "1003932",
+      "name": "セブン‐イレブン 京都佐井通妙心寺道店",
+      "address": "京都府京都市中京区西ノ京中保町３番地",
+      "prefecture_code": "26",
+      "city": "京都市中京区",
+      "source_url": "https://1kuji.com/shops/1003932"
+    },
+    {
+      "shop_id": "24095",
+      "name": "セブン‐イレブン 京都ＪＲ円町駅前店",
+      "address": "京都府京都市中京区西ノ京西円町１−３",
+      "prefecture_code": "26",
+      "city": "京都市中京区",
+      "source_url": "https://1kuji.com/shops/24095"
+    },
+    {
+      "shop_id": "28254",
+      "name": "セブン‐イレブン 四条大宮店",
+      "address": "京都府京都市中京区大宮四条上ル錦大宮町１２４−２",
+      "prefecture_code": "26",
+      "city": "京都市中京区",
+      "source_url": "https://1kuji.com/shops/28254"
+    },
+    {
+      "shop_id": "87654",
+      "name": "セブン‐イレブン 京都二条駅南店",
+      "address": "京都府京都市中京区壬生朱雀町２７−４",
+      "prefecture_code": "26",
+      "city": "京都市中京区",
+      "source_url": "https://1kuji.com/shops/87654"
+    },
+    {
+      "shop_id": "115755",
+      "name": "セブン‐イレブン 京都壬生辻町店",
+      "address": "京都府京都市中京区壬生辻町５０",
+      "prefecture_code": "26",
+      "city": "京都市中京区",
+      "source_url": "https://1kuji.com/shops/115755"
+    },
+    {
+      "shop_id": "70021",
+      "name": "セブン‐イレブン 京都佐井通丸太町店",
+      "address": "京都府京都市中京区西ノ京中御門西町４８",
+      "prefecture_code": "26",
+      "city": "京都市中京区",
+      "source_url": "https://1kuji.com/shops/70021"
+    },
+    {
+      "shop_id": "56363",
+      "name": "セブン‐イレブン 京都大宮後院通店",
+      "address": "京都府京都市中京区四条通大宮西入錦大宮町１１６",
+      "prefecture_code": "26",
+      "city": "京都市中京区",
+      "source_url": "https://1kuji.com/shops/56363"
+    },
+    {
+      "shop_id": "84653",
+      "name": "セブン‐イレブン ハートインＪＲ二条駅東口店",
+      "address": "京都府京都市中京区西ノ京東栂尾町３",
+      "prefecture_code": "26",
+      "city": "京都市中京区",
+      "source_url": "https://1kuji.com/shops/84653"
+    },
+    {
+      "shop_id": "68703",
+      "name": "セブン‐イレブン 京都壬生川仏光寺店",
+      "address": "京都府京都市中京区壬生賀陽御所町２９−４",
+      "prefecture_code": "26",
+      "city": "京都市中京区",
+      "source_url": "https://1kuji.com/shops/68703"
+    },
+    {
+      "shop_id": "75690",
+      "name": "セブン‐イレブン 京都御池御前店",
+      "address": "京都府京都市中京区西ノ京西月光町６−１",
+      "prefecture_code": "26",
+      "city": "京都市中京区",
+      "source_url": "https://1kuji.com/shops/75690"
+    },
+    {
+      "shop_id": "28133",
+      "name": "セブン‐イレブン 京都東山安井店",
+      "address": "京都府京都市東山区東大路松原上ル３丁目毘沙門町４３−２",
+      "prefecture_code": "26",
+      "city": "京都市東山区",
+      "source_url": "https://1kuji.com/shops/28133"
+    },
+    {
+      "shop_id": "116530",
+      "name": "セブン‐イレブン 東大路清水道店",
+      "address": "京都府京都市東山区辰巳町１１２番",
+      "prefecture_code": "26",
+      "city": "京都市東山区",
+      "source_url": "https://1kuji.com/shops/116530"
+    },
+    {
+      "shop_id": "115689",
+      "name": "セブン‐イレブン　東山泉涌寺店",
+      "address": "京都府京都市東山区泉涌寺門前町２６−１",
+      "prefecture_code": "26",
+      "city": "京都市東山区",
+      "source_url": "https://1kuji.com/shops/115689"
+    },
+    {
+      "shop_id": "89969",
+      "name": "セブン‐イレブン 京阪鳥羽街道駅前店",
+      "address": "京都府京都市東山区本町２０丁目４３５番",
+      "prefecture_code": "26",
+      "city": "京都市東山区",
+      "source_url": "https://1kuji.com/shops/89969"
+    },
+    {
+      "shop_id": "83371",
+      "name": "セブン‐イレブン 京都東山団栗橋前店",
+      "address": "京都府京都市東山区宮川筋１−２３６",
+      "prefecture_code": "26",
+      "city": "京都市東山区",
+      "source_url": "https://1kuji.com/shops/83371"
+    },
+    {
+      "shop_id": "78802",
+      "name": "セブン‐イレブン 京都上鳥羽鴨田店",
+      "address": "京都府京都市南区上鳥羽鴨田町２７−２",
+      "prefecture_code": "26",
+      "city": "京都市南区",
+      "source_url": "https://1kuji.com/shops/78802"
+    },
+    {
+      "shop_id": "32999",
+      "name": "セブン‐イレブン 新千本祥鳥橋店",
+      "address": "京都府京都市南区上鳥羽北中ノ坪町２０",
+      "prefecture_code": "26",
+      "city": "京都市南区",
+      "source_url": "https://1kuji.com/shops/32999"
+    },
+    {
+      "shop_id": "60320",
+      "name": "セブン‐イレブン ＪＲ西大路駅前店",
+      "address": "京都府京都市南区唐橋西平垣町２３",
+      "prefecture_code": "26",
+      "city": "京都市南区",
+      "source_url": "https://1kuji.com/shops/60320"
+    },
+    {
+      "shop_id": "32570",
+      "name": "セブン‐イレブン 京都大石橋店",
+      "address": "京都府京都市南区東九条南烏丸町３２ー２",
+      "prefecture_code": "26",
+      "city": "京都市南区",
+      "source_url": "https://1kuji.com/shops/32570"
+    },
+    {
+      "shop_id": "78803",
+      "name": "セブン‐イレブン 京都吉祥院池田町店",
+      "address": "京都府京都市南区吉祥院池田町２４",
+      "prefecture_code": "26",
+      "city": "京都市南区",
+      "source_url": "https://1kuji.com/shops/78803"
+    },
+    {
+      "shop_id": "25639",
+      "name": "セブン‐イレブン 京都油小路九条店",
+      "address": "京都府京都市南区西九条東島町２９−１",
+      "prefecture_code": "26",
+      "city": "京都市南区",
+      "source_url": "https://1kuji.com/shops/25639"
+    },
+    {
+      "shop_id": "29203",
+      "name": "セブン‐イレブン 唐橋芦辺町店",
+      "address": "京都府京都市南区唐橋芦辺町１６−２",
+      "prefecture_code": "26",
+      "city": "京都市南区",
+      "source_url": "https://1kuji.com/shops/29203"
+    },
+    {
+      "shop_id": "26039",
+      "name": "セブン‐イレブン 京都上鳥羽卯ノ花店",
+      "address": "京都府京都市南区上鳥羽卯ノ花町１０３",
+      "prefecture_code": "26",
+      "city": "京都市南区",
+      "source_url": "https://1kuji.com/shops/26039"
+    },
+    {
+      "shop_id": "26725",
+      "name": "セブン‐イレブン 京都上鳥羽南鉾立町店",
+      "address": "京都府京都市南区上鳥羽南鉾立町５３",
+      "prefecture_code": "26",
+      "city": "京都市南区",
+      "source_url": "https://1kuji.com/shops/26725"
+    },
+    {
+      "shop_id": "32568",
+      "name": "セブン‐イレブン 京都西九条菅田町店",
+      "address": "京都府京都市南区西九条菅田町１−１",
+      "prefecture_code": "26",
+      "city": "京都市南区",
+      "source_url": "https://1kuji.com/shops/32568"
+    },
+    {
+      "shop_id": "87653",
+      "name": "セブン‐イレブン 京都八条通東店",
+      "address": "京都府京都市南区東九条西岩本町１６番",
+      "prefecture_code": "26",
+      "city": "京都市南区",
+      "source_url": "https://1kuji.com/shops/87653"
+    },
+    {
+      "shop_id": "78399",
+      "name": "セブン‐イレブン 京都唐橋川久保店",
+      "address": "京都府京都市南区唐橋川久保町３８−２",
+      "prefecture_code": "26",
+      "city": "京都市南区",
+      "source_url": "https://1kuji.com/shops/78399"
+    },
+    {
+      "shop_id": "79885",
+      "name": "セブン‐イレブン ７ＦＳ京阪バス京都駅八条口店",
+      "address": "京都府京都市南区東九条西山王町３１",
+      "prefecture_code": "26",
+      "city": "京都市南区",
+      "source_url": "https://1kuji.com/shops/79885"
+    },
+    {
+      "shop_id": "111324",
+      "name": "セブン‐イレブン ＤＲ京都テラス八条東ロイネット店",
+      "address": "京都府京都市南区東九条東山王町１４−１",
+      "prefecture_code": "26",
+      "city": "京都市南区",
+      "source_url": "https://1kuji.com/shops/111324"
+    },
+    {
+      "shop_id": "109335",
+      "name": "セブン‐イレブン ハートインヴィアイン京都八条口店",
+      "address": "京都府京都市南区東九条上殿田町４４−１",
+      "prefecture_code": "26",
+      "city": "京都市南区",
+      "source_url": "https://1kuji.com/shops/109335"
+    },
+    {
+      "shop_id": "24641",
+      "name": "セブン‐イレブン 京都上久世店",
+      "address": "京都府京都市南区久世上久世町４４８",
+      "prefecture_code": "26",
+      "city": "京都市南区",
+      "source_url": "https://1kuji.com/shops/24641"
+    },
+    {
+      "shop_id": "95105",
+      "name": "セブン‐イレブン 京都久世店",
+      "address": "京都府京都市南区久世殿城町４３８番",
+      "prefecture_code": "26",
+      "city": "京都市南区",
+      "source_url": "https://1kuji.com/shops/95105"
+    },
+    {
+      "shop_id": "24207",
+      "name": "セブン‐イレブン 京都中久世４丁目店",
+      "address": "京都府京都市南区久世中久世町４丁目１４−１",
+      "prefecture_code": "26",
+      "city": "京都市南区",
+      "source_url": "https://1kuji.com/shops/24207"
     }
   ]
 }
