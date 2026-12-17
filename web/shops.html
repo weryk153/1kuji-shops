@@ -37,6 +37,16 @@
         <p class="stale-warning" id="stale-warning" hidden>店舖資料停在上面的時間（官方已不開放自動抓取），售完狀態可能不準，也沒有之後的新品。最新請看<a href="https://1kuji.com/shop_lists" target="_blank" rel="noopener">官方店舖查詢</a></p>
       </header>
 
+      <details id="official-stock" style="margin: 1rem 0; padding: 1rem; border: 1px solid #d8d4cf; border-radius: 12px">
+        <summary><strong>日本官方店庫存</strong></summary>
+        <p>只列萬代官方店公開庫存，不含一般超商、書店。未列品項不等於售完。</p>
+        <label>選分店 <select disabled><option>載入分店後即可選擇</option></select></label>
+        <label>輸入日文品名或商品編號 <input type="search" disabled></label>
+        <p role="status"></p>
+        <a data-stock-source href="https://bandainamco-am.co.jp/chara_shop/ichibankuji-official-shop/NEWS/all/stock/" target="_blank" rel="noopener">查看萬代官方庫存頁</a>
+        <ul style="max-height: 20rem; overflow: auto;"></ul>
+      </details>
+
       <section aria-labelledby="lottery-label">
         <div class="step-head"><span class="step-no">1</span><div><h2 id="lottery-label">選擇一番賞</h2><p class="sec-en">PICK A KUJI</p></div></div>
         <div class="picker-tools">
@@ -95,6 +105,7 @@
   </div>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" integrity="sha384-NElt3Op+9NBMCYaef5HxeJmU4Xeard/Lku8ek6hoPTvYkQPh3zLIrJP7KiRocsxO" crossorigin="anonymous"></script>
   <script type="module" src="app.js"></script>
+  <script type="module" src="official-stock.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0cc2e31d71f940ca8a9e6e9164d87bcc"}'></script>
 </body>
 </html>
