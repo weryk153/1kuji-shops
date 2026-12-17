@@ -1,0 +1,164 @@
+{
+  "lottery_id": "gkmas07",
+  "name_ja": "一番くじ 学園アイドルマスター Part7",
+  "product_id": 10800,
+  "source_url": "https://1kuji.com/shop_lists?product_id=gkmas07",
+  "scope": "partial",
+  "kind": "authorized_convenience_store_listings",
+  "observed_on_jst": "2026-12-18",
+  "release_date": "2026-12-12",
+  "coverage": {
+    "nationwide_complete": false,
+    "prefectures_complete": 0,
+    "prefectures_total": 47,
+    "municipalities": [
+      {
+        "prefecture_code": "23",
+        "city_code": "23105",
+        "city": "名古屋市中村区",
+        "source_total_all_retailers": 12,
+        "convenience_store_rows": 7,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "23",
+        "city_code": "23106",
+        "city": "名古屋市中区",
+        "source_total_all_retailers": 9,
+        "convenience_store_rows": 5,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "23",
+        "city_code": "23101",
+        "city": "名古屋市千種区",
+        "source_total_all_retailers": 2,
+        "convenience_store_rows": 0,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "23",
+        "city_code": "23102",
+        "city": "名古屋市東区",
+        "source_total_all_retailers": 4,
+        "convenience_store_rows": 2,
+        "observed_on_jst": "2026-12-18"
+      }
+    ]
+  },
+  "availability_note_zh": "販售門市名單，非即時庫存；未查區域不代表沒有販售。",
+  "shops": [
+    {
+      "shop_id": "46160",
+      "name": "ミニストップ 名古屋駅西店",
+      "address": "愛知県名古屋市中村区椿町16番16号名古屋大和ビル1F",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/46160"
+    },
+    {
+      "shop_id": "11883",
+      "name": "ローソン 本陣駅前店",
+      "address": "愛知県名古屋市中村区本陣通３‐３９",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/11883"
+    },
+    {
+      "shop_id": "16302",
+      "name": "ローソン 笹島南店",
+      "address": "愛知県名古屋市中村区名駅南１‐２３‐２５",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/16302"
+    },
+    {
+      "shop_id": "42741",
+      "name": "ローソン 名駅南二丁目店",
+      "address": "愛知県名古屋市中村区名駅南２‐１０‐２２",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/42741"
+    },
+    {
+      "shop_id": "86509",
+      "name": "ローソン 中村本陣通五丁目店",
+      "address": "愛知県名古屋市中村区本陣通５‐７３",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/86509"
+    },
+    {
+      "shop_id": "99083",
+      "name": "ローソン 中村則武一丁目店",
+      "address": "愛知県名古屋市中村区則武１‐６‐３",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/99083"
+    },
+    {
+      "shop_id": "102568",
+      "name": "ローソン ささしまライブ駅前店",
+      "address": "愛知県名古屋市中村区平池町４‐６０‐５",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/102568"
+    },
+    {
+      "shop_id": "16280",
+      "name": "ローソン 久屋大通店",
+      "address": "愛知県名古屋市中区栄４‐１５‐２３",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/16280"
+    },
+    {
+      "shop_id": "68243",
+      "name": "ローソン 新栄町三丁目店",
+      "address": "愛知県名古屋市中区新栄町３‐１‐１１",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/68243"
+    },
+    {
+      "shop_id": "93256",
+      "name": "ローソン 錦袋町通店",
+      "address": "愛知県名古屋市中区錦３‐１２‐１",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/93256"
+    },
+    {
+      "shop_id": "97923",
+      "name": "ローソン 中区錦一丁目店",
+      "address": "愛知県名古屋市中区錦１‐８‐２７",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/97923"
+    },
+    {
+      "shop_id": "108430",
+      "name": "ローソン 中区丸の内三丁目店",
+      "address": "愛知県名古屋市中区丸の内３‐２１‐２５",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/108430"
+    },
+    {
+      "shop_id": "34555",
+      "name": "ミニストップ 車道店",
+      "address": "愛知県名古屋市東区筒井3-26",
+      "prefecture_code": "23",
+      "city": "名古屋市東区",
+      "source_url": "https://1kuji.com/shops/34555"
+    },
+    {
+      "shop_id": "101087",
+      "name": "ローソン 東区徳川二丁目店",
+      "address": "愛知県名古屋市東区徳川２‐６‐８",
+      "prefecture_code": "23",
+      "city": "名古屋市東区",
+      "source_url": "https://1kuji.com/shops/101087"
+    }
+  ]
+}
