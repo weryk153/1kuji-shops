@@ -129,10 +129,14 @@
       "name_ja": "一番くじ 五等分の花嫁＊ 〜beachside memories〜",
       "release_date": "2026-12-16",
       "status": "partial",
-      "read_total": 5,
+      "read_total": 16,
       "observed_on_jst": "2026-12-18",
       "prefecture_codes_complete": [
-        "13"
+        "01",
+        "13",
+        "23",
+        "27",
+        "40"
       ],
       "source_url": "https://1kuji.com/shop_lists?product_id=5Hanayome22",
       "counts_observed_on_jst": "2026-12-18",
@@ -143,10 +147,14 @@
       "name_ja": "一番くじ TVアニメ「らんま1/2」 ～中華コレクション～",
       "release_date": "2026-12-18",
       "status": "partial",
-      "read_total": 5,
+      "read_total": 16,
       "observed_on_jst": "2026-12-18",
       "prefecture_codes_complete": [
-        "13"
+        "01",
+        "13",
+        "23",
+        "27",
+        "40"
       ],
       "source_url": "https://1kuji.com/shop_lists?product_id=ranma3",
       "counts_observed_on_jst": "2026-12-18",
@@ -188,10 +196,14 @@
       "name_ja": "一番くじ 鬼滅の刃 ～兄妹の鬼～",
       "release_date": "2026-12-21",
       "status": "partial",
-      "read_total": 5,
+      "read_total": 16,
       "observed_on_jst": "2026-12-18",
       "prefecture_codes_complete": [
-        "13"
+        "01",
+        "13",
+        "23",
+        "27",
+        "40"
       ],
       "source_url": "https://1kuji.com/shop_lists?product_id=kimetsu31",
       "counts_observed_on_jst": "2026-12-18",
