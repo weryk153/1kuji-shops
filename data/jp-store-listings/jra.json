@@ -3300,12 +3300,13 @@
       {
         "prefecture_code": "11",
         "city_code": "11239",
-        "expected_total": 3,
+        "expected_total": 4,
         "read_total": 0,
-        "missing_rows": 3,
+        "missing_rows": 4,
         "status": "counts_only",
         "observed_on_jst": null,
-        "counts_observed_on_jst": "2026-12-18"
+        "counts_observed_on_jst": "2026-12-18",
+        "city": "坂戸市"
       },
       {
         "prefecture_code": "11",
@@ -12888,9 +12889,9 @@
         "prefecture_name": "埼玉県",
         "status": "counts_only",
         "listed_municipalities": 63,
-        "expected_total": 389,
+        "expected_total": 390,
         "read_total": 0,
-        "missing_rows": 389,
+        "missing_rows": 390,
         "counts_observed_on_jst": "2026-12-18",
         "observed_on_jst": null
       },
@@ -13291,7 +13292,7 @@
         "observed_on_jst": "2026-12-18"
       }
     ],
-    "expected_nationwide_total": 6815,
+    "expected_nationwide_total": 6816,
     "expected_nationwide_municipalities": 1166,
     "read_total": 6018,
     "city_inventory_note": "Official selector codes padded to at least five digits. Counts only means the selector was read but individual stores remain unchecked. Omitted municipalities are not confirmed zeros."
