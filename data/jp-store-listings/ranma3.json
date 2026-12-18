@@ -16,6 +16,7 @@
       "01",
       "02",
       "04",
+      "05",
       "06",
       "07",
       "08",
@@ -35,9 +36,11 @@
       "23",
       "24",
       "25",
+      "26",
       "27",
       "28",
       "30",
+      "31",
       "32",
       "33",
       "34",
@@ -50,9 +53,10 @@
       "42",
       "43",
       "44",
-      "45"
+      "45",
+      "47"
     ],
-    "read_total": 60,
+    "read_total": 65,
     "prefectures": [
       {
         "prefecture_code": "01",
@@ -96,13 +100,13 @@
       },
       {
         "prefecture_code": "05",
-        "status": "not_checked",
-        "listed_municipalities": null,
-        "expected_total": null,
-        "read_total": 0,
-        "missing_rows": null,
-        "observed_on_jst": null,
-        "counts_observed_on_jst": null
+        "status": "complete",
+        "listed_municipalities": 1,
+        "expected_total": 1,
+        "read_total": 1,
+        "missing_rows": 0,
+        "observed_on_jst": "2026-12-18",
+        "counts_observed_on_jst": "2026-12-18"
       },
       {
         "prefecture_code": "06",
@@ -306,13 +310,13 @@
       },
       {
         "prefecture_code": "26",
-        "status": "not_checked",
-        "listed_municipalities": null,
-        "expected_total": null,
-        "read_total": 0,
-        "missing_rows": null,
-        "observed_on_jst": null,
-        "counts_observed_on_jst": null
+        "status": "complete",
+        "listed_municipalities": 2,
+        "expected_total": 2,
+        "read_total": 2,
+        "missing_rows": 0,
+        "observed_on_jst": "2026-12-18",
+        "counts_observed_on_jst": "2026-12-18"
       },
       {
         "prefecture_code": "27",
@@ -356,13 +360,13 @@
       },
       {
         "prefecture_code": "31",
-        "status": "not_checked",
-        "listed_municipalities": null,
-        "expected_total": null,
-        "read_total": 0,
-        "missing_rows": null,
-        "observed_on_jst": null,
-        "counts_observed_on_jst": null
+        "status": "complete",
+        "listed_municipalities": 1,
+        "expected_total": 1,
+        "read_total": 1,
+        "missing_rows": 0,
+        "observed_on_jst": "2026-12-18",
+        "counts_observed_on_jst": "2026-12-18"
       },
       {
         "prefecture_code": "32",
@@ -516,13 +520,13 @@
       },
       {
         "prefecture_code": "47",
-        "status": "not_checked",
-        "listed_municipalities": null,
-        "expected_total": null,
-        "read_total": 0,
-        "missing_rows": null,
-        "observed_on_jst": null,
-        "counts_observed_on_jst": null
+        "status": "complete",
+        "listed_municipalities": 1,
+        "expected_total": 1,
+        "read_total": 1,
+        "missing_rows": 0,
+        "observed_on_jst": "2026-12-18",
+        "counts_observed_on_jst": "2026-12-18"
       }
     ],
     "municipalities": [
@@ -1157,6 +1161,61 @@
         "prefecture_code": "45",
         "city_code": "45201",
         "city": "宮崎市",
+        "status": "complete",
+        "expected_total": 1,
+        "read_total": 1,
+        "missing_rows": 0,
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "26",
+        "city_code": "26107",
+        "city": "京都市南区",
+        "status": "complete",
+        "expected_total": 1,
+        "read_total": 1,
+        "missing_rows": 0,
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "26",
+        "city_code": "26322",
+        "city": "久御山町",
+        "status": "complete",
+        "expected_total": 1,
+        "read_total": 1,
+        "missing_rows": 0,
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "31",
+        "city_code": "31201",
+        "city": "鳥取市",
+        "status": "complete",
+        "expected_total": 1,
+        "read_total": 1,
+        "missing_rows": 0,
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "47",
+        "city_code": "47201",
+        "city": "那覇市",
+        "status": "complete",
+        "expected_total": 1,
+        "read_total": 1,
+        "missing_rows": 0,
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "05",
+        "city_code": "05201",
+        "city": "秋田市",
         "status": "complete",
         "expected_total": 1,
         "read_total": 1,
@@ -2076,6 +2135,83 @@
       "lat": 31.89459,
       "lon": 131.41962,
       "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=31.89459,131.41962"
+    },
+    {
+      "shop_id": "83110",
+      "name": "一番くじ公式ショップ 京都イオンモールKYOTO店",
+      "address": "京都府京都市 南区西九条鳥居口町1番地 イオンモールKYOTO",
+      "city_code": "26107",
+      "city": "京都市南区",
+      "prefecture_code": "26",
+      "source_url": "https://1kuji.com/shops/83110",
+      "retailer_type": "official_shop",
+      "observed_on_jst": "2026-12-18",
+      "availability": "unknown",
+      "lat": 34.98285,
+      "lon": 135.755828,
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=34.98285,135.755828",
+      "source_status_text": "発売予定日12月中旬"
+    },
+    {
+      "shop_id": "1009518",
+      "name": "一番くじ公式ショップ サテライト 京都イオンモール久御山店",
+      "address": "京都府久世郡久御山町森南大内156-1 イオンモール久御山 2F",
+      "city_code": "26322",
+      "city": "久御山町",
+      "prefecture_code": "26",
+      "source_url": "https://1kuji.com/shops/1009518",
+      "retailer_type": "official_shop",
+      "observed_on_jst": "2026-12-18",
+      "availability": "unknown",
+      "lat": 34.893364,
+      "lon": 135.746218,
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=34.893364,135.746218"
+    },
+    {
+      "shop_id": "43035",
+      "name": "一番くじ公式ショップ 那覇メインプレイス店",
+      "address": "沖縄県那覇市おもろまち4-4-9 サンエー那覇メインプレイス2F",
+      "city_code": "47201",
+      "city": "那覇市",
+      "prefecture_code": "47",
+      "source_url": "https://1kuji.com/shops/43035",
+      "retailer_type": "official_shop",
+      "observed_on_jst": "2026-12-18",
+      "availability": "unknown",
+      "lat": 26.22572,
+      "lon": 127.695171,
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=26.22572,127.695171",
+      "source_status_text": "発売予定日12月中旬"
+    },
+    {
+      "shop_id": "1005962",
+      "name": "一番くじ公式ショップ 秋田OPA店",
+      "address": "秋田県秋田市千秋久保田町4-2 秋田OPA 5F",
+      "city_code": "05201",
+      "city": "秋田市",
+      "prefecture_code": "05",
+      "source_url": "https://1kuji.com/shops/1005962",
+      "retailer_type": "official_shop",
+      "observed_on_jst": "2026-12-18",
+      "availability": "unknown",
+      "lat": 39.717802,
+      "lon": 140.128247,
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=39.717802,140.128247"
+    },
+    {
+      "shop_id": "1008829",
+      "name": "一番くじ公式ショップ 鳥取イオンモール鳥取北店",
+      "address": "鳥取県鳥取市晩稲３４８ イオンモール鳥取北 2階",
+      "city_code": "31201",
+      "city": "鳥取市",
+      "prefecture_code": "31",
+      "source_url": "https://1kuji.com/shops/1008829",
+      "retailer_type": "official_shop",
+      "observed_on_jst": "2026-12-18",
+      "availability": "unknown",
+      "lat": 35.523736,
+      "lon": 134.201038,
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=35.523736,134.201038"
     }
   ]
 }
