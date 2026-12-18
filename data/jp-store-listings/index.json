@@ -313,7 +313,7 @@
       "name_ja": "一番くじ サラブレッド 第1R",
       "release_date": "2026-12-18",
       "status": "partial",
-      "read_total": 6408,
+      "read_total": 6816,
       "observed_on_jst": "2026-12-18",
       "prefecture_codes_complete": [
         "01",
@@ -329,6 +329,7 @@
         "11",
         "12",
         "13",
+        "14",
         "15",
         "16",
         "17",
@@ -362,7 +363,8 @@
         "45",
         "46",
         "47"
-      ]
+      ],
+      "nationwide_complete": true
     },
     {
       "id": "disney_toy9",
