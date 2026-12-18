@@ -156,10 +156,12 @@
       "id": "pk30th_2-2",
       "name_ja": "一番くじ Pokémon 30th ANNIVERSARY vol.2（再販売）",
       "release_date": "2026-12-25",
-      "status": "not_checked_in_supplement",
-      "read_total": null,
-      "observed_on_jst": null,
-      "prefecture_codes_complete": []
+      "status": "partial",
+      "read_total": 46,
+      "observed_on_jst": "2026-12-18",
+      "prefecture_codes_complete": [
+        "47"
+      ]
     },
     {
       "id": "bluearchive4",
