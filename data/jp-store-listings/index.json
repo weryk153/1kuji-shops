@@ -490,7 +490,7 @@
       "name_ja": "一番くじ 新テニスの王子様 -オレは上に行くよ-",
       "release_date": "2026-12-24",
       "status": "partial",
-      "read_total": 2035,
+      "read_total": 2063,
       "observed_on_jst": "2026-12-19",
       "prefecture_codes_complete": [
         "01",
@@ -509,6 +509,7 @@
         "32",
         "39",
         "40",
+        "42",
         "46",
         "47"
       ],
