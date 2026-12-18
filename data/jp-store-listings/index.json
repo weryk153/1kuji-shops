@@ -75,14 +75,15 @@
       "name_ja": "一番くじ 学園アイドルマスター Part7",
       "release_date": "2026-12-12",
       "status": "partial",
-      "read_total": 1044,
+      "read_total": 1198,
       "observed_on_jst": "2026-12-19",
       "prefecture_codes_complete": [
         "13",
         "23",
         "26",
         "27",
-        "31"
+        "31",
+        "40"
       ],
       "source_url": "https://1kuji.com/shop_lists?product_id=gkmas07",
       "counts_observed_on_jst": "2026-12-18",
