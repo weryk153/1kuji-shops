@@ -87,9 +87,13 @@
       "name_ja": "一番くじ 金色のガッシュ！！",
       "release_date": "2026-12-12",
       "status": "partial",
-      "read_total": 10,
+      "read_total": 46,
       "observed_on_jst": "2026-12-18",
-      "prefecture_codes_complete": [],
+      "prefecture_codes_complete": [
+        "03",
+        "39",
+        "46"
+      ],
       "source_url": "https://1kuji.com/shop_lists?product_id=konjiki-no-gash",
       "counts_observed_on_jst": "2026-12-18",
       "product_id": 10806
