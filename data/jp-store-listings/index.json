@@ -8,100 +8,149 @@
       "id": "choigosim",
       "name_ja": "一番くじ チェゴシム",
       "release_date": "2026-12-05",
-      "status": "not_checked_in_supplement",
-      "read_total": null,
+      "status": "counts_only",
+      "read_total": 0,
       "observed_on_jst": null,
-      "prefecture_codes_complete": []
+      "prefecture_codes_complete": [],
+      "source_url": "https://1kuji.com/shop_lists?product_id=choigosim",
+      "counts_observed_on_jst": "2026-12-18",
+      "product_id": 10749
     },
     {
       "id": "kusuriya2",
       "name_ja": "一番くじ 『劇場版 薬屋のひとりごと 亡妃の秘宝』",
       "release_date": "2026-12-05",
-      "status": "not_checked_in_supplement",
-      "read_total": null,
+      "status": "counts_only",
+      "read_total": 0,
       "observed_on_jst": null,
-      "prefecture_codes_complete": []
+      "prefecture_codes_complete": [],
+      "source_url": "https://1kuji.com/shop_lists?product_id=kusuriya2",
+      "counts_observed_on_jst": "2026-12-18",
+      "product_id": 10779
     },
     {
       "id": "eva20",
       "name_ja": "一番くじ ヱヴァンゲリヲン新劇場版：破",
       "release_date": "2026-12-05",
-      "status": "not_checked_in_supplement",
-      "read_total": null,
+      "status": "counts_only",
+      "read_total": 0,
       "observed_on_jst": null,
-      "prefecture_codes_complete": []
+      "prefecture_codes_complete": [],
+      "source_url": "https://1kuji.com/shop_lists?product_id=eva20",
+      "counts_observed_on_jst": "2026-12-18",
+      "product_id": 10790
     },
     {
       "id": "zelda5",
       "name_ja": "一番くじ ゼルダの伝説 ハイラルコレクション",
       "release_date": "2026-12-05",
-      "status": "not_checked_in_supplement",
-      "read_total": null,
+      "status": "counts_only",
+      "read_total": 0,
       "observed_on_jst": null,
-      "prefecture_codes_complete": []
+      "prefecture_codes_complete": [],
+      "source_url": "https://1kuji.com/shop_lists?product_id=zelda5",
+      "counts_observed_on_jst": "2026-12-18",
+      "product_id": 10841
     },
     {
       "id": "aikatsu8",
       "name_ja": "一番くじちょこっと アイカツ！アンコール～めざせ☆最高のステージ！～",
       "release_date": "2026-12-10",
-      "status": "not_checked_in_supplement",
-      "read_total": null,
-      "observed_on_jst": null,
-      "prefecture_codes_complete": []
+      "status": "partial",
+      "read_total": 16,
+      "observed_on_jst": "2026-12-18",
+      "prefecture_codes_complete": [
+        "01",
+        "13",
+        "23",
+        "27",
+        "40"
+      ],
+      "source_url": "https://1kuji.com/shop_lists?product_id=aikatsu8",
+      "counts_observed_on_jst": "2026-12-18",
+      "product_id": 10815
     },
     {
       "id": "gkmas07",
       "name_ja": "一番くじ 学園アイドルマスター Part7",
       "release_date": "2026-12-12",
-      "status": "not_checked_in_supplement",
-      "read_total": null,
+      "status": "counts_only",
+      "read_total": 0,
       "observed_on_jst": null,
-      "prefecture_codes_complete": []
+      "prefecture_codes_complete": [],
+      "source_url": "https://1kuji.com/shop_lists?product_id=gkmas07",
+      "counts_observed_on_jst": "2026-12-18",
+      "product_id": 10800
     },
     {
       "id": "konjiki-no-gash",
       "name_ja": "一番くじ 金色のガッシュ！！",
       "release_date": "2026-12-12",
-      "status": "not_checked_in_supplement",
-      "read_total": null,
+      "status": "counts_only",
+      "read_total": 0,
       "observed_on_jst": null,
-      "prefecture_codes_complete": []
+      "prefecture_codes_complete": [],
+      "source_url": "https://1kuji.com/shop_lists?product_id=konjiki-no-gash",
+      "counts_observed_on_jst": "2026-12-18",
+      "product_id": 10806
     },
     {
       "id": "pk30th_1-2",
       "name_ja": "一番くじ Pokémon 30th ANNIVERSARY vol.1（再販売）",
       "release_date": "2026-12-14",
-      "status": "not_checked_in_supplement",
-      "read_total": null,
+      "status": "counts_only",
+      "read_total": 0,
       "observed_on_jst": null,
-      "prefecture_codes_complete": []
+      "prefecture_codes_complete": [],
+      "source_url": "https://1kuji.com/shop_lists?product_id=pk30th_1-2",
+      "counts_observed_on_jst": "2026-12-18",
+      "product_id": 10813
     },
     {
       "id": "seitokainoana",
       "name_ja": "一番くじ 生徒会にも穴はある!",
       "release_date": "2026-12-14",
-      "status": "not_checked_in_supplement",
-      "read_total": null,
-      "observed_on_jst": null,
-      "prefecture_codes_complete": []
+      "status": "partial",
+      "read_total": 16,
+      "observed_on_jst": "2026-12-18",
+      "prefecture_codes_complete": [
+        "01",
+        "13",
+        "23",
+        "27",
+        "40"
+      ],
+      "source_url": "https://1kuji.com/shop_lists?product_id=seitokainoana",
+      "counts_observed_on_jst": "2026-12-18",
+      "product_id": 10819
     },
     {
       "id": "5Hanayome22",
       "name_ja": "一番くじ 五等分の花嫁＊ 〜beachside memories〜",
       "release_date": "2026-12-16",
-      "status": "not_checked_in_supplement",
-      "read_total": null,
-      "observed_on_jst": null,
-      "prefecture_codes_complete": []
+      "status": "partial",
+      "read_total": 5,
+      "observed_on_jst": "2026-12-18",
+      "prefecture_codes_complete": [
+        "13"
+      ],
+      "source_url": "https://1kuji.com/shop_lists?product_id=5Hanayome22",
+      "counts_observed_on_jst": "2026-12-18",
+      "product_id": 10734
     },
     {
       "id": "ranma3",
       "name_ja": "一番くじ TVアニメ「らんま1/2」 ～中華コレクション～",
       "release_date": "2026-12-18",
-      "status": "not_checked_in_supplement",
-      "read_total": null,
-      "observed_on_jst": null,
-      "prefecture_codes_complete": []
+      "status": "partial",
+      "read_total": 5,
+      "observed_on_jst": "2026-12-18",
+      "prefecture_codes_complete": [
+        "13"
+      ],
+      "source_url": "https://1kuji.com/shop_lists?product_id=ranma3",
+      "counts_observed_on_jst": "2026-12-18",
+      "product_id": 10780
     },
     {
       "id": "jra",
@@ -138,19 +187,27 @@
       "id": "kimetsu31",
       "name_ja": "一番くじ 鬼滅の刃 ～兄妹の鬼～",
       "release_date": "2026-12-21",
-      "status": "not_checked_in_supplement",
-      "read_total": null,
-      "observed_on_jst": null,
-      "prefecture_codes_complete": []
+      "status": "partial",
+      "read_total": 5,
+      "observed_on_jst": "2026-12-18",
+      "prefecture_codes_complete": [
+        "13"
+      ],
+      "source_url": "https://1kuji.com/shop_lists?product_id=kimetsu31",
+      "counts_observed_on_jst": "2026-12-18",
+      "product_id": 10802
     },
     {
       "id": "tenipuri4",
       "name_ja": "一番くじ 新テニスの王子様 -オレは上に行くよ-",
       "release_date": "2026-12-24",
-      "status": "not_checked_in_supplement",
-      "read_total": null,
+      "status": "counts_only",
+      "read_total": 0,
       "observed_on_jst": null,
-      "prefecture_codes_complete": []
+      "prefecture_codes_complete": [],
+      "source_url": "https://1kuji.com/shop_lists?product_id=tenipuri4",
+      "counts_observed_on_jst": "2026-12-18",
+      "product_id": 10798
     },
     {
       "id": "pk30th_2-2",
@@ -167,10 +224,13 @@
       "id": "bluearchive4",
       "name_ja": "一番くじ ブルーアーカイブ vol.4",
       "release_date": "2026-12-26",
-      "status": "not_checked_in_supplement",
-      "read_total": null,
+      "status": "counts_only",
+      "read_total": 0,
       "observed_on_jst": null,
-      "prefecture_codes_complete": []
+      "prefecture_codes_complete": [],
+      "source_url": "https://1kuji.com/shop_lists?product_id=bluearchive4",
+      "counts_observed_on_jst": "2026-12-18",
+      "product_id": 10781
     },
     {
       "id": "harrypotter6",
