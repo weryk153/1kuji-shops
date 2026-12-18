@@ -499,7 +499,7 @@
       "name_ja": "一番くじ 〈トイ・ストーリー〉Toys' Glorious Memories",
       "release_date": "2026-12-19",
       "status": "partial",
-      "read_total": 18693,
+      "read_total": 18883,
       "observed_on_jst": "2026-12-19",
       "prefecture_codes_complete": [
         "01",
@@ -547,8 +547,10 @@
         "43",
         "44",
         "45",
+        "46",
         "47"
-      ]
+      ],
+      "nationwide_complete": true
     },
     {
       "id": "mrsgreenapple4",
