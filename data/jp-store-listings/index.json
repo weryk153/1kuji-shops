@@ -1,0 +1,185 @@
+{
+  "window_start": "2026-12-04",
+  "window_end": "2027-01-01",
+  "scope": "partial",
+  "source_url": "https://1kuji.com/shop_lists",
+  "items": [
+    {
+      "id": "choigosim",
+      "name_ja": "一番くじ チェゴシム",
+      "release_date": "2026-12-05",
+      "status": "not_checked_in_supplement",
+      "read_total": null,
+      "observed_on_jst": null,
+      "prefecture_codes_complete": []
+    },
+    {
+      "id": "kusuriya2",
+      "name_ja": "一番くじ 『劇場版 薬屋のひとりごと 亡妃の秘宝』",
+      "release_date": "2026-12-05",
+      "status": "not_checked_in_supplement",
+      "read_total": null,
+      "observed_on_jst": null,
+      "prefecture_codes_complete": []
+    },
+    {
+      "id": "eva20",
+      "name_ja": "一番くじ ヱヴァンゲリヲン新劇場版：破",
+      "release_date": "2026-12-05",
+      "status": "not_checked_in_supplement",
+      "read_total": null,
+      "observed_on_jst": null,
+      "prefecture_codes_complete": []
+    },
+    {
+      "id": "zelda5",
+      "name_ja": "一番くじ ゼルダの伝説 ハイラルコレクション",
+      "release_date": "2026-12-05",
+      "status": "not_checked_in_supplement",
+      "read_total": null,
+      "observed_on_jst": null,
+      "prefecture_codes_complete": []
+    },
+    {
+      "id": "aikatsu8",
+      "name_ja": "一番くじちょこっと アイカツ！アンコール～めざせ☆最高のステージ！～",
+      "release_date": "2026-12-10",
+      "status": "not_checked_in_supplement",
+      "read_total": null,
+      "observed_on_jst": null,
+      "prefecture_codes_complete": []
+    },
+    {
+      "id": "gkmas07",
+      "name_ja": "一番くじ 学園アイドルマスター Part7",
+      "release_date": "2026-12-12",
+      "status": "not_checked_in_supplement",
+      "read_total": null,
+      "observed_on_jst": null,
+      "prefecture_codes_complete": []
+    },
+    {
+      "id": "konjiki-no-gash",
+      "name_ja": "一番くじ 金色のガッシュ！！",
+      "release_date": "2026-12-12",
+      "status": "not_checked_in_supplement",
+      "read_total": null,
+      "observed_on_jst": null,
+      "prefecture_codes_complete": []
+    },
+    {
+      "id": "pk30th_1-2",
+      "name_ja": "一番くじ Pokémon 30th ANNIVERSARY vol.1（再販売）",
+      "release_date": "2026-12-14",
+      "status": "not_checked_in_supplement",
+      "read_total": null,
+      "observed_on_jst": null,
+      "prefecture_codes_complete": []
+    },
+    {
+      "id": "seitokainoana",
+      "name_ja": "一番くじ 生徒会にも穴はある!",
+      "release_date": "2026-12-14",
+      "status": "not_checked_in_supplement",
+      "read_total": null,
+      "observed_on_jst": null,
+      "prefecture_codes_complete": []
+    },
+    {
+      "id": "5Hanayome22",
+      "name_ja": "一番くじ 五等分の花嫁＊ 〜beachside memories〜",
+      "release_date": "2026-12-16",
+      "status": "not_checked_in_supplement",
+      "read_total": null,
+      "observed_on_jst": null,
+      "prefecture_codes_complete": []
+    },
+    {
+      "id": "ranma3",
+      "name_ja": "一番くじ TVアニメ「らんま1/2」 ～中華コレクション～",
+      "release_date": "2026-12-18",
+      "status": "not_checked_in_supplement",
+      "read_total": null,
+      "observed_on_jst": null,
+      "prefecture_codes_complete": []
+    },
+    {
+      "id": "jra",
+      "name_ja": "一番くじ サラブレッド 第1R",
+      "release_date": "2026-12-18",
+      "status": "partial",
+      "read_total": 51,
+      "observed_on_jst": "2026-12-18",
+      "prefecture_codes_complete": []
+    },
+    {
+      "id": "disney_toy9",
+      "name_ja": "一番くじ 〈トイ・ストーリー〉Toys' Glorious Memories",
+      "release_date": "2026-12-19",
+      "status": "partial",
+      "read_total": 991,
+      "observed_on_jst": "2026-12-18",
+      "prefecture_codes_complete": [
+        "05",
+        "31",
+        "47"
+      ]
+    },
+    {
+      "id": "mrsgreenapple4",
+      "name_ja": "一番くじ Mrs. GREEN APPLE ～SCENT OF WINTER～",
+      "release_date": "2026-12-19",
+      "status": "partial",
+      "read_total": 128,
+      "observed_on_jst": "2026-12-18",
+      "prefecture_codes_complete": []
+    },
+    {
+      "id": "kimetsu31",
+      "name_ja": "一番くじ 鬼滅の刃 ～兄妹の鬼～",
+      "release_date": "2026-12-21",
+      "status": "not_checked_in_supplement",
+      "read_total": null,
+      "observed_on_jst": null,
+      "prefecture_codes_complete": []
+    },
+    {
+      "id": "tenipuri4",
+      "name_ja": "一番くじ 新テニスの王子様 -オレは上に行くよ-",
+      "release_date": "2026-12-24",
+      "status": "not_checked_in_supplement",
+      "read_total": null,
+      "observed_on_jst": null,
+      "prefecture_codes_complete": []
+    },
+    {
+      "id": "pk30th_2-2",
+      "name_ja": "一番くじ Pokémon 30th ANNIVERSARY vol.2（再販売）",
+      "release_date": "2026-12-25",
+      "status": "not_checked_in_supplement",
+      "read_total": null,
+      "observed_on_jst": null,
+      "prefecture_codes_complete": []
+    },
+    {
+      "id": "bluearchive4",
+      "name_ja": "一番くじ ブルーアーカイブ vol.4",
+      "release_date": "2026-12-26",
+      "status": "not_checked_in_supplement",
+      "read_total": null,
+      "observed_on_jst": null,
+      "prefecture_codes_complete": []
+    },
+    {
+      "id": "harrypotter6",
+      "name_ja": "一番くじ Harry Potter ～Welcome to Hogwarts～",
+      "release_date": "2026-12-26",
+      "status": "partial",
+      "read_total": 97,
+      "observed_on_jst": "2026-12-18",
+      "prefecture_codes_complete": [
+        "47"
+      ]
+    }
+  ]
+}
