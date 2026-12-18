@@ -246,7 +246,7 @@ async function selectLottery(id, opts = {}) {
     currentShops = shops;
     currentLotteryId = id;
     nearbyLimit = NEARBY_PAGE;
-    map?.setShops(currentShops);
+    map?.setShops(currentShops, !!lotteries.find((l) => l.id === id)?.listingId);
     if (!opts.skipReset) {
       selectedCities = new Set();
       rebuildCities();
@@ -386,6 +386,10 @@ function render() {
   }
 
   const area = resolveArea();
+  const partial = lotteries.find((l) => l.id === currentLotteryId)?.listingId;
+  if (partial) {
+    area.status = '部分地區名單，非即時庫存・' + area.status;
+  }
   if (area.shops) {
     statusEl.textContent = area.status;
     // 有定位才顯示排序切換（沒定位時依距離無從計算）
@@ -397,8 +401,8 @@ function render() {
   }
   setActionsEnabled(false);
   // 地區沒選完整、但有定位 → 列出附近的店
-  if (userLocation) {
-    renderNearby();
+  if (userLocation && (!partial || !prefectureSelect.value)) {
+    renderNearby(partial);
     return;
   }
   statusEl.textContent = area.status;
@@ -418,6 +422,9 @@ function resolveArea() {
   }
   const inPref = currentShops.filter((s) => s.prefecture_code === prefCode);
   const prefName = prefectures.find((p) => p.code === prefCode)?.name_zh ?? '';
+  if (!inPref.length && lotteries.find((l) => l.id === currentLotteryId)?.listingId) {
+    return { status: prefName + ' 尚無核對資料' };
+  }
   if (inPref.length === 0) return { status: `${prefName} 目前沒有販售店舖` };
   if (availableCities.length > 0 && selectedCities.size === 0) {
     if (listAll) return { status: `${prefName} ${inStock(inPref)} 家有貨`, shops: inPref };
@@ -433,13 +440,14 @@ function resolveArea() {
   return { status, shops: filtered };
 }
 
-function renderNearby() {
+function renderNearby(partial) {
   const rows = nearestShops(currentShops, userLocation, nearbyLimit);
   if (rows.length === 0) {
     statusEl.textContent = '這個一番賞沒有店舖座標資料';
     return;
   }
-  statusEl.textContent = rows[0].km > 50
+  statusEl.textContent = partial ? '部分地區名單，僅列已核對座標的門市・非即時庫存'
+    : rows[0].km > 50
     ? '你附近 50 km 內沒有販售店舖，以下是最近的店'
     : '你附近的販售店舖（由近到遠）';
   const ul = document.createElement('ul');

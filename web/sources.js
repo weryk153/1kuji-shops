@@ -19,22 +19,39 @@ function jpSource() {
     staleHours: 48,
     mapOptions: {},
     async load() {
-      const [lJson, prefectures, sched] = await Promise.all([
+      const [lJson, prefectures, sched, supplement] = await Promise.all([
         loadJson('data/lotteries.json'),
         loadJson('data/prefectures.json'),
         loadSchedule(),
+        loadJson('data/jp-store-listings/index.json').catch(() => null),
       ]);
       scheduleById = new Map(sched.items.map((i) => [i.id, i]));
-      return { lotteries: lJson.lotteries, prefectures, updatedAt: new Date(lJson.scraped_at), checkedAt: new Date(lJson.scraped_at) };
+      // Preserve the national list, its links and its timestamp, including for overlapping products.
+      const partial = (Array.isArray(supplement?.items) ? supplement.items : [])
+        .filter((i) => i?.status === 'partial' && i.read_total > 0 && /^[a-zA-Z0-9_-]+$/.test(i.id))
+        .map((i) => ({ ...i, listingId: i.id, id: 'partial-' + i.id }));
+      return { lotteries: [...lJson.lotteries, ...partial], prefectures, updatedAt: new Date(lJson.scraped_at), checkedAt: new Date(lJson.scraped_at) };
     },
-    async loadShops(id) {
+    async loadShops(id, lottery) {
+      if (lottery?.listingId) {
+        const data = await loadJson('data/jp-store-listings/' + encodeURIComponent(lottery.listingId) + '.json');
+        if (data.lottery_id !== lottery.listingId || !Array.isArray(data.shops) || !data.shops.length) {
+          throw new Error('Invalid partial store listing');
+        }
+        return data.shops.map((shop) => ({
+          ...shop, sellout_flag: shop.availability === 'sold_out' ? 1 : undefined,
+        }));
+      }
       const res = await fetch(`data/shops/${encodeURIComponent(id)}.json`);
       if (!res.ok) return null;
       return (await res.json()).shops;
     },
     pickerGroups(lotteries) {
       const today = todayJst();
+      const partial = lotteries.filter((l) => l.listingId);
+      lotteries = lotteries.filter((l) => !l.listingId);
       return [
+        ['部分地區販售名單・非即時庫存', 'Partial listings', partial],
         ['販售中', 'On sale', lotteries.filter((l) => l.release_date <= today)
           .sort((a, b) => b.release_date.localeCompare(a.release_date))],
         ['即將開賣', 'Coming soon', lotteries.filter((l) => l.release_date > today)
@@ -42,16 +59,17 @@ function jpSource() {
       ];
     },
     card(lottery) {
-      const extra = scheduleById.get(lottery.id);
+      const id = lottery.listingId || lottery.id;
+      const extra = scheduleById.get(id);
       const upcoming = lottery.release_date > todayJst();
       return {
         image: extra?.banner_url || lottery.image_url,
-        pill: upcoming
+        pill: lottery.listingId ? { text: '部分地區', kind: 'dark' } : upcoming
           ? { text: `${formatDay(lottery.release_date, { weekday: false })} 開賣`, kind: 'red' }
           : { text: '販售中', kind: 'dark' },
         name: lottery.name_ja,
-        sub: formatPrice(extra?.price) || `${formatDay(lottery.release_date)} 開賣`,
-        moreHref: `kuji?id=${encodeURIComponent(lottery.id)}`,
+        sub: lottery.listingId ? lottery.observed_on_jst + ' 核對' : formatPrice(extra?.price) || `${formatDay(lottery.release_date)} 開賣`,
+        moreHref: `kuji?id=${encodeURIComponent(id)}`,
       };
     },
     searchBlob: buildSearchBlob,
