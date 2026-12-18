@@ -197,7 +197,7 @@
       "name_ja": "一番くじ Pokémon 30th ANNIVERSARY vol.1（再販売）",
       "release_date": "2026-12-14",
       "status": "partial",
-      "read_total": 6079,
+      "read_total": 6621,
       "observed_on_jst": "2026-12-19",
       "prefecture_codes_complete": [
         "01",
@@ -210,6 +210,7 @@
         "08",
         "09",
         "10",
+        "11",
         "12",
         "13",
         "14",
@@ -249,7 +250,8 @@
       ],
       "source_url": "https://1kuji.com/shop_lists?product_id=pk30th_1-2",
       "counts_observed_on_jst": "2026-12-18",
-      "product_id": 10813
+      "product_id": 10813,
+      "nationwide_complete": true
     },
     {
       "id": "seitokainoana",
@@ -702,7 +704,7 @@
       "name_ja": "一番くじ Pokémon 30th ANNIVERSARY vol.2（再販売）",
       "release_date": "2026-12-25",
       "status": "partial",
-      "read_total": 5213,
+      "read_total": 5634,
       "observed_on_jst": "2026-12-19",
       "prefecture_codes_complete": [
         "01",
@@ -715,6 +717,7 @@
         "08",
         "09",
         "10",
+        "11",
         "12",
         "13",
         "14",
@@ -751,7 +754,8 @@
         "45",
         "46",
         "47"
-      ]
+      ],
+      "nationwide_complete": true
     },
     {
       "id": "bluearchive4",
