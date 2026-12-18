@@ -305,13 +305,13 @@
       },
       {
         "prefecture_code": "29",
-        "status": "not_checked",
-        "listed_municipalities": null,
-        "expected_total": null,
+        "status": "counts_only",
+        "listed_municipalities": 11,
+        "expected_total": 27,
         "read_total": 0,
-        "missing_rows": null,
+        "missing_rows": 27,
         "observed_on_jst": null,
-        "counts_observed_on_jst": null
+        "counts_observed_on_jst": "2026-12-19"
       },
       {
         "prefecture_code": "30",
@@ -485,13 +485,13 @@
       },
       {
         "prefecture_code": "47",
-        "status": "not_checked",
-        "listed_municipalities": null,
-        "expected_total": null,
+        "status": "counts_only",
+        "listed_municipalities": 12,
+        "expected_total": 31,
         "read_total": 0,
-        "missing_rows": null,
+        "missing_rows": 31,
         "observed_on_jst": null,
-        "counts_observed_on_jst": null
+        "counts_observed_on_jst": "2026-12-19"
       }
     ],
     "municipalities": [
@@ -3365,6 +3365,259 @@
         "status": "complete",
         "counts_observed_on_jst": "2026-12-19",
         "observed_on_jst": "2026-12-19"
+      },
+      {
+        "city_code": "47201",
+        "city": "那覇市",
+        "prefecture_code": "47",
+        "expected_total": 7,
+        "read_total": 0,
+        "missing_rows": 7,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-19",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "47205",
+        "city": "宜野湾市",
+        "prefecture_code": "47",
+        "expected_total": 2,
+        "read_total": 0,
+        "missing_rows": 2,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-19",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "47207",
+        "city": "石垣市",
+        "prefecture_code": "47",
+        "expected_total": 1,
+        "read_total": 0,
+        "missing_rows": 1,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-19",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "47208",
+        "city": "浦添市",
+        "prefecture_code": "47",
+        "expected_total": 1,
+        "read_total": 0,
+        "missing_rows": 1,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-19",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "47209",
+        "city": "名護市",
+        "prefecture_code": "47",
+        "expected_total": 2,
+        "read_total": 0,
+        "missing_rows": 2,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-19",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "47211",
+        "city": "沖縄市",
+        "prefecture_code": "47",
+        "expected_total": 4,
+        "read_total": 0,
+        "missing_rows": 4,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-19",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "47212",
+        "city": "豊見城市",
+        "prefecture_code": "47",
+        "expected_total": 1,
+        "read_total": 0,
+        "missing_rows": 1,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-19",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "47213",
+        "city": "うるま市",
+        "prefecture_code": "47",
+        "expected_total": 4,
+        "read_total": 0,
+        "missing_rows": 4,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-19",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "47326",
+        "city": "北谷町",
+        "prefecture_code": "47",
+        "expected_total": 3,
+        "read_total": 0,
+        "missing_rows": 3,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-19",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "47327",
+        "city": "北中城村",
+        "prefecture_code": "47",
+        "expected_total": 3,
+        "read_total": 0,
+        "missing_rows": 3,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-19",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "47328",
+        "city": "中城村",
+        "prefecture_code": "47",
+        "expected_total": 1,
+        "read_total": 0,
+        "missing_rows": 1,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-19",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "47350",
+        "city": "南風原町",
+        "prefecture_code": "47",
+        "expected_total": 2,
+        "read_total": 0,
+        "missing_rows": 2,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-19",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "29201",
+        "city": "奈良市",
+        "prefecture_code": "29",
+        "expected_total": 7,
+        "read_total": 0,
+        "missing_rows": 7,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-19",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "29202",
+        "city": "大和高田市",
+        "prefecture_code": "29",
+        "expected_total": 1,
+        "read_total": 0,
+        "missing_rows": 1,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-19",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "29203",
+        "city": "大和郡山市",
+        "prefecture_code": "29",
+        "expected_total": 3,
+        "read_total": 0,
+        "missing_rows": 3,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-19",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "29205",
+        "city": "橿原市",
+        "prefecture_code": "29",
+        "expected_total": 4,
+        "read_total": 0,
+        "missing_rows": 4,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-19",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "29206",
+        "city": "桜井市",
+        "prefecture_code": "29",
+        "expected_total": 1,
+        "read_total": 0,
+        "missing_rows": 1,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-19",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "29209",
+        "city": "生駒市",
+        "prefecture_code": "29",
+        "expected_total": 3,
+        "read_total": 0,
+        "missing_rows": 3,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-19",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "29210",
+        "city": "香芝市",
+        "prefecture_code": "29",
+        "expected_total": 3,
+        "read_total": 0,
+        "missing_rows": 3,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-19",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "29211",
+        "city": "葛城市",
+        "prefecture_code": "29",
+        "expected_total": 1,
+        "read_total": 0,
+        "missing_rows": 1,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-19",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "29212",
+        "city": "宇陀市",
+        "prefecture_code": "29",
+        "expected_total": 1,
+        "read_total": 0,
+        "missing_rows": 1,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-19",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "29424",
+        "city": "上牧町",
+        "prefecture_code": "29",
+        "expected_total": 1,
+        "read_total": 0,
+        "missing_rows": 1,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-19",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "29426",
+        "city": "広陵町",
+        "prefecture_code": "29",
+        "expected_total": 2,
+        "read_total": 0,
+        "missing_rows": 2,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-19",
+        "observed_on_jst": null
       }
     ]
   },
