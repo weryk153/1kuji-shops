@@ -269,13 +269,13 @@
       },
       {
         "prefecture_code": "26",
-        "status": "not_checked",
-        "listed_municipalities": null,
-        "expected_total": null,
+        "status": "counts_only",
+        "listed_municipalities": 21,
+        "expected_total": 69,
         "read_total": 0,
-        "missing_rows": null,
+        "missing_rows": 69,
         "observed_on_jst": null,
-        "counts_observed_on_jst": null
+        "counts_observed_on_jst": "2026-12-18"
       },
       {
         "prefecture_code": "27",
@@ -1071,6 +1071,237 @@
         "status": "complete",
         "counts_observed_on_jst": "2026-12-18",
         "observed_on_jst": "2026-12-18"
+      },
+      {
+        "city_code": "26101",
+        "city": "京都市北区",
+        "prefecture_code": "26",
+        "expected_total": 1,
+        "read_total": 0,
+        "missing_rows": 1,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "26102",
+        "city": "京都市上京区",
+        "prefecture_code": "26",
+        "expected_total": 1,
+        "read_total": 0,
+        "missing_rows": 1,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "26103",
+        "city": "京都市左京区",
+        "prefecture_code": "26",
+        "expected_total": 1,
+        "read_total": 0,
+        "missing_rows": 1,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "26104",
+        "city": "京都市中京区",
+        "prefecture_code": "26",
+        "expected_total": 5,
+        "read_total": 0,
+        "missing_rows": 5,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "26106",
+        "city": "京都市下京区",
+        "prefecture_code": "26",
+        "expected_total": 3,
+        "read_total": 0,
+        "missing_rows": 3,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "26107",
+        "city": "京都市南区",
+        "prefecture_code": "26",
+        "expected_total": 13,
+        "read_total": 0,
+        "missing_rows": 13,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "26108",
+        "city": "京都市右京区",
+        "prefecture_code": "26",
+        "expected_total": 3,
+        "read_total": 0,
+        "missing_rows": 3,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "26109",
+        "city": "京都市伏見区",
+        "prefecture_code": "26",
+        "expected_total": 8,
+        "read_total": 0,
+        "missing_rows": 8,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "26111",
+        "city": "京都市西京区",
+        "prefecture_code": "26",
+        "expected_total": 2,
+        "read_total": 0,
+        "missing_rows": 2,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "26201",
+        "city": "福知山市",
+        "prefecture_code": "26",
+        "expected_total": 2,
+        "read_total": 0,
+        "missing_rows": 2,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "26202",
+        "city": "舞鶴市",
+        "prefecture_code": "26",
+        "expected_total": 5,
+        "read_total": 0,
+        "missing_rows": 5,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "26204",
+        "city": "宇治市",
+        "prefecture_code": "26",
+        "expected_total": 5,
+        "read_total": 0,
+        "missing_rows": 5,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "26206",
+        "city": "亀岡市",
+        "prefecture_code": "26",
+        "expected_total": 1,
+        "read_total": 0,
+        "missing_rows": 1,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "26207",
+        "city": "城陽市",
+        "prefecture_code": "26",
+        "expected_total": 3,
+        "read_total": 0,
+        "missing_rows": 3,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "26210",
+        "city": "八幡市",
+        "prefecture_code": "26",
+        "expected_total": 2,
+        "read_total": 0,
+        "missing_rows": 2,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "26211",
+        "city": "京田辺市",
+        "prefecture_code": "26",
+        "expected_total": 2,
+        "read_total": 0,
+        "missing_rows": 2,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "26214",
+        "city": "木津川市",
+        "prefecture_code": "26",
+        "expected_total": 5,
+        "read_total": 0,
+        "missing_rows": 5,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "26303",
+        "city": "大山崎町",
+        "prefecture_code": "26",
+        "expected_total": 1,
+        "read_total": 0,
+        "missing_rows": 1,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "26322",
+        "city": "久御山町",
+        "prefecture_code": "26",
+        "expected_total": 3,
+        "read_total": 0,
+        "missing_rows": 3,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "26343",
+        "city": "井手町",
+        "prefecture_code": "26",
+        "expected_total": 1,
+        "read_total": 0,
+        "missing_rows": 1,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "26366",
+        "city": "精華町",
+        "prefecture_code": "26",
+        "expected_total": 2,
+        "read_total": 0,
+        "missing_rows": 2,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
       }
     ]
   },
