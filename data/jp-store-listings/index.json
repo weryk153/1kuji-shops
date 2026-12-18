@@ -313,7 +313,7 @@
       "name_ja": "一番くじ サラブレッド 第1R",
       "release_date": "2026-12-18",
       "status": "partial",
-      "read_total": 4380,
+      "read_total": 4497,
       "observed_on_jst": "2026-12-18",
       "prefecture_codes_complete": [
         "01",
@@ -322,6 +322,7 @@
         "06",
         "07",
         "09",
+        "10",
         "13",
         "15",
         "16",
