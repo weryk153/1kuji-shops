@@ -1,0 +1,228 @@
+{
+  "lottery_id": "harrypotter6",
+  "name_ja": "一番くじ Harry Potter ～Welcome to Hogwarts～",
+  "product_id": 10810,
+  "source_url": "https://1kuji.com/shop_lists?product_id=harrypotter6",
+  "scope": "partial",
+  "kind": "authorized_convenience_store_listings",
+  "observed_on_jst": "2026-12-18",
+  "release_date": "2026-12-26",
+  "coverage": {
+    "nationwide_complete": false,
+    "prefectures_complete": 0,
+    "prefectures_total": 47,
+    "municipalities": [
+      {
+        "prefecture_code": "23",
+        "city_code": "23106",
+        "city": "名古屋市中区",
+        "source_total_all_retailers": 17,
+        "convenience_store_rows": 17,
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "23",
+        "city_code": "23105",
+        "city": "名古屋市中村区",
+        "source_total_all_retailers": 8,
+        "convenience_store_rows": 7,
+        "observed_on_jst": "2026-12-18"
+      }
+    ]
+  },
+  "availability_note_zh": "販售門市名單，非即時庫存；未查區域不代表沒有販售。",
+  "shops": [
+    {
+      "shop_id": "41724",
+      "name": "ローソン 大須一丁目店",
+      "address": "愛知県名古屋市中区大須１‐３０‐５４",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/41724"
+    },
+    {
+      "shop_id": "16266",
+      "name": "ローソン 丸の内二丁目店",
+      "address": "愛知県名古屋市中区丸の内２‐８‐１１",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/16266"
+    },
+    {
+      "shop_id": "20566",
+      "name": "ローソン 呉服町通店",
+      "address": "愛知県名古屋市中区栄３‐１９‐１６",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/20566"
+    },
+    {
+      "shop_id": "66809",
+      "name": "ローソン 栄五丁目店",
+      "address": "愛知県名古屋市中区栄５‐１６‐１４　新東陽ビル１階",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/66809"
+    },
+    {
+      "shop_id": "16280",
+      "name": "ローソン 久屋大通店",
+      "address": "愛知県名古屋市中区栄４‐１５‐２３",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/16280"
+    },
+    {
+      "shop_id": "68243",
+      "name": "ローソン 新栄町三丁目店",
+      "address": "愛知県名古屋市中区新栄町３‐１‐１１",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/68243"
+    },
+    {
+      "shop_id": "16229",
+      "name": "ローソン 広小路栄四丁目店",
+      "address": "愛知県名古屋市中区栄４‐２‐１０",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/16229"
+    },
+    {
+      "shop_id": "11868",
+      "name": "ローソン 丸の内伏見通店",
+      "address": "愛知県名古屋市中区丸の内１‐８‐２０",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/11868"
+    },
+    {
+      "shop_id": "16339",
+      "name": "ローソン 上前津店",
+      "address": "愛知県名古屋市中区大須４‐１２‐３１",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/16339"
+    },
+    {
+      "shop_id": "35309",
+      "name": "ローソン 上前津駅南店",
+      "address": "愛知県名古屋市中区上前津１‐５０５",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/35309"
+    },
+    {
+      "shop_id": "64891",
+      "name": "ローソン 金山駅前店",
+      "address": "愛知県名古屋市中区金山４‐６‐２３　寺西ビル１Ｆ",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/64891"
+    },
+    {
+      "shop_id": "93256",
+      "name": "ローソン 錦袋町通店",
+      "address": "愛知県名古屋市中区錦３‐１２‐１",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/93256"
+    },
+    {
+      "shop_id": "94915",
+      "name": "ローソン 鶴舞駅西店",
+      "address": "愛知県名古屋市中区千代田２‐１６‐１０",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/94915"
+    },
+    {
+      "shop_id": "101084",
+      "name": "ローソン 中区錦二丁目店",
+      "address": "愛知県名古屋市中区錦２‐１８‐１９",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/101084"
+    },
+    {
+      "shop_id": "1004722",
+      "name": "ローソン 中区新栄三丁目店",
+      "address": "愛知県名古屋市中区新栄３‐１４０３‐１",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/1004722"
+    },
+    {
+      "shop_id": "1012009",
+      "name": "ローソン ザ・ランドマーク名古屋栄店",
+      "address": "愛知県名古屋市中区錦３‐２５０１‐１",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/1012009"
+    },
+    {
+      "shop_id": "1008754",
+      "name": "ローソン 久屋大通駅南店",
+      "address": "愛知県名古屋市中区錦３‐６‐３５",
+      "prefecture_code": "23",
+      "city": "名古屋市中区",
+      "source_url": "https://1kuji.com/shops/1008754"
+    },
+    {
+      "shop_id": "11876",
+      "name": "ローソン ＪＲ八田駅前店",
+      "address": "愛知県名古屋市中村区並木２‐１１７",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/11876"
+    },
+    {
+      "shop_id": "11878",
+      "name": "ローソン 中村岩塚店",
+      "address": "愛知県名古屋市中村区岩塚町字一里山１‐１０",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/11878"
+    },
+    {
+      "shop_id": "16207",
+      "name": "ローソン 名駅二丁目店",
+      "address": "愛知県名古屋市中村区名駅２‐４４‐２",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/16207"
+    },
+    {
+      "shop_id": "16302",
+      "name": "ローソン 笹島南店",
+      "address": "愛知県名古屋市中村区名駅南１‐２３‐２５",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/16302"
+    },
+    {
+      "shop_id": "58401",
+      "name": "ローソン 名駅太閤通口店",
+      "address": "愛知県名古屋市中村区椿町１‐１６",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/58401"
+    },
+    {
+      "shop_id": "108417",
+      "name": "ローソン Ｓｅａｓｏｎ　ＳＴＯＲＥ　ＢＹ　ＬＡＷＳＯＮ店",
+      "address": "愛知県名古屋市中村区名駅１‐１‐１ ＪＰタワー名古屋１３Ｆ",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/108417"
+    },
+    {
+      "shop_id": "107932",
+      "name": "ローソン 中村稲葉地町七丁目店",
+      "address": "愛知県名古屋市中村区稲葉地町７‐７‐１",
+      "prefecture_code": "23",
+      "city": "名古屋市中村区",
+      "source_url": "https://1kuji.com/shops/107932"
+    }
+  ]
+}
