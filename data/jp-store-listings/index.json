@@ -147,13 +147,17 @@
       "name_ja": "一番くじ TVアニメ「らんま1/2」 ～中華コレクション～",
       "release_date": "2026-12-18",
       "status": "partial",
-      "read_total": 16,
+      "read_total": 25,
       "observed_on_jst": "2026-12-18",
       "prefecture_codes_complete": [
         "01",
         "13",
+        "14",
+        "17",
         "23",
         "27",
+        "28",
+        "32",
         "40"
       ],
       "source_url": "https://1kuji.com/shop_lists?product_id=ranma3",

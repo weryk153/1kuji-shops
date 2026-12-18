@@ -15,11 +15,15 @@
     "prefecture_codes_complete": [
       "01",
       "13",
+      "14",
+      "17",
       "23",
       "27",
+      "28",
+      "32",
       "40"
     ],
-    "read_total": 16,
+    "read_total": 25,
     "prefectures": [
       {
         "prefecture_code": "01",
@@ -153,13 +157,13 @@
       },
       {
         "prefecture_code": "14",
-        "status": "not_checked",
-        "listed_municipalities": null,
-        "expected_total": null,
-        "read_total": 0,
-        "missing_rows": null,
-        "observed_on_jst": null,
-        "counts_observed_on_jst": null
+        "status": "complete",
+        "listed_municipalities": 5,
+        "expected_total": 5,
+        "read_total": 5,
+        "missing_rows": 0,
+        "observed_on_jst": "2026-12-18",
+        "counts_observed_on_jst": "2026-12-18"
       },
       {
         "prefecture_code": "15",
@@ -183,13 +187,13 @@
       },
       {
         "prefecture_code": "17",
-        "status": "not_checked",
-        "listed_municipalities": null,
-        "expected_total": null,
-        "read_total": 0,
-        "missing_rows": null,
-        "observed_on_jst": null,
-        "counts_observed_on_jst": null
+        "status": "complete",
+        "listed_municipalities": 2,
+        "expected_total": 2,
+        "read_total": 2,
+        "missing_rows": 0,
+        "observed_on_jst": "2026-12-18",
+        "counts_observed_on_jst": "2026-12-18"
       },
       {
         "prefecture_code": "18",
@@ -293,13 +297,13 @@
       },
       {
         "prefecture_code": "28",
-        "status": "not_checked",
-        "listed_municipalities": null,
-        "expected_total": null,
-        "read_total": 0,
-        "missing_rows": null,
-        "observed_on_jst": null,
-        "counts_observed_on_jst": null
+        "status": "complete",
+        "listed_municipalities": 1,
+        "expected_total": 1,
+        "read_total": 1,
+        "missing_rows": 0,
+        "observed_on_jst": "2026-12-18",
+        "counts_observed_on_jst": "2026-12-18"
       },
       {
         "prefecture_code": "29",
@@ -333,13 +337,13 @@
       },
       {
         "prefecture_code": "32",
-        "status": "not_checked",
-        "listed_municipalities": null,
-        "expected_total": null,
-        "read_total": 0,
-        "missing_rows": null,
-        "observed_on_jst": null,
-        "counts_observed_on_jst": null
+        "status": "complete",
+        "listed_municipalities": 1,
+        "expected_total": 1,
+        "read_total": 1,
+        "missing_rows": 0,
+        "observed_on_jst": "2026-12-18",
+        "counts_observed_on_jst": "2026-12-18"
       },
       {
         "prefecture_code": "33",
@@ -646,6 +650,105 @@
         "status": "complete",
         "counts_observed_on_jst": "2026-12-18",
         "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "14",
+        "city_code": "14103",
+        "city": "横浜市西区",
+        "status": "complete",
+        "expected_total": 1,
+        "read_total": 1,
+        "missing_rows": 0,
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "14",
+        "city_code": "14104",
+        "city": "横浜市中区",
+        "status": "complete",
+        "expected_total": 1,
+        "read_total": 1,
+        "missing_rows": 0,
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "14",
+        "city_code": "14118",
+        "city": "横浜市都筑区",
+        "status": "complete",
+        "expected_total": 1,
+        "read_total": 1,
+        "missing_rows": 0,
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "14",
+        "city_code": "14201",
+        "city": "横須賀市",
+        "status": "complete",
+        "expected_total": 1,
+        "read_total": 1,
+        "missing_rows": 0,
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "14",
+        "city_code": "14206",
+        "city": "小田原市",
+        "status": "complete",
+        "expected_total": 1,
+        "read_total": 1,
+        "missing_rows": 0,
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "17",
+        "city_code": "17201",
+        "city": "金沢市",
+        "status": "complete",
+        "expected_total": 1,
+        "read_total": 1,
+        "missing_rows": 0,
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "17",
+        "city_code": "17210",
+        "city": "白山市",
+        "status": "complete",
+        "expected_total": 1,
+        "read_total": 1,
+        "missing_rows": 0,
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "28",
+        "city_code": "28110",
+        "city": "神戸市中央区",
+        "status": "complete",
+        "expected_total": 1,
+        "read_total": 1,
+        "missing_rows": 0,
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": "2026-12-18"
+      },
+      {
+        "prefecture_code": "32",
+        "city_code": "32201",
+        "city": "松江市",
+        "status": "complete",
+        "expected_total": 1,
+        "read_total": 1,
+        "missing_rows": 0,
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": "2026-12-18"
       }
     ]
   },
@@ -892,6 +995,142 @@
       "lat": 35.054278,
       "lon": 136.946959,
       "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=35.054278,136.946959"
+    },
+    {
+      "shop_id": "1007396",
+      "name": "一番くじ公式ショップ 横浜ビブレ店",
+      "address": "神奈川県横浜市西区南幸2-15-13 横浜ビブレ6F",
+      "city_code": "14103",
+      "city": "横浜市西区",
+      "prefecture_code": "14",
+      "source_url": "https://1kuji.com/shops/1007396",
+      "retailer_type": "official_shop",
+      "observed_on_jst": "2026-12-18",
+      "availability": "unknown",
+      "lat": 35.465074,
+      "lon": 139.618338,
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=35.465074,139.618338"
+    },
+    {
+      "shop_id": "115729",
+      "name": "一番くじ公式ショップ 横浜ワールドポーターズ店",
+      "address": "神奈川県横浜市中区新港2丁目2-1　横浜ワールドポーターズ2階",
+      "city_code": "14104",
+      "city": "横浜市中区",
+      "prefecture_code": "14",
+      "source_url": "https://1kuji.com/shops/115729",
+      "retailer_type": "official_shop",
+      "observed_on_jst": "2026-12-18",
+      "availability": "unknown",
+      "lat": 35.454006,
+      "lon": 139.638933,
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=35.454006,139.638933"
+    },
+    {
+      "shop_id": "1006533",
+      "name": "一番くじ公式ショップ サテライト 神奈川港北ニュータウン店",
+      "address": "神奈川県横浜市都筑区中川中央1丁目25-1 ノースポート・モール7F イオンシネマ港北ニュータウン内",
+      "city_code": "14118",
+      "city": "横浜市都筑区",
+      "prefecture_code": "14",
+      "source_url": "https://1kuji.com/shops/1006533",
+      "retailer_type": "official_shop",
+      "observed_on_jst": "2026-12-18",
+      "availability": "unknown",
+      "lat": 35.55249,
+      "lon": 139.579437,
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=35.55249,139.579437"
+    },
+    {
+      "shop_id": "1011597",
+      "name": "一番くじ公式ショップ 横須賀コースカベイサイドストアーズ店",
+      "address": "神奈川県横須賀市本町2-1-12 コースカベイサイドストアーズ 5F",
+      "city_code": "14201",
+      "city": "横須賀市",
+      "prefecture_code": "14",
+      "source_url": "https://1kuji.com/shops/1011597",
+      "retailer_type": "official_shop",
+      "observed_on_jst": "2026-12-18",
+      "availability": "unknown",
+      "lat": 35.283204,
+      "lon": 139.662367,
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=35.283204,139.662367"
+    },
+    {
+      "shop_id": "1013301",
+      "name": "一番くじ公式ショップ 神奈川小田原ダイナシティ店",
+      "address": "神奈川県小田原市中里208 小田原ダイナシティ WEST4階",
+      "city_code": "14206",
+      "city": "小田原市",
+      "prefecture_code": "14",
+      "source_url": "https://1kuji.com/shops/1013301",
+      "retailer_type": "official_shop",
+      "observed_on_jst": "2026-12-18",
+      "availability": "unknown",
+      "lat": 35.28364,
+      "lon": 139.186252,
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=35.28364,139.186252"
+    },
+    {
+      "shop_id": "78990",
+      "name": "一番くじ公式ショップ サテライト 神戸ハーバーランド店",
+      "address": "兵庫県神戸市中央区東川崎町1丁目7番2号 神戸ハーバーランドumie サウスモール5F",
+      "city_code": "28110",
+      "city": "神戸市中央区",
+      "prefecture_code": "28",
+      "source_url": "https://1kuji.com/shops/78990",
+      "retailer_type": "official_shop",
+      "observed_on_jst": "2026-12-18",
+      "availability": "unknown",
+      "lat": 34.679533,
+      "lon": 135.183024,
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=34.679533,135.183024"
+    },
+    {
+      "shop_id": "1003487",
+      "name": "一番くじ公式ショップ 金沢フォーラス店",
+      "address": "石川県金沢市堀川新町3-1 金沢フォーラス5F",
+      "city_code": "17201",
+      "city": "金沢市",
+      "prefecture_code": "17",
+      "source_url": "https://1kuji.com/shops/1003487",
+      "retailer_type": "official_shop",
+      "observed_on_jst": "2026-12-18",
+      "availability": "unknown",
+      "lat": 36.579964,
+      "lon": 136.649881,
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=36.579964,136.649881",
+      "source_status_text": "発売予定日12月中旬"
+    },
+    {
+      "shop_id": "1006042",
+      "name": "一番くじ公式ショップ サテライト 石川イオンモール白山店",
+      "address": "石川県白山市横江町5001番地 イオンモール白山３F　イオンシネマ白山内",
+      "city_code": "17210",
+      "city": "白山市",
+      "prefecture_code": "17",
+      "source_url": "https://1kuji.com/shops/1006042",
+      "retailer_type": "official_shop",
+      "observed_on_jst": "2026-12-18",
+      "availability": "unknown",
+      "lat": 36.543372,
+      "lon": 136.581035,
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=36.543372,136.581035"
+    },
+    {
+      "shop_id": "1006758",
+      "name": "一番くじ公式ショップ サテライト 島根イオン松江店",
+      "address": "島根県松江市東朝日町151 イオン松江ショッピングセンター 1階",
+      "city_code": "32201",
+      "city": "松江市",
+      "prefecture_code": "32",
+      "source_url": "https://1kuji.com/shops/1006758",
+      "retailer_type": "official_shop",
+      "observed_on_jst": "2026-12-18",
+      "availability": "unknown",
+      "lat": 35.463715,
+      "lon": 133.069374,
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=35.463715,133.069374"
     }
   ]
 }
