@@ -11,6 +11,37 @@ const JST_FMT = new Intl.DateTimeFormat('ja-JP', {
 });
 const formatJst = (d) => JST_FMT.format(d).replace(/\//g, '-') + ' JST';
 
+const listingAliases = {
+  ranma3: '亂馬 ranma', jra: '賽馬 純血馬 thoroughbred', disney_toy9: '玩具總動員 toy story',
+  'pk30th_1-2': '寶可夢 寶可夢第一彈 寶可夢1 pokemon vol.1 再販',
+  'pk30th_2-2': '寶可夢 寶可夢第二彈 寶可夢2 pokemon vol.2 再販',
+  mrsgreenapple4: 'mga', gkmas07: '學園偶像大師', 'konjiki-no-gash': '金色卡修 魔法少年賈修',
+  seitokainoana: '學生會也有洞', tenipuri4: '網球王子 網王', kimetsu31: '鬼滅之刃',
+  '5Hanayome22': '五等分的新娘',
+};
+
+export function listingScope(info) {
+  return info.nationwide_complete ? '全國完整' : '部分地區';
+}
+
+export function listingArea(coverage, code, name, rows, cities) {
+  const pref = coverage.prefectures.find((p) => p.prefecture_code === code);
+  const expected = pref?.expected_total;
+  const total = Number.isInteger(expected) ? '/' + expected : '';
+  const complete = pref?.status === 'complete' && expected === rows.length;
+  if (!rows.length) {
+    if (complete) return { status: name + ' 已確認 0/0 家' };
+    if (expected > 0) return { status: name + ' 已公布 ' + expected + ' 家，門市明細尚未核對' };
+    return { status: name + ' 尚未查核' };
+  }
+  const shops = cities.size ? rows.filter((s) => cities.has(s.city || '')) : rows;
+  const missing = shops.filter((s) => !Number.isFinite(s.lat) || !Number.isFinite(s.lon)).length;
+  const status = name + (complete ? ' 已核對 ' : ' 部分核對 ') + rows.length + total + ' 家'
+    + (cities.size ? '，所選地區 ' + shops.length + ' 家' : '')
+    + (missing ? '，' + missing + ' 家無座標，僅列地址' : '');
+  return { shops, status };
+}
+
 function jpSource() {
   let scheduleById = new Map();
   return {
@@ -19,22 +50,40 @@ function jpSource() {
     staleHours: 48,
     mapOptions: {},
     async load() {
-      const [lJson, prefectures, sched] = await Promise.all([
+      const [lJson, prefectures, sched, supplement] = await Promise.all([
         loadJson('data/lotteries.json'),
         loadJson('data/prefectures.json'),
         loadSchedule(),
+        loadJson('data/jp-store-listings/index.json').catch(() => null),
       ]);
       scheduleById = new Map(sched.items.map((i) => [i.id, i]));
-      return { lotteries: lJson.lotteries, prefectures, updatedAt: new Date(lJson.scraped_at), checkedAt: new Date(lJson.scraped_at) };
+      // Preserve the national list, its links and its timestamp, including for overlapping products.
+      const listings = (Array.isArray(supplement?.items) ? supplement.items : [])
+        .filter((i) => i?.release_date >= '2026-12-11' && i.release_date <= '2026-12-25' && i.read_total > 0 && /^[a-zA-Z0-9_-]+$/.test(i.id))
+        .map((i) => ({ ...i, listingId: i.id, id: 'listings-' + i.id }));
+      return { lotteries: [...lJson.lotteries, ...listings], prefectures, updatedAt: new Date(lJson.scraped_at), checkedAt: new Date(lJson.scraped_at) };
     },
-    async loadShops(id) {
+    async loadShops(id, lottery) {
+      if (lottery?.listingId) {
+        const data = await loadJson('data/jp-store-listings/' + encodeURIComponent(lottery.listingId) + '.json');
+        if (data.lottery_id !== lottery.listingId || !Array.isArray(data.shops) || data.shops.length !== lottery.read_total || data.coverage?.prefectures?.length !== 47) {
+          throw new Error('Invalid store listing');
+        }
+        const shops = data.shops.map((shop) => ({
+          ...shop, sellout_flag: shop.availability === 'sold_out' ? 1 : undefined,
+        }));
+        return { shops, coverage: data.coverage };
+      }
       const res = await fetch(`data/shops/${encodeURIComponent(id)}.json`);
       if (!res.ok) return null;
       return (await res.json()).shops;
     },
     pickerGroups(lotteries) {
       const today = todayJst();
+      const listings = lotteries.filter((l) => l.listingId);
+      lotteries = lotteries.filter((l) => !l.listingId);
       return [
+        ['12/11–25 店頭名單', 'Store listings', listings],
         ['販售中', 'On sale', lotteries.filter((l) => l.release_date <= today)
           .sort((a, b) => b.release_date.localeCompare(a.release_date))],
         ['即將開賣', 'Coming soon', lotteries.filter((l) => l.release_date > today)
@@ -42,22 +91,26 @@ function jpSource() {
       ];
     },
     card(lottery) {
-      const extra = scheduleById.get(lottery.id);
+      const id = lottery.listingId || lottery.id;
+      const extra = scheduleById.get(id);
       const upcoming = lottery.release_date > todayJst();
       return {
         image: extra?.banner_url || lottery.image_url,
-        pill: upcoming
+        placeholder: lottery.listingId ? formatDay(lottery.release_date, { weekday: false }) : undefined,
+        pill: lottery.listingId ? { text: listingScope(lottery), kind: 'dark' } : upcoming
           ? { text: `${formatDay(lottery.release_date, { weekday: false })} 開賣`, kind: 'red' }
           : { text: '販售中', kind: 'dark' },
         name: lottery.name_ja,
-        sub: formatPrice(extra?.price) || `${formatDay(lottery.release_date)} 開賣`,
-        moreHref: `kuji?id=${encodeURIComponent(lottery.id)}`,
+        sub: lottery.listingId ? lottery.observed_on_jst + ' 核對' : formatPrice(extra?.price) || `${formatDay(lottery.release_date)} 開賣`,
+        moreHref: `kuji?id=${encodeURIComponent(id)}`,
       };
     },
-    searchBlob: buildSearchBlob,
+    searchBlob(lottery) {
+      return buildSearchBlob(lottery) + ' ' + (listingAliases[lottery.listingId] || '');
+    },
     shopBadge: () => null,
     mapsQuery: (shop) => shop.address,
-    shopLine: (shop) => (shop.release_datetime ? `開賣 ${formatJst(new Date(shop.release_datetime))}` : ''),
+    shopLine: (shop) => shop.observed_on_jst ? shop.observed_on_jst + " 核對" : (shop.release_datetime ? `開賣 ${formatJst(new Date(shop.release_datetime))}` : ''),
     compareInGroup: () => 0,
     csvFilename: generateFilename,
     formatUpdated: formatJst,

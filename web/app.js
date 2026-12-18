@@ -4,7 +4,7 @@ import { translateShopName } from './translate.js';
 import { createMap } from './map.js';
 import { haversineKm, formatDistance, nearestShops } from './geo-utils.js';
 import { thumb, el } from './common.js';
-import { pickSource } from './sources.js';
+import { pickSource, listingArea, listingScope } from './sources.js';
 
 const source = pickSource();
 const L10N = source.labels;
@@ -37,6 +37,7 @@ const NEARBY_PAGE = 10;
 let lotteries = [];
 let prefectures = [];
 let currentShops = [];
+let currentCoverage = null;
 let currentLotteryId = null;
 let selectedCities = new Set();
 let availableCities = []; // [{name, code, count}] for currently picked prefecture
@@ -228,14 +229,16 @@ async function selectLottery(id, opts = {}) {
   pendingLotteryId = id;
   currentLotteryId = null;
   currentShops = [];
+  currentCoverage = null;
   markSelectedCard(id);
   prefectureSelect.disabled = false;
 
   try {
     statusEl.textContent = '載入店舖資料中…';
-    const shops = await source.loadShops(id, lotteries.find((l) => l.id === id));
+    const result = await source.loadShops(id, lotteries.find((l) => l.id === id));
     // 過期 fetch — 使用者已切到別的 id，不要覆蓋
     if (pendingLotteryId !== id) return;
+    const shops = Array.isArray(result) ? result : result?.shops;
     if (!shops) {
       statusEl.textContent = '找不到此一番賞，可能已下檔';
       markSelectedCard('');
@@ -244,9 +247,10 @@ async function selectLottery(id, opts = {}) {
       return;
     }
     currentShops = shops;
+    currentCoverage = result.coverage || null;
     currentLotteryId = id;
     nearbyLimit = NEARBY_PAGE;
-    map?.setShops(currentShops);
+    map?.setShops(currentShops, !!currentCoverage);
     if (!opts.skipReset) {
       selectedCities = new Set();
       rebuildCities();
@@ -257,6 +261,9 @@ async function selectLottery(id, opts = {}) {
     }
   } catch (err) {
     if (pendingLotteryId !== id) return;
+    pendingLotteryId = null;
+    map?.setShops(null);
+    listEl.innerHTML = '';
     statusEl.textContent = '店舖資料載入失敗';
     console.error(err);
   }
@@ -275,11 +282,13 @@ function onPrefectureChange() {
 function syncMapFromState() {
   if (!map) return;
   const prefCode = prefectureSelect.value;
+  if (currentCoverage && !prefCode) map.setShops(currentShops, true);
   if (!prefCode || !currentLotteryId) return;
   const inPref = currentShops.filter((s) => s.prefecture_code === prefCode);
   const picked = selectedCities.size > 0
     ? inPref.filter((s) => selectedCities.has(s.city || ''))
     : inPref;
+  if (currentCoverage) map.setShops(picked, true);
   map.fitShops(picked);
 }
 
@@ -386,6 +395,7 @@ function render() {
   }
 
   const area = resolveArea();
+  if (currentCoverage) area.status = listingScope(currentCoverage) + '・非即時庫存・' + area.status;
   if (area.shops) {
     statusEl.textContent = area.status;
     // 有定位才顯示排序切換（沒定位時依距離無從計算）
@@ -397,7 +407,7 @@ function render() {
   }
   setActionsEnabled(false);
   // 地區沒選完整、但有定位 → 列出附近的店
-  if (userLocation) {
+  if (userLocation && (!currentCoverage || !prefectureSelect.value)) {
     renderNearby();
     return;
   }
@@ -418,6 +428,7 @@ function resolveArea() {
   }
   const inPref = currentShops.filter((s) => s.prefecture_code === prefCode);
   const prefName = prefectures.find((p) => p.code === prefCode)?.name_zh ?? '';
+  if (currentCoverage) return listingArea(currentCoverage, prefCode, prefName, inPref, selectedCities);
   if (inPref.length === 0) return { status: `${prefName} 目前沒有販售店舖` };
   if (availableCities.length > 0 && selectedCities.size === 0) {
     if (listAll) return { status: `${prefName} ${inStock(inPref)} 家有貨`, shops: inPref };
@@ -439,7 +450,8 @@ function renderNearby() {
     statusEl.textContent = '這個一番賞沒有店舖座標資料';
     return;
   }
-  statusEl.textContent = rows[0].km > 50
+  statusEl.textContent = currentCoverage ? listingScope(currentCoverage) + '・非即時庫存・附近僅列有座標的門市'
+    : rows[0].km > 50
     ? '你附近 50 km 內沒有販售店舖，以下是最近的店'
     : '你附近的販售店舖（由近到遠）';
   const ul = document.createElement('ul');
@@ -544,6 +556,11 @@ function renderByDistance(shops) {
     note.className = 'distance-note';
     note.textContent = `${noDist} 家無座標資料、未列入距離排序`;
     listEl.appendChild(note);
+    if (currentCoverage) {
+      const rest = el('ul', 'city-shops');
+      for (const s of shops) if (withDistance(s) == null) rest.appendChild(renderShop(s));
+      listEl.appendChild(rest);
+    }
   }
 }
 
@@ -574,6 +591,9 @@ function renderShop(shop, precomputedKm) {
   const relEl = document.createElement('div');
   relEl.className = 'release';
   relEl.textContent = source.shopLine(shop);
+  if (currentCoverage && !(Number.isFinite(shop.lat) && Number.isFinite(shop.lon))) {
+    relEl.textContent += '・無座標';
+  }
 
   // shop.address 是 1kuji.com 拉的第三方資料 — 用 setAttribute('href', ...)
   // 而非 innerHTML 模板，避免奇怪字元造成 attribute escape 問題

@@ -82,6 +82,7 @@ export function createMap({ container, onLocate, center = JAPAN_CENTER, zoom = J
   let shops = [];
   let user = null; // { lat, lon }
   let hasLottery = false;
+  let listing = false;
   let openShopKey = null;
 
   async function locate(btn) {
@@ -176,7 +177,8 @@ export function createMap({ container, onLocate, center = JAPAN_CENTER, zoom = J
       showHint(`這個範圍有 ${inView.length} 間店，再放大一點`);
       return;
     }
-    showHint(inView.length === 0 ? '這個範圍沒有販售店舖' : '');
+    const emptyHint = listing ? '此範圍尚無已核對的門市座標' : '這個範圍沒有販售店舖';
+    showHint(inView.length === 0 ? emptyHint : '');
     // 售完的先畫，未售完的疊在上面
     inView.sort((a, b2) => (b2.sellout_flag === 1) - (a.sellout_flag === 1));
     for (const s of inView) {
@@ -209,7 +211,8 @@ export function createMap({ container, onLocate, center = JAPAN_CENTER, zoom = J
       drawPins();
     },
     // 目前一番賞的所有店舖（圖釘來源）
-    setShops(list) {
+    setShops(list, isListing = false) {
+      listing = isListing;
       shops = list || [];
       hasLottery = !!list;
       openShopKey = null;
