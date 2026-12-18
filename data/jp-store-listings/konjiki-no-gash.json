@@ -416,13 +416,13 @@
       },
       {
         "prefecture_code": "40",
-        "status": "not_checked",
-        "listed_municipalities": null,
-        "expected_total": null,
+        "status": "counts_only",
+        "listed_municipalities": 23,
+        "expected_total": 60,
         "read_total": 0,
-        "missing_rows": null,
+        "missing_rows": 60,
         "observed_on_jst": null,
-        "counts_observed_on_jst": null
+        "counts_observed_on_jst": "2026-12-18"
       },
       {
         "prefecture_code": "41",
@@ -2288,6 +2288,259 @@
         "status": "complete",
         "counts_observed_on_jst": "2026-12-18",
         "observed_on_jst": "2026-12-18"
+      },
+      {
+        "city_code": "40101",
+        "city": "北九州市門司区",
+        "prefecture_code": "40",
+        "expected_total": 1,
+        "read_total": 0,
+        "missing_rows": 1,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "40105",
+        "city": "北九州市戸畑区",
+        "prefecture_code": "40",
+        "expected_total": 1,
+        "read_total": 0,
+        "missing_rows": 1,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "40106",
+        "city": "北九州市小倉北区",
+        "prefecture_code": "40",
+        "expected_total": 4,
+        "read_total": 0,
+        "missing_rows": 4,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "40108",
+        "city": "北九州市八幡東区",
+        "prefecture_code": "40",
+        "expected_total": 3,
+        "read_total": 0,
+        "missing_rows": 3,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "40109",
+        "city": "北九州市八幡西区",
+        "prefecture_code": "40",
+        "expected_total": 2,
+        "read_total": 0,
+        "missing_rows": 2,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "40131",
+        "city": "福岡市東区",
+        "prefecture_code": "40",
+        "expected_total": 5,
+        "read_total": 0,
+        "missing_rows": 5,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "40132",
+        "city": "福岡市博多区",
+        "prefecture_code": "40",
+        "expected_total": 8,
+        "read_total": 0,
+        "missing_rows": 8,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "40133",
+        "city": "福岡市中央区",
+        "prefecture_code": "40",
+        "expected_total": 6,
+        "read_total": 0,
+        "missing_rows": 6,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "40134",
+        "city": "福岡市南区",
+        "prefecture_code": "40",
+        "expected_total": 1,
+        "read_total": 0,
+        "missing_rows": 1,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "40135",
+        "city": "福岡市西区",
+        "prefecture_code": "40",
+        "expected_total": 3,
+        "read_total": 0,
+        "missing_rows": 3,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "40137",
+        "city": "福岡市早良区",
+        "prefecture_code": "40",
+        "expected_total": 1,
+        "read_total": 0,
+        "missing_rows": 1,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "40203",
+        "city": "久留米市",
+        "prefecture_code": "40",
+        "expected_total": 4,
+        "read_total": 0,
+        "missing_rows": 4,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "40204",
+        "city": "直方市",
+        "prefecture_code": "40",
+        "expected_total": 2,
+        "read_total": 0,
+        "missing_rows": 2,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "40205",
+        "city": "飯塚市",
+        "prefecture_code": "40",
+        "expected_total": 4,
+        "read_total": 0,
+        "missing_rows": 4,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "40206",
+        "city": "田川市",
+        "prefecture_code": "40",
+        "expected_total": 1,
+        "read_total": 0,
+        "missing_rows": 1,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "40217",
+        "city": "筑紫野市",
+        "prefecture_code": "40",
+        "expected_total": 2,
+        "read_total": 0,
+        "missing_rows": 2,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "40218",
+        "city": "春日市",
+        "prefecture_code": "40",
+        "expected_total": 1,
+        "read_total": 0,
+        "missing_rows": 1,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "40219",
+        "city": "大野城市",
+        "prefecture_code": "40",
+        "expected_total": 1,
+        "read_total": 0,
+        "missing_rows": 1,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "40221",
+        "city": "太宰府市",
+        "prefecture_code": "40",
+        "expected_total": 2,
+        "read_total": 0,
+        "missing_rows": 2,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "40224",
+        "city": "福津市",
+        "prefecture_code": "40",
+        "expected_total": 2,
+        "read_total": 0,
+        "missing_rows": 2,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "40228",
+        "city": "朝倉市",
+        "prefecture_code": "40",
+        "expected_total": 1,
+        "read_total": 0,
+        "missing_rows": 1,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "40230",
+        "city": "糸島市",
+        "prefecture_code": "40",
+        "expected_total": 1,
+        "read_total": 0,
+        "missing_rows": 1,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
+      },
+      {
+        "city_code": "40349",
+        "city": "粕屋町",
+        "prefecture_code": "40",
+        "expected_total": 4,
+        "read_total": 0,
+        "missing_rows": 4,
+        "status": "counts_only",
+        "counts_observed_on_jst": "2026-12-18",
+        "observed_on_jst": null
       }
     ]
   },
