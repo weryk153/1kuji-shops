@@ -344,11 +344,12 @@
       "name_ja": "一番くじ Mrs. GREEN APPLE ～SCENT OF WINTER～",
       "release_date": "2026-12-19",
       "status": "partial",
-      "read_total": 2458,
+      "read_total": 3020,
       "observed_on_jst": "2026-12-18",
       "prefecture_codes_complete": [
         "23",
         "26",
+        "27",
         "31",
         "40"
       ]
