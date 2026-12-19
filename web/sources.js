@@ -12,6 +12,7 @@ const JST_FMT = new Intl.DateTimeFormat('ja-JP', {
 const formatJst = (d) => JST_FMT.format(d).replace(/\//g, '-') + ' JST';
 
 const listingAliases = {
+  bluearchive4: '蔚藍檔案 碧藍檔案 blue archive', harrypotter6: '哈利波特 ハリーポッター',
   ranma3: '亂馬 ranma', jra: '賽馬 純血馬 thoroughbred', disney_toy9: '玩具總動員 toy story',
   'pk30th_1-2': '寶可夢 寶可夢第一彈 寶可夢1 pokemon vol.1 再販',
   'pk30th_2-2': '寶可夢 寶可夢第二彈 寶可夢2 pokemon vol.2 再販',
@@ -59,7 +60,7 @@ function jpSource() {
       scheduleById = new Map(sched.items.map((i) => [i.id, i]));
       // Preserve the national list, its links and its timestamp, including for overlapping products.
       const listings = (Array.isArray(supplement?.items) ? supplement.items : [])
-        .filter((i) => i?.release_date >= '2026-12-11' && i.release_date <= '2026-12-25' && i.read_total > 0 && /^[a-zA-Z0-9_-]+$/.test(i.id))
+        .filter((i) => i?.read_total > 0 && /^[a-zA-Z0-9_-]+$/.test(i.id))
         .map((i) => ({ ...i, listingId: i.id, id: 'listings-' + i.id }));
       return { lotteries: [...lJson.lotteries, ...listings], prefectures, updatedAt: new Date(lJson.scraped_at), checkedAt: new Date(lJson.scraped_at) };
     },
