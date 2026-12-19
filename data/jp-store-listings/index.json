@@ -795,7 +795,7 @@
       "name_ja": "一番くじ ブルーアーカイブ vol.4",
       "release_date": "2026-12-26",
       "status": "partial",
-      "read_total": 1900,
+      "read_total": 1969,
       "observed_on_jst": "2026-12-19",
       "prefecture_codes_complete": [
         "01",
@@ -803,6 +803,9 @@
         "23",
         "26",
         "27",
+        "31",
+        "32",
+        "39",
         "40",
         "47"
       ],
@@ -815,7 +818,7 @@
       "name_ja": "一番くじ Harry Potter ～Welcome to Hogwarts～",
       "release_date": "2026-12-26",
       "status": "partial",
-      "read_total": 1788,
+      "read_total": 1872,
       "observed_on_jst": "2026-12-19",
       "prefecture_codes_complete": [
         "01",
@@ -823,6 +826,9 @@
         "23",
         "26",
         "27",
+        "31",
+        "32",
+        "39",
         "40",
         "47"
       ]
