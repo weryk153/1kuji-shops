@@ -84,7 +84,7 @@ function jpSource() {
       const listings = lotteries.filter((l) => l.listingId);
       lotteries = lotteries.filter((l) => !l.listingId);
       return [
-        ['12/11–25 店頭名單', 'Store listings', listings],
+        ['店頭名單', 'Store listings', listings],
         ['販售中', 'On sale', lotteries.filter((l) => l.release_date <= today)
           .sort((a, b) => b.release_date.localeCompare(a.release_date))],
         ['即將開賣', 'Coming soon', lotteries.filter((l) => l.release_date > today)
