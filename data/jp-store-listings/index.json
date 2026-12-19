@@ -810,11 +810,12 @@
       "name_ja": "一番くじ Harry Potter ～Welcome to Hogwarts～",
       "release_date": "2026-12-26",
       "status": "partial",
-      "read_total": 1036,
+      "read_total": 1342,
       "observed_on_jst": "2026-12-19",
       "prefecture_codes_complete": [
         "13",
         "23",
+        "27",
         "47"
       ]
     }
