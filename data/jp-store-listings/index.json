@@ -795,9 +795,11 @@
       "name_ja": "一番くじ ブルーアーカイブ vol.4",
       "release_date": "2026-12-26",
       "status": "partial",
-      "read_total": 152,
+      "read_total": 498,
       "observed_on_jst": "2026-12-19",
-      "prefecture_codes_complete": [],
+      "prefecture_codes_complete": [
+        "23"
+      ],
       "source_url": "https://1kuji.com/shop_lists?product_id=bluearchive4",
       "counts_observed_on_jst": "2026-12-19",
       "product_id": 10781
