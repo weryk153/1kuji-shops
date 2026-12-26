@@ -1,6 +1,6 @@
 {
   "window_start": "2026-12-04",
-  "window_end": "2027-01-01",
+  "window_end": "2027-01-02",
   "scope": "partial",
   "source_url": "https://1kuji.com/shop_lists",
   "items": [
@@ -676,8 +676,8 @@
       "name_ja": "一番くじ 新テニスの王子様 -オレは上に行くよ-",
       "release_date": "2026-12-24",
       "status": "partial",
-      "read_total": 3791,
-      "observed_on_jst": "2026-12-25",
+      "read_total": 3784,
+      "observed_on_jst": "2026-12-26",
       "prefecture_codes_complete": [
         "01",
         "02",
@@ -737,8 +737,8 @@
       "name_ja": "一番くじ Pokémon 30th ANNIVERSARY vol.2（再販売）",
       "release_date": "2026-12-25",
       "status": "partial",
-      "read_total": 6636,
-      "observed_on_jst": "2026-12-25",
+      "read_total": 6637,
+      "observed_on_jst": "2026-12-26",
       "prefecture_codes_complete": [
         "01",
         "02",
@@ -796,7 +796,7 @@
       "release_date": "2026-12-26",
       "status": "partial",
       "read_total": 5424,
-      "observed_on_jst": "2026-12-25",
+      "observed_on_jst": "2026-12-26",
       "prefecture_codes_complete": [
         "01",
         "02",
@@ -857,7 +857,7 @@
       "release_date": "2026-12-26",
       "status": "partial",
       "read_total": 5015,
-      "observed_on_jst": "2026-12-19",
+      "observed_on_jst": "2026-12-26",
       "prefecture_codes_complete": [
         "01",
         "02",
