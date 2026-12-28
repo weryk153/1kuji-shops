@@ -61,7 +61,7 @@
       "46",
       "47"
     ],
-    "read_total": 6638,
+    "read_total": 6637,
     "prefectures": [
       {
         "prefecture_code": "01",
@@ -196,8 +196,8 @@
       {
         "prefecture_code": "14",
         "status": "complete",
-        "expected_total": 474,
-        "read_total": 474,
+        "expected_total": 473,
+        "read_total": 473,
         "observed_on_jst": "2026-12-22",
         "missing_rows": 0,
         "listed_municipalities": 49,
@@ -2717,12 +2717,12 @@
         "prefecture_code": "14",
         "city_code": "14215",
         "city": "海老名市",
-        "expected_total": 7,
-        "read_total": 7,
+        "expected_total": 6,
+        "read_total": 6,
         "missing_rows": 0,
         "status": "complete",
         "counts_observed_on_jst": "2026-12-28",
-        "observed_on_jst": "2026-12-22"
+        "observed_on_jst": "2026-12-28"
       },
       {
         "prefecture_code": "14",
@@ -11613,7 +11613,7 @@
         "observed_on_jst": "2026-12-22"
       }
     ],
-    "expected_nationwide_total": 6638,
+    "expected_nationwide_total": 6637,
     "expected_nationwide_municipalities": 1007
   },
   "listing_history": [
@@ -11996,6 +11996,43 @@
           "status": "complete",
           "counts_observed_on_jst": "2026-12-27",
           "observed_on_jst": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "as_of_jst": "2026-12-28",
+      "previous_revision": "3d6eccd55cebcbd948ab26f41aee57b03da9b430",
+      "reason": "Afternoon check: absent from complete official municipal results. No sellout inferred.",
+      "previous_listings": [
+        {
+          "shop_id": "87547",
+          "name": "有隣堂 ららぽーと海老名店",
+          "address": "神奈川県海老名市扇町13-1 ららぽーと海老名",
+          "city_code": "14215",
+          "city": "海老名市",
+          "prefecture_code": "14",
+          "retailer_type": "bookstore",
+          "source_url": "https://1kuji.com/shops/87547",
+          "listing_source_url": "https://1kuji.com/shop_lists?product_id=pk30th_2-2",
+          "observed_on_jst": "2026-12-22",
+          "availability": "unknown",
+          "source_status_text": "発売予定日12月下旬",
+          "lat": 35.4464,
+          "lon": 139.3908,
+          "coordinate_method": "official_route_4dp"
+        }
+      ],
+      "previous_municipalities": [
+        {
+          "prefecture_code": "14",
+          "city_code": "14215",
+          "city": "海老名市",
+          "expected_total": 7,
+          "read_total": 7,
+          "missing_rows": 0,
+          "status": "complete",
+          "counts_observed_on_jst": "2026-12-28",
+          "observed_on_jst": "2026-12-22"
         }
       ]
     }
@@ -73226,23 +73263,6 @@
       "coordinate_method": "official_route_4dp"
     },
     {
-      "shop_id": "87547",
-      "name": "有隣堂 ららぽーと海老名店",
-      "address": "神奈川県海老名市扇町13-1 ららぽーと海老名",
-      "city_code": "14215",
-      "city": "海老名市",
-      "prefecture_code": "14",
-      "retailer_type": "bookstore",
-      "source_url": "https://1kuji.com/shops/87547",
-      "listing_source_url": "https://1kuji.com/shop_lists?product_id=pk30th_2-2",
-      "observed_on_jst": "2026-12-22",
-      "availability": "unknown",
-      "source_status_text": "発売予定日12月下旬",
-      "lat": 35.4464,
-      "lon": 139.3908,
-      "coordinate_method": "official_route_4dp"
-    },
-    {
       "shop_id": "87971",
       "name": "ヨドバシカメラ マルチメディアさいたま新都心駅前店",
       "address": "埼玉県さいたま市大宮区吉敷町四丁目２６３−６",
@@ -77740,7 +77760,7 @@
       "retailer_type": "drugstore",
       "source_url": "https://1kuji.com/shops/118358",
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=pk30th_2-2",
-      "observed_on_jst": "2026-12-22",
+      "observed_on_jst": "2026-12-28",
       "availability": "unknown",
       "lat": 35.469,
       "lon": 139.4296,
@@ -79853,7 +79873,7 @@
       "retailer_type": "hobby_store",
       "source_url": "https://1kuji.com/shops/119382",
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=pk30th_2-2",
-      "observed_on_jst": "2026-12-22",
+      "observed_on_jst": "2026-12-28",
       "availability": "unknown",
       "lat": 35.4527,
       "lon": 139.3934,
@@ -82885,7 +82905,7 @@
       "retailer_type": "bookstore",
       "source_url": "https://1kuji.com/shops/1003296",
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=pk30th_2-2",
-      "observed_on_jst": "2026-12-22",
+      "observed_on_jst": "2026-12-28",
       "availability": "unknown",
       "lat": 35.471,
       "lon": 139.4285,
@@ -85000,7 +85020,7 @@
       "retailer_type": "drugstore",
       "source_url": "https://1kuji.com/shops/1006297",
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=pk30th_2-2",
-      "observed_on_jst": "2026-12-22",
+      "observed_on_jst": "2026-12-28",
       "availability": "unknown",
       "lat": 35.4529,
       "lon": 139.3937,
@@ -86376,7 +86396,7 @@
       "retailer_type": "drugstore",
       "source_url": "https://1kuji.com/shops/1007011",
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=pk30th_2-2",
-      "observed_on_jst": "2026-12-22",
+      "observed_on_jst": "2026-12-28",
       "availability": "unknown",
       "lat": 35.4701,
       "lon": 139.4313,
@@ -86968,7 +86988,7 @@
       "retailer_type": "hobby_store",
       "source_url": "https://1kuji.com/shops/1008192",
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=pk30th_2-2",
-      "observed_on_jst": "2026-12-22",
+      "observed_on_jst": "2026-12-28",
       "availability": "unknown",
       "lat": 35.4526,
       "lon": 139.3937,

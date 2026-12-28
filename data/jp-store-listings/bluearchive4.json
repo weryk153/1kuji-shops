@@ -61,7 +61,7 @@
       "46",
       "47"
     ],
-    "read_total": 5411,
+    "read_total": 5409,
     "prefectures": [
       {
         "prefecture_code": "01",
@@ -197,8 +197,8 @@
         "prefecture_code": "14",
         "status": "complete",
         "listed_municipalities": 49,
-        "expected_total": 355,
-        "read_total": 355,
+        "expected_total": 354,
+        "read_total": 354,
         "missing_rows": 0,
         "observed_on_jst": "2026-12-19",
         "counts_observed_on_jst": "2026-12-28"
@@ -207,8 +207,8 @@
         "prefecture_code": "15",
         "status": "complete",
         "listed_municipalities": 22,
-        "expected_total": 90,
-        "read_total": 90,
+        "expected_total": 89,
+        "read_total": 89,
         "missing_rows": 0,
         "observed_on_jst": "2026-12-19",
         "counts_observed_on_jst": "2026-12-28"
@@ -7149,12 +7149,12 @@
       {
         "prefecture_code": "14",
         "city_code": "14215",
-        "expected_total": 8,
-        "read_total": 8,
+        "expected_total": 7,
+        "read_total": 7,
         "missing_rows": 0,
         "status": "complete",
         "counts_observed_on_jst": "2026-12-28",
-        "observed_on_jst": "2026-12-19",
+        "observed_on_jst": "2026-12-28",
         "city": "海老名市"
       },
       {
@@ -7424,12 +7424,12 @@
       {
         "prefecture_code": "15",
         "city_code": "15213",
-        "expected_total": 5,
-        "read_total": 5,
+        "expected_total": 4,
+        "read_total": 4,
         "missing_rows": 0,
         "status": "complete",
         "counts_observed_on_jst": "2026-12-28",
-        "observed_on_jst": "2026-12-19",
+        "observed_on_jst": "2026-12-28",
         "city": "燕市"
       },
       {
@@ -11602,7 +11602,7 @@
         "observed_on_jst": "2026-12-24"
       }
     ],
-    "expected_nationwide_total": 5411,
+    "expected_nationwide_total": 5409,
     "expected_nationwide_municipalities": 1006
   },
   "listing_history": [
@@ -12650,6 +12650,70 @@
           "counts_observed_on_jst": "2026-12-27",
           "observed_on_jst": "2026-12-19",
           "city": "指宿市"
+        }
+      ]
+    },
+    {
+      "as_of_jst": "2026-12-28",
+      "previous_revision": "3d6eccd55cebcbd948ab26f41aee57b03da9b430",
+      "reason": "Afternoon check: absent from complete official municipal results. No sellout inferred.",
+      "previous_listings": [
+        {
+          "shop_id": "87547",
+          "name": "有隣堂 ららぽーと海老名店",
+          "address": "神奈川県海老名市扇町13-1 ららぽーと海老名",
+          "city_code": "14215",
+          "city": "海老名市",
+          "prefecture_code": "14",
+          "source_url": "https://1kuji.com/shops/87547",
+          "listing_source_url": "https://1kuji.com/shop_lists?product_id=bluearchive4",
+          "retailer_type": "bookstore",
+          "observed_on_jst": "2026-12-19",
+          "availability": "unknown",
+          "lat": 35.4464,
+          "lon": 139.3908,
+          "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=35.4464,139.3908",
+          "source_status_text": "発売予定日12月下旬"
+        },
+        {
+          "shop_id": "15211",
+          "name": "ローソン 燕杣木店",
+          "address": "新潟県燕市大字杣木字善九郎２６３３‐１",
+          "city_code": "15213",
+          "city": "燕市",
+          "prefecture_code": "15",
+          "source_url": "https://1kuji.com/shops/15211",
+          "listing_source_url": "https://1kuji.com/shop_lists?product_id=bluearchive4",
+          "retailer_type": "convenience_store",
+          "observed_on_jst": "2026-12-19",
+          "availability": "unknown",
+          "lat": 37.6745,
+          "lon": 138.9034,
+          "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=37.6745,138.9034"
+        }
+      ],
+      "previous_municipalities": [
+        {
+          "prefecture_code": "14",
+          "city_code": "14215",
+          "expected_total": 8,
+          "read_total": 8,
+          "missing_rows": 0,
+          "status": "complete",
+          "counts_observed_on_jst": "2026-12-28",
+          "observed_on_jst": "2026-12-19",
+          "city": "海老名市"
+        },
+        {
+          "prefecture_code": "15",
+          "city_code": "15213",
+          "expected_total": 5,
+          "read_total": 5,
+          "missing_rows": 0,
+          "status": "complete",
+          "counts_observed_on_jst": "2026-12-28",
+          "observed_on_jst": "2026-12-19",
+          "city": "燕市"
         }
       ]
     }
@@ -68029,7 +68093,7 @@
       "source_url": "https://1kuji.com/shops/17510",
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=bluearchive4",
       "retailer_type": "general_merchandise",
-      "observed_on_jst": "2026-12-19",
+      "observed_on_jst": "2026-12-28",
       "availability": "unknown",
       "lat": 37.6511,
       "lon": 138.9349,
@@ -68045,27 +68109,11 @@
       "source_url": "https://1kuji.com/shops/75338",
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=bluearchive4",
       "retailer_type": "media_store",
-      "observed_on_jst": "2026-12-19",
+      "observed_on_jst": "2026-12-28",
       "availability": "unknown",
       "lat": 37.6974,
       "lon": 138.8858,
       "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=37.6974,138.8858"
-    },
-    {
-      "shop_id": "15211",
-      "name": "ローソン 燕杣木店",
-      "address": "新潟県燕市大字杣木字善九郎２６３３‐１",
-      "city_code": "15213",
-      "city": "燕市",
-      "prefecture_code": "15",
-      "source_url": "https://1kuji.com/shops/15211",
-      "listing_source_url": "https://1kuji.com/shop_lists?product_id=bluearchive4",
-      "retailer_type": "convenience_store",
-      "observed_on_jst": "2026-12-19",
-      "availability": "unknown",
-      "lat": 37.6745,
-      "lon": 138.9034,
-      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=37.6745,138.9034"
     },
     {
       "shop_id": "81453",
@@ -68077,7 +68125,7 @@
       "source_url": "https://1kuji.com/shops/81453",
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=bluearchive4",
       "retailer_type": "convenience_store",
-      "observed_on_jst": "2026-12-19",
+      "observed_on_jst": "2026-12-28",
       "availability": "unknown",
       "lat": 37.6928,
       "lon": 138.8866,
@@ -68093,7 +68141,7 @@
       "source_url": "https://1kuji.com/shops/10445",
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=bluearchive4",
       "retailer_type": "convenience_store",
-      "observed_on_jst": "2026-12-19",
+      "observed_on_jst": "2026-12-28",
       "availability": "unknown",
       "lat": 37.657,
       "lon": 138.8984,
@@ -99320,23 +99368,6 @@
       "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=35.3916,139.3382"
     },
     {
-      "shop_id": "87547",
-      "name": "有隣堂 ららぽーと海老名店",
-      "address": "神奈川県海老名市扇町13-1 ららぽーと海老名",
-      "city_code": "14215",
-      "city": "海老名市",
-      "prefecture_code": "14",
-      "source_url": "https://1kuji.com/shops/87547",
-      "listing_source_url": "https://1kuji.com/shop_lists?product_id=bluearchive4",
-      "retailer_type": "bookstore",
-      "observed_on_jst": "2026-12-19",
-      "availability": "unknown",
-      "lat": 35.4464,
-      "lon": 139.3908,
-      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=35.4464,139.3908",
-      "source_status_text": "発売予定日12月下旬"
-    },
-    {
       "shop_id": "111585",
       "name": "ヴィレッジヴァンガード マルイファミリー海老名",
       "address": "神奈川県海老名市中央1丁目6-1 マルイファミリー海老名5F",
@@ -99346,7 +99377,7 @@
       "source_url": "https://1kuji.com/shops/111585",
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=bluearchive4",
       "retailer_type": "bookstore",
-      "observed_on_jst": "2026-12-19",
+      "observed_on_jst": "2026-12-28",
       "availability": "unknown",
       "lat": 35.4527,
       "lon": 139.3932,
@@ -99362,7 +99393,7 @@
       "source_url": "https://1kuji.com/shops/119382",
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=bluearchive4",
       "retailer_type": "hobby_store",
-      "observed_on_jst": "2026-12-19",
+      "observed_on_jst": "2026-12-28",
       "availability": "unknown",
       "lat": 35.4527,
       "lon": 139.3934,
@@ -99378,7 +99409,7 @@
       "source_url": "https://1kuji.com/shops/92200",
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=bluearchive4",
       "retailer_type": "hobby_store",
-      "observed_on_jst": "2026-12-19",
+      "observed_on_jst": "2026-12-28",
       "availability": "unknown",
       "lat": 35.4528,
       "lon": 139.3935,
@@ -99394,7 +99425,7 @@
       "source_url": "https://1kuji.com/shops/1003296",
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=bluearchive4",
       "retailer_type": "bookstore",
-      "observed_on_jst": "2026-12-19",
+      "observed_on_jst": "2026-12-28",
       "availability": "unknown",
       "lat": 35.471,
       "lon": 139.4285,
@@ -99410,7 +99441,7 @@
       "source_url": "https://1kuji.com/shops/16158",
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=bluearchive4",
       "retailer_type": "convenience_store",
-      "observed_on_jst": "2026-12-19",
+      "observed_on_jst": "2026-12-28",
       "availability": "unknown",
       "lat": 35.4438,
       "lon": 139.3784,
@@ -99426,7 +99457,7 @@
       "source_url": "https://1kuji.com/shops/99977",
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=bluearchive4",
       "retailer_type": "convenience_store",
-      "observed_on_jst": "2026-12-19",
+      "observed_on_jst": "2026-12-28",
       "availability": "unknown",
       "lat": 35.4529,
       "lon": 139.3892,
@@ -99442,7 +99473,7 @@
       "source_url": "https://1kuji.com/shops/1006957",
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=bluearchive4",
       "retailer_type": "convenience_store",
-      "observed_on_jst": "2026-12-19",
+      "observed_on_jst": "2026-12-28",
       "availability": "unknown",
       "lat": 35.449,
       "lon": 139.3922,

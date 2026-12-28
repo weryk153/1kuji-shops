@@ -61,7 +61,7 @@
       "46",
       "47"
     ],
-    "read_total": 3781,
+    "read_total": 3780,
     "prefectures": [
       {
         "prefecture_code": "01",
@@ -247,8 +247,8 @@
         "prefecture_code": "19",
         "status": "complete",
         "listed_municipalities": 8,
-        "expected_total": 20,
-        "read_total": 20,
+        "expected_total": 19,
+        "read_total": 19,
         "missing_rows": 0,
         "observed_on_jst": "2026-12-19",
         "counts_observed_on_jst": "2026-12-28"
@@ -7326,12 +7326,12 @@
         "city_code": "19201",
         "city": "甲府市",
         "prefecture_code": "19",
-        "expected_total": 4,
-        "read_total": 4,
+        "expected_total": 3,
+        "read_total": 3,
         "missing_rows": 0,
         "status": "complete",
         "counts_observed_on_jst": "2026-12-28",
-        "observed_on_jst": "2026-12-19"
+        "observed_on_jst": "2026-12-28"
       },
       {
         "city_code": "19202",
@@ -10051,7 +10051,7 @@
         "observed_on_jst": "2026-12-24"
       }
     ],
-    "expected_nationwide_total": 3781,
+    "expected_nationwide_total": 3780,
     "expected_nationwide_municipalities": 865
   },
   "listing_history": [
@@ -10678,6 +10678,44 @@
           "status": "complete",
           "counts_observed_on_jst": "2026-12-27",
           "observed_on_jst": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "as_of_jst": "2026-12-28",
+      "previous_revision": "3d6eccd55cebcbd948ab26f41aee57b03da9b430",
+      "reason": "Afternoon check: absent from complete official municipal results. No sellout inferred.",
+      "previous_listings": [
+        {
+          "shop_id": "41239",
+          "name": "アニメイト イオンモール甲府昭和店",
+          "address": "山梨県中巨摩郡昭和町飯喰1505-1 イオンモール甲府昭和3F",
+          "city_code": "19201",
+          "city": "甲府市",
+          "prefecture_code": "19",
+          "retailer_type": "hobby_store",
+          "source_url": "https://1kuji.com/shops/41239",
+          "listing_source_url": "https://1kuji.com/shop_lists?product_id=tenipuri4",
+          "observed_on_jst": "2026-12-19",
+          "availability": "unknown",
+          "source_status_text": "発売予定日12月下旬",
+          "lat": 35.6228,
+          "lon": 138.5272,
+          "coordinate_method": "official_route_4dp",
+          "source_note": "Official query groups this shop under 甲府市. The published address says 昭和町."
+        }
+      ],
+      "previous_municipalities": [
+        {
+          "city_code": "19201",
+          "city": "甲府市",
+          "prefecture_code": "19",
+          "expected_total": 4,
+          "read_total": 4,
+          "missing_rows": 0,
+          "status": "complete",
+          "counts_observed_on_jst": "2026-12-28",
+          "observed_on_jst": "2026-12-19"
         }
       ]
     }
@@ -42935,24 +42973,6 @@
       "coordinate_method": "official_route_4dp"
     },
     {
-      "shop_id": "41239",
-      "name": "アニメイト イオンモール甲府昭和店",
-      "address": "山梨県中巨摩郡昭和町飯喰1505-1 イオンモール甲府昭和3F",
-      "city_code": "19201",
-      "city": "甲府市",
-      "prefecture_code": "19",
-      "retailer_type": "hobby_store",
-      "source_url": "https://1kuji.com/shops/41239",
-      "listing_source_url": "https://1kuji.com/shop_lists?product_id=tenipuri4",
-      "observed_on_jst": "2026-12-19",
-      "availability": "unknown",
-      "source_status_text": "発売予定日12月下旬",
-      "lat": 35.6228,
-      "lon": 138.5272,
-      "coordinate_method": "official_route_4dp",
-      "source_note": "Official query groups this shop under 甲府市. The published address says 昭和町."
-    },
-    {
       "shop_id": "1009273",
       "name": "アベイル　甲府東ＦＭ店",
       "address": "山梨県甲府市和戸町５７８",
@@ -42962,7 +42982,7 @@
       "retailer_type": "other",
       "source_url": "https://1kuji.com/shops/1009273",
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=tenipuri4",
-      "observed_on_jst": "2026-12-19",
+      "observed_on_jst": "2026-12-28",
       "availability": "unknown",
       "lat": 35.6519,
       "lon": 138.6116,
@@ -42978,7 +42998,7 @@
       "retailer_type": "other",
       "source_url": "https://1kuji.com/shops/89082",
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=tenipuri4",
-      "observed_on_jst": "2026-12-19",
+      "observed_on_jst": "2026-12-28",
       "availability": "unknown",
       "lat": 35.6212,
       "lon": 138.5272,
@@ -42995,7 +43015,7 @@
       "retailer_type": "bookstore",
       "source_url": "https://1kuji.com/shops/1002649",
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=tenipuri4",
-      "observed_on_jst": "2026-12-19",
+      "observed_on_jst": "2026-12-28",
       "availability": "unknown",
       "lat": 35.6568,
       "lon": 138.5455,
