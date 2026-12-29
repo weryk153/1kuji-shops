@@ -1,6 +1,6 @@
 {
   "window_start": "2026-12-04",
-  "window_end": "2027-01-04",
+  "window_end": "2027-01-05",
   "scope": "partial",
   "source_url": "https://1kuji.com/shop_lists",
   "items": [
@@ -676,8 +676,8 @@
       "name_ja": "一番くじ 新テニスの王子様 -オレは上に行くよ-",
       "release_date": "2026-12-24",
       "status": "partial",
-      "read_total": 3780,
-      "observed_on_jst": "2026-12-28",
+      "read_total": 3779,
+      "observed_on_jst": "2026-12-29",
       "prefecture_codes_complete": [
         "01",
         "02",
@@ -738,7 +738,7 @@
       "release_date": "2026-12-25",
       "status": "partial",
       "read_total": 6637,
-      "observed_on_jst": "2026-12-28",
+      "observed_on_jst": "2026-12-29",
       "prefecture_codes_complete": [
         "01",
         "02",
@@ -795,8 +795,8 @@
       "name_ja": "一番くじ ブルーアーカイブ vol.4",
       "release_date": "2026-12-26",
       "status": "partial",
-      "read_total": 5409,
-      "observed_on_jst": "2026-12-28",
+      "read_total": 5408,
+      "observed_on_jst": "2026-12-29",
       "prefecture_codes_complete": [
         "01",
         "02",
@@ -857,7 +857,7 @@
       "release_date": "2026-12-26",
       "status": "partial",
       "read_total": 5013,
-      "observed_on_jst": "2026-12-28",
+      "observed_on_jst": "2026-12-29",
       "prefecture_codes_complete": [
         "01",
         "02",
