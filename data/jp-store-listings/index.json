@@ -1,6 +1,6 @@
 {
   "window_start": "2026-12-04",
-  "window_end": "2027-01-05",
+  "window_end": "2027-01-06",
   "scope": "partial",
   "source_url": "https://1kuji.com/shop_lists",
   "items": [
@@ -677,7 +677,7 @@
       "release_date": "2026-12-24",
       "status": "partial",
       "read_total": 3779,
-      "observed_on_jst": "2026-12-29",
+      "observed_on_jst": "2026-12-30",
       "prefecture_codes_complete": [
         "01",
         "02",
@@ -728,7 +728,7 @@
         "47"
       ],
       "source_url": "https://1kuji.com/shop_lists?product_id=tenipuri4",
-      "counts_observed_on_jst": "2026-12-18",
+      "counts_observed_on_jst": "2026-12-30",
       "product_id": 10798,
       "nationwide_complete": true
     },
@@ -738,7 +738,7 @@
       "release_date": "2026-12-25",
       "status": "partial",
       "read_total": 6637,
-      "observed_on_jst": "2026-12-29",
+      "observed_on_jst": "2026-12-30",
       "prefecture_codes_complete": [
         "01",
         "02",
@@ -795,8 +795,8 @@
       "name_ja": "一番くじ ブルーアーカイブ vol.4",
       "release_date": "2026-12-26",
       "status": "partial",
-      "read_total": 5408,
-      "observed_on_jst": "2026-12-29",
+      "read_total": 5406,
+      "observed_on_jst": "2026-12-30",
       "prefecture_codes_complete": [
         "01",
         "02",
@@ -847,7 +847,7 @@
         "47"
       ],
       "source_url": "https://1kuji.com/shop_lists?product_id=bluearchive4",
-      "counts_observed_on_jst": "2026-12-19",
+      "counts_observed_on_jst": "2026-12-30",
       "product_id": 10781,
       "nationwide_complete": true
     },
@@ -857,7 +857,7 @@
       "release_date": "2026-12-26",
       "status": "partial",
       "read_total": 5013,
-      "observed_on_jst": "2026-12-29",
+      "observed_on_jst": "2026-12-30",
       "prefecture_codes_complete": [
         "01",
         "02",
