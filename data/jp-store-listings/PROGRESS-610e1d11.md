@@ -30,4 +30,4 @@ GitHub main matched all five blob IDs. Expected parsed JSON FNV-1a (UTF-16) teni
 - [bluearchive4 21 (116) 各務原市 (14)](https://1kuji-shops.pages.dev/shops?lottery=listings-bluearchive4&prefecture=21) こみかるはうす鵜沼店
 - [harrypotter6 26 (111) 京都市南区 (13)](https://1kuji-shops.pages.dev/shops?lottery=listings-harrypotter6&prefecture=26) 
 
-At 13:07 JST the production index still showed Jan 6 and the map still showed 40 Kagoshima Pokémon stores. Production verification pending.
+At 13:07 JST the production index was still on Jan 6. By 2026-12-31 04:09:15 UTC the normal production URLs matched all five checksums above. Verified all 14 map groups above, expanded city totals, all 13 new sold-out labels, the new Hofu shop, absence of archived listings and the 39/39 Kagoshima total. No live stock inference.
