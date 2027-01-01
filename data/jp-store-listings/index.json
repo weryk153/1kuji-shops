@@ -1,6 +1,6 @@
 {
   "window_start": "2026-12-04",
-  "window_end": "2027-01-07",
+  "window_end": "2027-01-08",
   "scope": "partial",
   "source_url": "https://1kuji.com/shop_lists",
   "items": [
@@ -908,6 +908,48 @@
         "47"
       ],
       "nationwide_complete": true
+    },
+    {
+      "id": "bocchitherock5",
+      "name_ja": "一番くじ アニメ「ぼっち・ざ・ろっく！」VOLUME ５",
+      "release_date": "2027-01-08",
+      "status": "partial",
+      "read_total": 19,
+      "observed_on_jst": "2027-01-01",
+      "prefecture_codes_complete": [
+        "01",
+        "13",
+        "23",
+        "26",
+        "27",
+        "40",
+        "47"
+      ],
+      "nationwide_complete": false,
+      "source_url": "https://1kuji.com/shop_lists?product_id=bocchitherock5",
+      "counts_observed_on_jst": "2027-01-01",
+      "product_id": 10732
+    },
+    {
+      "id": "minimoni",
+      "name_ja": "一番くじちょこっと ミニモニ。 ～たのしいくじをひくのだぴょん！～",
+      "release_date": "2027-01-08",
+      "status": "partial",
+      "read_total": 19,
+      "observed_on_jst": "2027-01-01",
+      "prefecture_codes_complete": [
+        "01",
+        "13",
+        "23",
+        "26",
+        "27",
+        "40",
+        "47"
+      ],
+      "nationwide_complete": false,
+      "source_url": "https://1kuji.com/shop_lists?product_id=minimoni",
+      "counts_observed_on_jst": "2027-01-01",
+      "product_id": 10835
     }
   ]
 }
