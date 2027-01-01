@@ -737,8 +737,8 @@
       "name_ja": "一番くじ Pokémon 30th ANNIVERSARY vol.2（再販売）",
       "release_date": "2026-12-25",
       "status": "partial",
-      "read_total": 6633,
-      "observed_on_jst": "2026-12-31",
+      "read_total": 6628,
+      "observed_on_jst": "2027-01-01",
       "prefecture_codes_complete": [
         "01",
         "02",
@@ -795,8 +795,8 @@
       "name_ja": "一番くじ ブルーアーカイブ vol.4",
       "release_date": "2026-12-26",
       "status": "partial",
-      "read_total": 5405,
-      "observed_on_jst": "2026-12-31",
+      "read_total": 5398,
+      "observed_on_jst": "2027-01-01",
       "prefecture_codes_complete": [
         "01",
         "02",
@@ -847,7 +847,7 @@
         "47"
       ],
       "source_url": "https://1kuji.com/shop_lists?product_id=bluearchive4",
-      "counts_observed_on_jst": "2026-12-31",
+      "counts_observed_on_jst": "2027-01-01",
       "product_id": 10781,
       "nationwide_complete": true
     },
@@ -857,7 +857,7 @@
       "release_date": "2026-12-26",
       "status": "partial",
       "read_total": 5013,
-      "observed_on_jst": "2026-12-31",
+      "observed_on_jst": "2027-01-01",
       "prefecture_codes_complete": [
         "01",
         "02",
