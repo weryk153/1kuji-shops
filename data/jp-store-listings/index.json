@@ -1,6 +1,6 @@
 {
   "window_start": "2026-12-04",
-  "window_end": "2027-01-08",
+  "window_end": "2027-01-09",
   "scope": "partial",
   "source_url": "https://1kuji.com/shop_lists",
   "items": [
@@ -795,8 +795,8 @@
       "name_ja": "一番くじ ブルーアーカイブ vol.4",
       "release_date": "2026-12-26",
       "status": "partial",
-      "read_total": 5398,
-      "observed_on_jst": "2027-01-01",
+      "read_total": 5397,
+      "observed_on_jst": "2027-01-02",
       "prefecture_codes_complete": [
         "01",
         "02",
@@ -847,7 +847,7 @@
         "47"
       ],
       "source_url": "https://1kuji.com/shop_lists?product_id=bluearchive4",
-      "counts_observed_on_jst": "2027-01-01",
+      "counts_observed_on_jst": "2027-01-02",
       "product_id": 10781,
       "nationwide_complete": true
     },
@@ -857,7 +857,7 @@
       "release_date": "2026-12-26",
       "status": "partial",
       "read_total": 5013,
-      "observed_on_jst": "2027-01-01",
+      "observed_on_jst": "2027-01-02",
       "prefecture_codes_complete": [
         "01",
         "02",
@@ -907,7 +907,8 @@
         "46",
         "47"
       ],
-      "nationwide_complete": true
+      "nationwide_complete": true,
+      "counts_observed_on_jst": "2027-01-02"
     },
     {
       "id": "bocchitherock5",
@@ -1030,6 +1031,45 @@
       "source_url": "https://1kuji.com/shop_lists?product_id=minimoni",
       "counts_observed_on_jst": "2027-01-01",
       "product_id": 10835
+    },
+    {
+      "id": "natsume49",
+      "name_ja": "一番くじ 夏目友人帳 ぽかぽか冬のひととき",
+      "release_date": "2027-01-09",
+      "status": "partial",
+      "read_total": 91,
+      "observed_on_jst": "2027-01-02",
+      "prefecture_codes_complete": [],
+      "nationwide_complete": false,
+      "source_url": "https://1kuji.com/shop_lists?product_id=natsume49",
+      "counts_observed_on_jst": "2027-01-02",
+      "product_id": 10775
+    },
+    {
+      "id": "hololive-fs",
+      "name_ja": "一番くじ ホロライブ ～Fairy tale Style～",
+      "release_date": "2027-01-09",
+      "status": "partial",
+      "read_total": 268,
+      "observed_on_jst": "2027-01-02",
+      "prefecture_codes_complete": [],
+      "nationwide_complete": false,
+      "source_url": "https://1kuji.com/shop_lists?product_id=hololive-fs",
+      "counts_observed_on_jst": "2027-01-02",
+      "product_id": 10803
+    },
+    {
+      "id": "onep106",
+      "name_ja": "一番くじ ワンピース IMPACT LOG",
+      "release_date": "2027-01-09",
+      "status": "partial",
+      "read_total": 297,
+      "observed_on_jst": "2027-01-02",
+      "prefecture_codes_complete": [],
+      "nationwide_complete": false,
+      "source_url": "https://1kuji.com/shop_lists?product_id=onep106",
+      "counts_observed_on_jst": "2027-01-02",
+      "product_id": 10827
     }
   ]
 }
