@@ -1052,9 +1052,11 @@
       "name_ja": "一番くじ ホロライブ ～Fairy tale Style～",
       "release_date": "2027-01-09",
       "status": "partial",
-      "read_total": 458,
+      "read_total": 993,
       "observed_on_jst": "2027-01-02",
-      "prefecture_codes_complete": [],
+      "prefecture_codes_complete": [
+        "23"
+      ],
       "nationwide_complete": false,
       "source_url": "https://1kuji.com/shop_lists?product_id=hololive-fs",
       "counts_observed_on_jst": "2027-01-02",
