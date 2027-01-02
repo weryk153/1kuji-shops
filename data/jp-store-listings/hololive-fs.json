@@ -2340,7 +2340,10 @@
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=hololive-fs",
       "retailer_type": "convenience_store",
       "observed_on_jst": "2027-01-02",
-      "availability": "unknown"
+      "availability": "unknown",
+      "lat": 35.162934,
+      "lon": 136.859175,
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=35.162934,136.859175"
     },
     {
       "shop_id": "1008078",
@@ -2353,7 +2356,10 @@
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=hololive-fs",
       "retailer_type": "convenience_store",
       "observed_on_jst": "2027-01-02",
-      "availability": "unknown"
+      "availability": "unknown",
+      "lat": 35.168862,
+      "lon": 136.885856,
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=35.168862,136.885856"
     },
     {
       "shop_id": "102567",
@@ -2366,7 +2372,10 @@
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=hololive-fs",
       "retailer_type": "convenience_store",
       "observed_on_jst": "2027-01-02",
-      "availability": "unknown"
+      "availability": "unknown",
+      "lat": 35.163433,
+      "lon": 136.886479,
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=35.163433,136.886479"
     },
     {
       "shop_id": "102568",
@@ -2379,7 +2388,10 @@
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=hololive-fs",
       "retailer_type": "convenience_store",
       "observed_on_jst": "2027-01-02",
-      "availability": "unknown"
+      "availability": "unknown",
+      "lat": 35.160657,
+      "lon": 136.881461,
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=35.160657,136.881461"
     },
     {
       "shop_id": "107932",
@@ -2392,7 +2404,10 @@
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=hololive-fs",
       "retailer_type": "convenience_store",
       "observed_on_jst": "2027-01-02",
-      "availability": "unknown"
+      "availability": "unknown",
+      "lat": 35.164218,
+      "lon": 136.844676,
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=35.164218,136.844676"
     },
     {
       "shop_id": "108417",
@@ -2405,7 +2420,10 @@
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=hololive-fs",
       "retailer_type": "convenience_store",
       "observed_on_jst": "2027-01-02",
-      "availability": "unknown"
+      "availability": "unknown",
+      "lat": 35.17269,
+      "lon": 136.882523,
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=35.17269,136.882523"
     },
     {
       "shop_id": "108418",
@@ -2418,7 +2436,10 @@
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=hololive-fs",
       "retailer_type": "convenience_store",
       "observed_on_jst": "2027-01-02",
-      "availability": "unknown"
+      "availability": "unknown",
+      "lat": 35.173081,
+      "lon": 136.882377,
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=35.173081,136.882377"
     },
     {
       "shop_id": "112174",
@@ -2431,7 +2452,10 @@
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=hololive-fs",
       "retailer_type": "convenience_store",
       "observed_on_jst": "2027-01-02",
-      "availability": "unknown"
+      "availability": "unknown",
+      "lat": 35.161009,
+      "lon": 136.849835,
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=35.161009,136.849835"
     },
     {
       "shop_id": "11876",
@@ -2444,7 +2468,10 @@
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=hololive-fs",
       "retailer_type": "convenience_store",
       "observed_on_jst": "2027-01-02",
-      "availability": "unknown"
+      "availability": "unknown",
+      "lat": 35.150429,
+      "lon": 136.853188,
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=35.150429,136.853188"
     },
     {
       "shop_id": "11878",
@@ -2457,7 +2484,10 @@
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=hololive-fs",
       "retailer_type": "convenience_store",
       "observed_on_jst": "2027-01-02",
-      "availability": "unknown"
+      "availability": "unknown",
+      "lat": 35.151964,
+      "lon": 136.843878,
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=35.151964,136.843878"
     },
     {
       "shop_id": "11883",
@@ -2470,7 +2500,10 @@
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=hololive-fs",
       "retailer_type": "convenience_store",
       "observed_on_jst": "2027-01-02",
-      "availability": "unknown"
+      "availability": "unknown",
+      "lat": 35.177311,
+      "lon": 136.865991,
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=35.177311,136.865991"
     },
     {
       "shop_id": "11885",
@@ -2483,7 +2516,10 @@
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=hololive-fs",
       "retailer_type": "convenience_store",
       "observed_on_jst": "2027-01-02",
-      "availability": "unknown"
+      "availability": "unknown",
+      "lat": 35.169524,
+      "lon": 136.885323,
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=35.169524,136.885323"
     },
     {
       "shop_id": "119668",
@@ -2544,7 +2580,10 @@
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=hololive-fs",
       "retailer_type": "convenience_store",
       "observed_on_jst": "2027-01-02",
-      "availability": "unknown"
+      "availability": "unknown",
+      "lat": 35.173635,
+      "lon": 136.88385,
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=35.173635,136.88385"
     },
     {
       "shop_id": "16302",
@@ -2557,7 +2596,10 @@
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=hololive-fs",
       "retailer_type": "convenience_store",
       "observed_on_jst": "2027-01-02",
-      "availability": "unknown"
+      "availability": "unknown",
+      "lat": 35.166926,
+      "lon": 136.885697,
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=35.166926,136.885697"
     },
     {
       "shop_id": "16345",
@@ -2570,7 +2612,10 @@
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=hololive-fs",
       "retailer_type": "convenience_store",
       "observed_on_jst": "2027-01-02",
-      "availability": "unknown"
+      "availability": "unknown",
+      "lat": 35.176243,
+      "lon": 136.872573,
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=35.176243,136.872573"
     },
     {
       "shop_id": "31653",
@@ -2599,7 +2644,10 @@
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=hololive-fs",
       "retailer_type": "convenience_store",
       "observed_on_jst": "2027-01-02",
-      "availability": "unknown"
+      "availability": "unknown",
+      "lat": 35.171129,
+      "lon": 136.844503,
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=35.171129,136.844503"
     },
     {
       "shop_id": "42741",
@@ -2644,7 +2692,10 @@
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=hololive-fs",
       "retailer_type": "convenience_store",
       "observed_on_jst": "2027-01-02",
-      "availability": "unknown"
+      "availability": "unknown",
+      "lat": 35.17188,
+      "lon": 136.879436,
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=35.17188,136.879436"
     },
     {
       "shop_id": "62891",
@@ -2673,7 +2724,10 @@
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=hololive-fs",
       "retailer_type": "convenience_store",
       "observed_on_jst": "2027-01-02",
-      "availability": "unknown"
+      "availability": "unknown",
+      "lat": 35.171079,
+      "lon": 136.851792,
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=35.171079,136.851792"
     },
     {
       "shop_id": "86234",
@@ -2702,7 +2756,10 @@
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=hololive-fs",
       "retailer_type": "convenience_store",
       "observed_on_jst": "2027-01-02",
-      "availability": "unknown"
+      "availability": "unknown",
+      "lat": 35.177951,
+      "lon": 136.852801,
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=35.177951,136.852801"
     },
     {
       "shop_id": "97307",
@@ -2715,7 +2772,10 @@
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=hololive-fs",
       "retailer_type": "convenience_store",
       "observed_on_jst": "2027-01-02",
-      "availability": "unknown"
+      "availability": "unknown",
+      "lat": 35.172289,
+      "lon": 136.883161,
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=35.172289,136.883161"
     },
     {
       "shop_id": "99083",
@@ -2728,7 +2788,10 @@
       "listing_source_url": "https://1kuji.com/shop_lists?product_id=hololive-fs",
       "retailer_type": "convenience_store",
       "observed_on_jst": "2027-01-02",
-      "availability": "unknown"
+      "availability": "unknown",
+      "lat": 35.172059,
+      "lon": 136.87841,
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=35.172059,136.87841"
     },
     {
       "shop_id": "110328",
